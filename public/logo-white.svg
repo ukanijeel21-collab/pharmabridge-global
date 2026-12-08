@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" fill="none" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pbCyanGradWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00A8CC"/>
+    </linearGradient>
+    <linearGradient id="pbBridgeGradWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ================= ICON EMBLEM (Left: 0 to 100) ================= -->
+  <g transform="translate(10, 10)">
+    <!-- 1. The Global Bridge / Orbital Swoop -->
+    <path d="M 6,66 C 10,78 32,86 52,82 C 72,78 84,62 86,44 C 87,32 80,22 70,22 C 60,22 56,32 60,40" 
+          fill="none" 
+          stroke="url(#pbBridgeGradWhite)" 
+          stroke-width="5" 
+          stroke-linecap="round" />
+
+    <!-- 2. Rounded Medical Cross -->
+    <rect x="34" y="14" width="20" height="54" rx="9" fill="url(#pbCyanGradWhite)"/>
+    <rect x="17" y="31" width="54" height="20" rx="9" fill="url(#pbCyanGradWhite)"/>
+
+    <!-- 3. Pharmaceutical Capsule Pill -->
+    <g transform="translate(56, 54) rotate(-38)">
+      <path d="M -16,-9 L 0,-9 A 9,9 0 0,1 0,9 L -16,9 A 9,9 0 0,1 -16,-9 Z" 
+            fill="#FFFFFF" 
+            stroke="#38BDF8" 
+            stroke-width="2.5" />
+      <path d="M 0,-9 L 16,-9 A 9,9 0 0,1 16,9 L 0,9 Z" 
+            fill="url(#pbCyanGradWhite)" 
+            stroke="#38BDF8" 
+            stroke-width="2.5" />
+      <line x1="0" y1="-9" x2="0" y2="9" stroke="#0284C7" stroke-width="2" />
+    </g>
+
+    <!-- 4. Global Orbit Nodes -->
+    <circle cx="82" cy="18" r="4.2" fill="#38BDF8" />
+    <circle cx="89" cy="32" r="2.8" fill="#7DD3FC" />
+    <circle cx="75" cy="8" r="2" fill="#BAE6FD" />
+  </g>
+
+  <!-- ================= TYPOGRAPHY (Right: 105 to 420) ================= -->
+  <!-- "PharmaBridge" in Cyan -->
+  <text x="106" y="52" 
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" 
+        font-size="34" 
+        font-weight="800" 
+        letter-spacing="-0.5px" 
+        fill="#38BDF8">PharmaBridge</text>
+
+  <!-- "Global" in White -->
+  <text x="312" y="52" 
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" 
+        font-size="34" 
+        font-weight="800" 
+        letter-spacing="-0.5px" 
+        fill="#FFFFFF">Global</text>
+
+  <!-- Corporate Tagline -->
+  <text x="108" y="74" 
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" 
+        font-size="10.5" 
+        font-weight="700" 
+        letter-spacing="2.2px" 
+        fill="#94A3B8">PHARMACEUTICAL &amp; MEDICAL EXPORTS</text>
+</svg>
