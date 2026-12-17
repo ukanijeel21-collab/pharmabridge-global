@@ -137,37 +137,27 @@ export default function ProductCatalog({
         ? rfqItems.map((item) => `${item.name} (${item.moq || 'Standard MOQ'})`).join('; ')
         : `${activeCategoryObj.name} Inquiry`;
 
-    let apiEmailSent = false;
-    try {
-      const res = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        keepalive: true,
-        body: JSON.stringify({
-          inquiryType: 'Request for Quotation',
-          referenceId: ref,
-          fullName: sanitize(formData.fullName),
-          email: sanitize(formData.workEmail),
-          phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
-          country: sanitize(formData.country),
-          companyName: sanitize(formData.companyName),
-          incoterm: 'FOB',
-          selectedProducts: selectedProductsSummary,
-          estimatedQuantity: sanitize(formData.estimatedQuantity),
-          subject: `RFQ - ${sanitize(formData.companyName)}`,
-          notes: sanitize(formData.notes),
-          developmentTimeline: sanitize(formData.developmentTimeline),
-          channel: 'Email (PDF)',
-          pdfFilename: pdfObj.filename,
-          pdfBase64,
-          websiteHoneypot: formData.websiteHoneypot
-        })
-      });
-      const json = await res.json();
-      apiEmailSent = Boolean(json && json.emailSent);
-    } catch (err) {
-      console.log('Sidebar RFQ error', err);
-    }
+    const { submitInquiry } = await import('../utils/inquirySubmit');
+    const result = await submitInquiry({
+      inquiryType: 'Request for Quotation',
+      referenceId: ref,
+      fullName: sanitize(formData.fullName),
+      email: sanitize(formData.workEmail),
+      phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
+      country: sanitize(formData.country),
+      companyName: sanitize(formData.companyName),
+      incoterm: 'FOB',
+      selectedProducts: selectedProductsSummary,
+      estimatedQuantity: sanitize(formData.estimatedQuantity),
+      subject: `RFQ - ${sanitize(formData.companyName)}`,
+      notes: sanitize(formData.notes),
+      developmentTimeline: sanitize(formData.developmentTimeline),
+      channel: 'Email (PDF)',
+      pdfFilename: pdfObj.filename,
+      pdfBase64,
+      websiteHoneypot: formData.websiteHoneypot
+    });
+    const apiEmailSent = Boolean(result && result.emailSent);
 
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);

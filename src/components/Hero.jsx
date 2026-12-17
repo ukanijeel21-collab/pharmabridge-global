@@ -16,19 +16,19 @@ import {
 export default function Hero({ onOpenRfqModal }) {
   const slides = [
     {
-      image: '/images/orthopedic-supports.jpg',
-      badge: 'Orthopedic Soft Goods & Supports • HSN 9021',
+      image: './images/orthopedic-supports.jpg',
+      badge: 'Orthopedic Soft Goods & Supports â€¢ HSN 9021',
       headline: 'Zero-Expiry Flat-Pack Orthopedic Braces, Belts & Splints',
       subtext: 'High-margin elastic knee caps, hinged knee braces, LS belts, cervical collars, posture correctors, and wrist/ankle supports ready for rapid global export.'
     },
     {
-      image: '/images/portfolio-showcase.jpg',
+      image: './images/portfolio-showcase.jpg',
       badge: 'Compact Surgical Consumables & Disposables',
       headline: 'EO-Sterile Syringes, IV Cannulas, Gloves, Masks & Gauze',
       subtext: 'ISO 13485 & CE MDR certified hospital consumables packed in space-saving master cartons for steady monthly institutional repeat orders.'
     },
     {
-      image: '/images/hospital-uniforms.jpg',
+      image: './images/hospital-uniforms.jpg',
       badge: 'Hospital Uniforms & Pocket Diagnostics',
       headline: 'OT Scrub Suits, Lab Coats, Pulse Oximeters & Rapid Test Kits',
       subtext: 'Foldable cotton/poly-cotton hospital apparel (zero medical registration barriers) alongside high-value pocket diagnostic monitors and rapid test kits.'
@@ -180,7 +180,7 @@ export default function Hero({ onOpenRfqModal }) {
                 <Accessibility className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#00a8cc]">
-                HSN: 9021 • Zero Expiry
+                HSN: 9021 â€¢ Zero Expiry
               </span>
               <h3 className="text-base font-bold text-slate-900 mt-1">Orthopedic Soft Goods</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">

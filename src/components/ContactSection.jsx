@@ -80,37 +80,27 @@ export default function ContactSection({ onOpenRfqModal }) {
     const pdfBase64 = pdfObj.doc.output('datauristring').split(',')[1] || '';
     setGeneratedPdf(pdfObj);
 
-    let apiEmailSent = false;
-    try {
-      const res = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        keepalive: true,
-        body: JSON.stringify({
-          inquiryType: 'General Enquiry',
-          referenceId: ref,
-          fullName: `${sanitize(formData.firstName)} ${sanitize(formData.lastName)}`.trim(),
-          email: sanitize(formData.email),
-          phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
-          country: '',
-          companyName: sanitize(formData.companyName),
-          incoterm: '',
-          selectedProducts: '',
-          estimatedQuantity: '',
-          subject: sanitize(formData.subject),
-          notes: sanitize(formData.message),
-          developmentTimeline: '',
-          channel: 'Email (PDF)',
-          pdfFilename: pdfObj.filename,
-          pdfBase64,
-          websiteHoneypot: formData.websiteHoneypot
-        })
-      });
-      const json = await res.json();
-      apiEmailSent = Boolean(json && json.emailSent);
-    } catch (err) {
-      console.log('Server dispatch error', err);
-    }
+    const { submitInquiry } = await import('../utils/inquirySubmit');
+    const result = await submitInquiry({
+      inquiryType: 'General Enquiry',
+      referenceId: ref,
+      fullName: `${sanitize(formData.firstName)} ${sanitize(formData.lastName)}`.trim(),
+      email: sanitize(formData.email),
+      phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
+      country: '',
+      companyName: sanitize(formData.companyName),
+      incoterm: '',
+      selectedProducts: '',
+      estimatedQuantity: '',
+      subject: sanitize(formData.subject),
+      notes: sanitize(formData.message),
+      developmentTimeline: '',
+      channel: 'Email (PDF)',
+      pdfFilename: pdfObj.filename,
+      pdfBase64,
+      websiteHoneypot: formData.websiteHoneypot
+    });
+    const apiEmailSent = Boolean(result && result.emailSent);
 
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);

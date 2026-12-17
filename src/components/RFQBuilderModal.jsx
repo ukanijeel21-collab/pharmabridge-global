@@ -157,38 +157,28 @@ export default function RFQBuilderModal({
       ? rfqItems.map((item) => `${item.name} (${sanitize(itemQuantities[item.id] || item.moq || 'Standard MOQ')})`).join('; ')
       : 'General Quotation Request';
 
-    // Save to Excel + Archive PDF + Automatically email PDF to ukanijeel21@gmail.com
-    let apiEmailSent = false;
-    try {
-      const res = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        keepalive: true,
-        body: JSON.stringify({
-          inquiryType: 'Request for Quotation',
-          referenceId: ref,
-          fullName: sanitize(formData.fullName),
-          email: sanitize(formData.workEmail),
-          phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
-          country: sanitize(formData.country),
-          companyName: sanitize(formData.companyName),
-          incoterm: formData.incoterm,
-          selectedProducts: selectedProductsSummary,
-          estimatedQuantity: sanitize(formData.estimatedQuantity),
-          subject: `RFQ - ${sanitize(formData.companyName)}`,
-          notes: sanitize(formData.notes),
-          developmentTimeline: sanitize(formData.developmentTimeline),
-          channel: 'Email (PDF)',
-          pdfFilename: pdfObj.filename,
-          pdfBase64,
-          websiteHoneypot: formData.websiteHoneypot
-        })
-      });
-      const json = await res.json();
-      apiEmailSent = Boolean(json && json.emailSent);
-    } catch (err) {
-      console.log('Server dispatch error', err);
-    }
+    // Save to Excel + Automatically email PDF to ukanijeel21@gmail.com
+    const { submitInquiry } = await import('../utils/inquirySubmit');
+    const result = await submitInquiry({
+      inquiryType: 'Request for Quotation',
+      referenceId: ref,
+      fullName: sanitize(formData.fullName),
+      email: sanitize(formData.workEmail),
+      phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
+      country: sanitize(formData.country),
+      companyName: sanitize(formData.companyName),
+      incoterm: formData.incoterm,
+      selectedProducts: selectedProductsSummary,
+      estimatedQuantity: sanitize(formData.estimatedQuantity),
+      subject: `RFQ - ${sanitize(formData.companyName)}`,
+      notes: sanitize(formData.notes),
+      developmentTimeline: sanitize(formData.developmentTimeline),
+      channel: 'Email (PDF)',
+      pdfFilename: pdfObj.filename,
+      pdfBase64,
+      websiteHoneypot: formData.websiteHoneypot
+    });
+    const apiEmailSent = Boolean(result && result.emailSent);
 
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);
@@ -199,40 +189,26 @@ export default function RFQBuilderModal({
     }
   };
 
-  const handleExportJson = () => {
-    const payload = {
-      rfqReference: referenceId || 'PBG-DRAFT-' + Date.now(),
-      recipient: targetEmail,
-      timestamp: new Date().toISOString(),
-      buyer: {
-        fullName: sanitize(formData.fullName),
-        workEmail: sanitize(formData.workEmail),
-        phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
-        country: sanitize(formData.country),
-        companyName: sanitize(formData.companyName)
+  const handleDownloadPdfCopy = async () => {
+    const ref = referenceId || 'PBG-DRAFT-' + Date.now().toString(36).toUpperCase();
+    const { generateRFQPdf } = await import('../utils/pdfGenerator');
+    const pdfObj = generateRFQPdf({
+      referenceId: ref,
+      formData: {
+        ...formData,
+        fullName: sanitize(formData.fullName) || 'Draft Buyer',
+        workEmail: sanitize(formData.workEmail) || 'N/A',
+        companyName: sanitize(formData.companyName) || 'N/A',
+        country: sanitize(formData.country) || 'N/A',
+        phone: sanitize(formData.phone) || 'N/A',
+        notes: sanitize(formData.notes),
+        estimatedQuantity: sanitize(formData.estimatedQuantity),
+        developmentTimeline: sanitize(formData.developmentTimeline)
       },
-      requirements: {
-        preferredIncoterm: formData.incoterm,
-        estimatedAnnualQuantity: sanitize(formData.estimatedQuantity),
-        technicalNotes: sanitize(formData.notes),
-        targetLaunchTimeline: sanitize(formData.developmentTimeline)
-      },
-      items: rfqItems.map((item) => ({
-        id: item.id,
-        name: item.name,
-        category: item.category,
-        gradeOrCompliance: item.grade || item.compliance || 'Standard Medical Grade',
-        requestedQuantity: sanitize(itemQuantities[item.id] || item.moq || 'As per standard pack')
-      }))
-    };
-
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `PharmaBridge-RFQ-${Date.now()}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+      rfqItems,
+      itemQuantities
+    });
+    pdfObj.doc.save(pdfObj.filename);
   };
 
   return (
@@ -525,11 +501,11 @@ export default function RFQBuilderModal({
               <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
                 <button
                   type="button"
-                  onClick={handleExportJson}
+                  onClick={handleDownloadPdfCopy}
                   className="flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />
-                  <span>Download Tender Copy (JSON)</span>
+                  <span>Download Tender Copy (PDF)</span>
                 </button>
 
                 <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 w-full sm:w-auto sm:ml-auto">

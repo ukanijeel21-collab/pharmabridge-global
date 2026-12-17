@@ -17,7 +17,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
     {
       id: 'orthopedic-export',
       icon: Activity,
-      image: '/images/orthopedic-supports.jpg',
+      image: './images/orthopedic-supports.jpg',
       title: 'Orthopedic Soft Goods & Supports',
       subtitle: 'Lightweight, Flat-Pack Rehabilitation & Bracing (HSN 9021)',
       description: 'High-margin, zero-expiry orthopedic supports and splints engineered with breathable neoprene and elastic compression fabrics for pharmacies, physio clinics, and medical distributors.',
@@ -27,18 +27,18 @@ export default function ServicesSection({ onOpenRfqModal }) {
         'Wrist Splints, Thumb Spica & Ankle Binders',
         'Flat-pack retail & hospital boxes with zero expiry risk'
       ],
-      badge: 'HSN 9021 • Zero Expiry'
+      badge: 'HSN 9021 â€¢ Zero Expiry'
     },
     {
       id: 'medical-disposables',
       icon: Syringe,
-      image: '/images/portfolio-showcase.jpg',
+      image: './images/portfolio-showcase.jpg',
       title: 'Compact Surgical Consumables',
       subtitle: 'High-Volume Repeat Disposables (HSN 9018 / 3005 / 4015)',
       description: 'Compact, high-turnover sterile and non-sterile clinical consumables for hospitals, surgical centers, and regional medical wholesalers.',
       features: [
         'Nitrile & Latex Gloves (EN 455, ASTM D6319)',
-        'Disposable Syringes (2–10ml), IV Cannulas & Infusion Sets',
+        'Disposable Syringes (2â€“10ml), IV Cannulas & Infusion Sets',
         '3-Ply & N95 Masks, Gauze Swabs, Crepe Bandages & Paper Tape',
         'Foley Catheters, Urine Bags & Surgical Blades'
       ],
@@ -47,7 +47,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
     {
       id: 'hospital-linen',
       icon: Shirt,
-      image: '/images/hospital-uniforms.jpg',
+      image: './images/hospital-uniforms.jpg',
       title: 'Hospital Uniforms & Flat-Pack Linen',
       subtitle: 'Foldable Clinical Apparel & OT Textiles (HSN 6211 / 6302)',
       description: 'Easy-to-ship, foldable cotton and poly-cotton medical uniforms and reusable OT drapes with zero complex drug registration barriers.',
@@ -62,7 +62,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
     {
       id: 'pocket-diagnostics',
       icon: HeartPulse,
-      image: '/images/pocket-diagnostics.jpg',
+      image: './images/pocket-diagnostics.jpg',
       title: 'Pocket Diagnostics & Rapid Kits',
       subtitle: 'High Value-Per-Carton Devices & IVD Kits (HSN 9018 / 3822)',
       description: 'Compact diagnostic monitors, rapid lateral flow test kits, and vacutainer blood collection tubes calibrated for clinics, labs, and retail pharmacies.',
@@ -77,7 +77,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
     {
       id: 'private-label',
       icon: Boxes,
-      image: '/images/portfolio-showcase.jpg',
+      image: './images/portfolio-showcase.jpg',
       title: 'OEM & Private Label Packaging',
       subtitle: 'Custom Branding, Buyer Artwork & Retail Barcoding',
       description: 'Launch your own medical supplies and orthopedic brand in your home market. We provide turnkey OEM manufacturing with customized box artwork, woven labels, and multilingual inserts.',
@@ -92,7 +92,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
     {
       id: 'custom-sourcing',
       icon: Search,
-      image: '/images/logistics-export.jpg',
+      image: './images/logistics-export.jpg',
       title: 'Mixed-SKU Consolidated Sourcing',
       subtitle: 'Air Courier, LCL & Full-Container Export Dispatch',
       description: 'Combine orthopedic braces, surgical disposables, hospital linen, and pocket diagnostics in a single consolidated shipment to optimize freight and customs clearance.',
@@ -123,7 +123,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
           </p>
         </div>
 
-        {/* 6 Services Grid (Clean MedsPrimeHub Style — Minimal Icons & Scroll Animation) */}
+        {/* 6 Services Grid (Clean MedsPrimeHub Style â€” Minimal Icons & Scroll Animation) */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {services.map((service, index) => {
             const Icon = service.icon;
