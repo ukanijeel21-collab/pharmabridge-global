@@ -4,10 +4,10 @@ import {
   FileSpreadsheet,
   ArrowRight,
   Package,
-  Layers,
-  FlaskConical,
-  Factory,
-  Stethoscope,
+  Accessibility,
+  Syringe,
+  Shirt,
+  Activity,
   PhoneCall,
   ChevronLeft,
   ChevronRight
@@ -16,22 +16,22 @@ import {
 export default function Hero({ onOpenRfqModal }) {
   const slides = [
     {
-      image: '/images/lab-manufacturing.jpg',
-      badge: 'State-of-the-Art Cleanroom Manufacturing',
-      headline: 'Certified WHO-GMP Sterile Formulations & Critical Therapeutics',
-      subtext: 'High-speed automated tablet compression, lyophilized injection filling, and complete eCTD Modules 1-5 documentation ready for instant tender submission.'
+      image: '/images/orthopedic-supports.jpg',
+      badge: 'Orthopedic Soft Goods & Supports • HSN 9021',
+      headline: 'Zero-Expiry Flat-Pack Orthopedic Braces, Belts & Splints',
+      subtext: 'High-margin elastic knee caps, hinged knee braces, LS belts, cervical collars, posture correctors, and wrist/ankle supports ready for rapid global export.'
     },
     {
       image: '/images/portfolio-showcase.jpg',
-      badge: 'Hospital & Healthcare Disposables',
-      headline: 'Medical Grade Nitrile Gloves, Safety IV Cannulas & Syringes',
-      subtext: 'Full CE MDR 2017/745 Class I & IIa compliance, EN 455, ASTM D6319 certified. Supplying institutional hospital chains and humanitarian relief programs.'
+      badge: 'Compact Surgical Consumables & Disposables',
+      headline: 'EO-Sterile Syringes, IV Cannulas, Gloves, Masks & Gauze',
+      subtext: 'ISO 13485 & CE MDR certified hospital consumables packed in space-saving master cartons for steady monthly institutional repeat orders.'
     },
     {
-      image: '/images/logistics-export.jpg',
-      badge: 'Global Export & Cold-Chain Logistics',
-      headline: 'Direct Air & Ocean Freight to 45+ Countries Worldwide',
-      subtext: 'USDMF and CEP certified active substances and finished formulations shipped under validated temperature control with complete COA & export documentation.'
+      image: '/images/hospital-uniforms.jpg',
+      badge: 'Hospital Uniforms & Pocket Diagnostics',
+      headline: 'OT Scrub Suits, Lab Coats, Pulse Oximeters & Rapid Test Kits',
+      subtext: 'Foldable cotton/poly-cotton hospital apparel (zero medical registration barriers) alongside high-value pocket diagnostic monitors and rapid test kits.'
     }
   ];
 
@@ -57,14 +57,14 @@ export default function Hero({ onOpenRfqModal }) {
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
-            Global Pharmaceutical Export & Hospital Supplies.{' '}
+            Global Surgical, Orthopedic &amp; Hospital Supplies.{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00a8cc] via-teal-600 to-sky-800">
-              Direct. Certified. Reliable.
+              Compact. Certified. Reliable.
             </span>
           </h1>
 
           <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
-            PharmaBridge Global is an accredited international supplier of WHO-GMP finished formulations, bulk APIs, and CE-certified medical disposables for hospital groups, ministries of health, and pharmaceutical distributors worldwide.
+            PharmaBridge Global is an accredited international exporter of orthopedic soft goods, compact surgical disposables, hospital uniforms &amp; linen, and pocket diagnostic kits for clinics, hospitals, and distributors worldwide.
           </p>
 
           {/* Action CTAs */}
@@ -83,7 +83,7 @@ export default function Hero({ onOpenRfqModal }) {
               className="w-full sm:w-auto flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-6 py-3.5 rounded-full font-bold text-sm shadow-xs transition-all hover:border-slate-400"
             >
               <Package className="w-4 h-4 text-[#00a8cc]" />
-              <span>Browse Products & APIs</span>
+              <span>Browse Medical Supplies</span>
             </a>
 
             <button
@@ -172,22 +172,22 @@ export default function Hero({ onOpenRfqModal }) {
           </div>
         </div>
 
-        {/* 4 Core Divisions Grid (Clean Minimal MedsPrimeHub Style — No Heavy Photos) */}
+        {/* 4 Core Divisions Grid (Matching Exact 4 New Categories) */}
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <Reveal delay={0}>
             <a href="#products" className="block h-full bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:shadow-lg hover:border-[#00a8cc]/50 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-sky-50 text-[#00a8cc] flex items-center justify-center mb-4 group-hover:bg-[#00a8cc] group-hover:text-white transition-colors">
-                <Package className="w-5 h-5" />
+                <Accessibility className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#00a8cc]">
-                Solid Orals &amp; Lyophilized Vials
+                HSN: 9021 • Zero Expiry
               </span>
-              <h3 className="text-base font-bold text-slate-900 mt-1">Finished Formulations</h3>
+              <h3 className="text-base font-bold text-slate-900 mt-1">Orthopedic Soft Goods</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
-                Tablets, capsules, vials, oncology, and antibiotics with CTD Modules 1-5 dossiers.
+                Knee caps, hinged braces, LS belts, cervical collars, posture correctors &amp; splints.
               </p>
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-[#00a8cc]">
-                <span>Bioequivalent batches</span>
+                <span>Flat-pack high margin</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </a>
@@ -196,17 +196,17 @@ export default function Hero({ onOpenRfqModal }) {
           <Reveal delay={80}>
             <a href="#products" className="block h-full bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:shadow-lg hover:border-teal-500/50 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-4 group-hover:bg-teal-600 group-hover:text-white transition-colors">
-                <Stethoscope className="w-5 h-5" />
+                <Syringe className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-teal-600">
-                Hospital Disposables
+                HSN: 9018 / 3005 / 4015
               </span>
-              <h3 className="text-base font-bold text-slate-900 mt-1">Medical Disposables</h3>
+              <h3 className="text-base font-bold text-slate-900 mt-1">Surgical Consumables</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
-                Nitrile gloves, safety IV cannulas, 3-part syringes, and infusion sets (CE Class I &amp; IIa).
+                Syringes, IV cannulas, gloves, N95 masks, gauze swabs, bandages, catheters &amp; blades.
               </p>
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-teal-600">
-                <span>ISO 13485 QMS</span>
+                <span>Monthly repeat orders</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </a>
@@ -215,36 +215,36 @@ export default function Hero({ onOpenRfqModal }) {
           <Reveal delay={160}>
             <a href="#products" className="block h-full bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:shadow-lg hover:border-indigo-500/50 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
-                <FlaskConical className="w-5 h-5" />
+                <Shirt className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">
-                Active Substances &amp; Chemicals
+                HSN: 6211 / 6302
               </span>
-              <h3 className="text-base font-bold text-slate-900 mt-1">APIs &amp; Intermediates</h3>
+              <h3 className="text-base font-bold text-slate-900 mt-1">Hospital Uniforms &amp; Linen</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
-                Cisplatin, Metformin, Amoxicillin, Atorvastatin with USDMF, CEP, and low-impurity profile.
+                OT scrub suits, doctor lab coats, nursing uniforms, patient gowns &amp; surgical drapes.
               </p>
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-indigo-600">
-                <span>CEP &amp; USDMF Grades</span>
+                <span>Zero compliance barriers</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </a>
           </Reveal>
 
           <Reveal delay={240}>
-            <a href="#services" className="block h-full bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:shadow-lg hover:border-emerald-500/50 hover:-translate-y-1 transition-all duration-300 group">
+            <a href="#products" className="block h-full bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:shadow-lg hover:border-emerald-500/50 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
-                <Factory className="w-5 h-5" />
+                <Activity className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-600">
-                Private Label &amp; Toll Mfg
+                HSN: 9018 / 3822
               </span>
-              <h3 className="text-base font-bold text-slate-900 mt-1">Contract Manufacturing</h3>
+              <h3 className="text-base font-bold text-slate-900 mt-1">Pocket Diagnostics &amp; Kits</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
-                Custom formulations, localized blister packaging (Alu-Alu, Bottles), and multilingual leaflets.
+                Pulse oximeters, IR thermometers, BP monitors, rapid test kits &amp; vacutainer tubes.
               </p>
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-emerald-600">
-                <span>Turnkey Brand Launch</span>
+                <span>High value per carton</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </a>

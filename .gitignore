@@ -5,3 +5,6 @@ received_pdfs/
 Pharmabridge_Inquiries.xlsx
 Pharmabridge_Inquiries.csv
 cloudflared.exe
+
+# Local Netlify folder
+.netlify

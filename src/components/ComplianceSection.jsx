@@ -49,7 +49,7 @@ export default function ComplianceSection({ onOpenRfqModal }) {
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              CTD / eCTD Dossier Modules (1 - 5)
+              ISO / CE Technical Documentation
             </button>
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function ComplianceSection({ onOpenRfqModal }) {
                   Need Fast-Track Dossier Packs for National Tenders?
                 </h4>
                 <p className="text-xs text-sky-800 mt-1">
-                  We prepare customized eCTD / ACTD registration packages within 24 to 48 hours for ministry submissions.
+                  We prepare customized CE / ISO 13485, Free Sale Certificate, and COA packages within 24 to 48 hours for customs and tender submissions.
                 </p>
               </div>
               <button

@@ -52,27 +52,27 @@ export default function Footer({ onOpenRfqModal }) {
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
                 <a href="#services" className="hover:text-white transition-colors">
-                  Pharmaceutical Export
+                  Orthopedic Soft Goods (HSN 9021)
                 </a>
               </li>
               <li>
                 <a href="#products" className="hover:text-white transition-colors">
-                  Medical Disposable Supplies
+                  Surgical Consumables &amp; Disposables
                 </a>
               </li>
               <li>
                 <a href="#products" className="hover:text-white transition-colors">
-                  Active Pharmaceutical Ingredients (APIs)
+                  Hospital Uniforms &amp; Linen
+                </a>
+              </li>
+              <li>
+                <a href="#products" className="hover:text-white transition-colors">
+                  Pocket Diagnostics &amp; Rapid Kits
                 </a>
               </li>
               <li>
                 <a href="#services" className="hover:text-white transition-colors">
-                  Contract &amp; Toll Manufacturing
-                </a>
-              </li>
-              <li>
-                <a href="#services" className="hover:text-white transition-colors">
-                  Private Label &amp; Turnkey Packaging
+                  OEM &amp; Private Label Packaging
                 </a>
               </li>
               <li>
@@ -96,17 +96,17 @@ export default function Footer({ onOpenRfqModal }) {
               </li>
               <li>
                 <a href="#incoterms" className="hover:text-white transition-colors">
-                  Cold-Chain Air &amp; Sea Freight (2°C - 8°C)
+                  Ambient Air &amp; Sea Freight Consolidation
                 </a>
               </li>
               <li>
                 <a href="#compliance" className="hover:text-white transition-colors">
-                  WHO-GMP &amp; EU MDR Certification
+                  ISO 13485 &amp; CE MDR Certification
                 </a>
               </li>
               <li>
                 <a href="#compliance" className="hover:text-white transition-colors">
-                  eCTD Modules 1-5 Regulatory Dossiers
+                  Free Sale &amp; Quality Certificates
                 </a>
               </li>
               <li>

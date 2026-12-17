@@ -70,7 +70,7 @@ function drawCorporateFooter(doc) {
   doc.setFontSize(7.5);
   doc.setTextColor(15, 23, 42);
   doc.text(
-    'ACCREDITATIONS:  WHO-GMP  |  ISO 13485:2016  |  EU MDR 2017/745  |  eCTD MODULES 1-5  |  PHARMEXCIL & DGFT REGISTERED',
+    'ACCREDITATIONS:  ISO 13485:2016  |  CE MDR 2017/745  |  EN 455 / ASTM D6319  |  DGFT REGISTERED EXPORTER',
     pageWidth / 2,
     pageHeight - 21.2,
     { align: 'center' }

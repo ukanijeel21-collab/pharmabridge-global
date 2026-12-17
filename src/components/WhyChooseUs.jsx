@@ -16,28 +16,28 @@ const TABS = [
     id: 'portfolio',
     label: 'Wide Product Portfolio',
     icon: Package,
-    image: '/images/portfolio-showcase.jpg',
-    heading: 'Pharmaceutical Products Across Multiple Categories',
-    subtitle: 'Access a comprehensive spectrum of healthcare products through our vetted network.',
+    image: '/images/orthopedic-supports.jpg',
+    heading: 'Orthopedic, Surgical, Apparel & Diagnostic Supplies',
+    subtitle: 'Access 4 high-demand, space-saving medical export categories through one trusted partner.',
     points: [
-      'Finished Formulations (Tablets, Capsules, Syrups, Injections)',
-      'Active Pharmaceutical Ingredients (APIs) & Intermediates',
-      'Disposable Medical Products & Hospital Consumables',
-      'Streamlined access across multiple regulatory classifications'
+      'Orthopedic Soft Goods & Supports (HSN 9021 — Zero Expiry)',
+      'Compact Surgical Consumables & Disposables (HSN 9018 / 3005 / 4015)',
+      'Hospital OT Scrubs, Lab Coats & Flat-Pack Linen (HSN 6211 / 6302)',
+      'Pocket Diagnostics & Rapid Test Kits (HSN 9018 / 3822)'
     ]
   },
   {
     id: 'partners',
     label: 'Qualified Partners',
     icon: Award,
-    image: '/images/lab-manufacturing.jpg',
+    image: '/images/portfolio-showcase.jpg',
     heading: 'Rigorous Quality & Compliance Standards',
-    subtitle: 'We work strictly with certified manufacturers to safeguard your supply chain.',
+    subtitle: 'We work strictly with ISO 13485 & CE-certified manufacturers to safeguard your supply chain.',
     points: [
-      'WHO-GMP and ISO 13485 certified production facilities',
-      'Comprehensive batch documentation and Certificates of Analysis (COA)',
-      'Stringent quality audits prior to dispatch',
-      'Full transparency on manufacturing standards'
+      'ISO 13485, CE MDR & EO/Gamma sterile certified facilities',
+      'Comprehensive batch testing and Certificates of Analysis (COA)',
+      'Stringent pre-dispatch inspection for every carton',
+      'Zero-expiry flat-pack & non-regulated apparel options available'
     ]
   },
   {
@@ -46,39 +46,39 @@ const TABS = [
     icon: Globe2,
     image: '/images/logistics-export.jpg',
     heading: 'Trusted Partner for International Importers',
-    subtitle: 'Built specifically to serve global distributors, wholesalers, and healthcare institutions.',
+    subtitle: 'Built for compact air-courier, LCL, and full-container export efficiency.',
     points: [
-      'Experience serving markets across 45+ countries',
-      'Scalable order fulfillment from trial batches to container loads',
-      'Consistent supply continuity and transparent communication',
-      'Reliable lead-time management'
+      'Flat-pack & compact carton sizing to slash freight costs',
+      'Scalable order fulfillment from sample boxes to FCL loads',
+      'Consistent supply continuity for monthly repeat consumables',
+      'Reliable lead-time management across 45+ countries'
     ]
   },
   {
     id: 'sourcing',
     label: 'Custom Sourcing',
     icon: Search,
-    image: '/images/portfolio-showcase.jpg',
+    image: '/images/pocket-diagnostics.jpg',
     heading: 'Tailored Sourcing for Specific Market Needs',
-    subtitle: "Can't find the exact specification? We source it for you.",
+    subtitle: "Can't find the exact size, gauge, or kit? We source it for you.",
     points: [
-      'Custom composition, dosage strength, and packaging matching',
-      'Direct coordination with licensed manufacturers for specialized requests',
-      'Flexible Minimum Order Quantities (MOQs) for unique requirements',
+      'Custom needle gauges (16G–26G), glove grades & brace sizing',
+      'Direct coordination with licensed Indian medical manufacturers',
+      'Flexible Minimum Order Quantities (MOQs) for mixed cartons',
       'Rapid feasibility analysis and competitive quotation turnarounds'
     ]
   },
   {
     id: 'contract',
-    label: 'Contract Manufacturing',
+    label: 'Private Label OEM',
     icon: Factory,
-    image: '/images/lab-manufacturing.jpg',
-    heading: 'Private-Label & OEM Solutions',
-    subtitle: 'Build your own brand with our flexible manufacturing partnerships.',
+    image: '/images/hospital-uniforms.jpg',
+    heading: 'Private-Label & Custom Branding Solutions',
+    subtitle: 'Build your own hospital supply brand with our OEM manufacturing.',
     points: [
-      'Third-party manufacturing and custom formulation support',
-      'Private-label branding and custom artwork alignment',
-      'Strict confidentiality and IP protection agreements',
+      'Custom hospital logo embroidery on OT scrubs & lab coats',
+      'Private-label retail boxes for orthopedic braces & diagnostics',
+      'Strict confidentiality and brand artwork protection',
       'End-to-end production timeline tracking'
     ]
   },
@@ -90,9 +90,9 @@ const TABS = [
     heading: 'Hassle-Free Global Logistics & Documentation',
     subtitle: 'We streamline complex export procedures from our desk to your port.',
     points: [
-      'Expert handling of shipping documentation and eCTD dossier support',
-      'Secure, temperature-controlled, and export-grade packaging',
-      'Seamless coordination with freight forwarders and customs requirements',
+      'Accurate HSN classification (9021, 9018, 3005, 4015, 6211, 3822)',
+      'Compact moisture-barrier export-grade master cartons',
+      'Seamless coordination with air courier & sea freight forwarders',
       'End-to-end milestone tracking from order to delivery'
     ]
   }
@@ -122,8 +122,8 @@ export default function WhyChooseUs({ onOpenRfqModal }) {
               { value: '45', label: 'COUNTRIES SERVED' },
               { value: '12', label: 'YEARS OF EXPERIENCE' },
               { value: '500', label: 'BUSINESS CLIENTS' },
-              { value: '2000', label: 'PRODUCTS & SKUs' },
-              { value: '550', label: 'eCTD DOSSIERS' }
+              { value: '29', label: 'CORE EXPORT SKUs' },
+              { value: '100', label: 'ZERO EXPIRY LINES' }
             ].map((stat, idx) => (
               <div
                 key={stat.label}

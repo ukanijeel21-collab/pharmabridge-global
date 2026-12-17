@@ -3,28 +3,28 @@ import { HelpCircle, ChevronDown, ChevronUp, ArrowRight } from 'lucide-react';
 
 const FAQS = [
   {
-    q: 'What are your standard Minimum Order Quantities (MOQs) and can we mix products in one container?',
-    a: 'MOQs vary by dosage form and category (e.g., 500 g – 1 kg for high-potency oncology APIs, 10,000–25,000 vials for sterile injectables, and 100,000+ units for disposable syringes or gloves). Yes, we consolidate multiple SKUs into a single 20ft/40ft FCL or LCL air/sea consignment to optimize landed freight costs.'
+    q: 'What are your standard Minimum Order Quantities (MOQs) and can we mix products in one shipment?',
+    a: 'MOQs are flexible by product line (e.g., 100–300 pcs per size for orthopedic supports and hospital uniforms, 25,000–50,000 pcs for syringes or gloves, and 50–100 units for pulse oximeters or BP monitors). Yes, you can consolidate multiple SKUs across all 4 categories into a single air cargo, LCL, or 20ft/40ft FCL shipment.'
   },
   {
-    q: 'Do you provide Certificate of Analysis (COA), Free Sale Certificate (FSC), and eCTD Dossiers?',
-    a: 'Yes. Every export batch ships with a validated Batch COA, Packing List, Certificate of Origin, and Stability Data (Zone IVb). Full CTD / eCTD Modules 1–5, COPP, and FSC documentation are provided for ministry of health registrations and institutional tenders.'
+    q: 'What quality and export documents do you provide with each order?',
+    a: 'Every export consignment ships with ISO 13485 / CE / EN / ASTM quality certificates (where applicable), Batch Inspection Reports, Commercial Invoice, Packing List, Certificate of Origin, and Free Sale Certificate (FSC) for smooth customs clearance.'
   },
   {
     q: 'What payment terms do you accept for international B2B orders?',
-    a: 'We support standard international trade instruments including Confirmed Irrevocable Letter of Credit (L/C at sight), Telegraphic Transfer (T/T), and milestone-based contract manufacturing schedules for repeat institutional buyers.'
+    a: 'We support standard international trade instruments including Telegraphic Transfer (T/T: 30% advance, 70% against Bill of Lading / dispatch copy) and Confirmed Irrevocable Letter of Credit (L/C at sight) for large institutional orders.'
   },
   {
-    q: 'How do you handle cold-chain (2°C – 8°C) and temperature-sensitive shipments?',
-    a: 'Temperature-sensitive APIs, lyophilized vials, and biologics are packed in validated insulated thermal shippers with phase-change gel packs and calibrated USB temperature dataloggers, dispatched via priority air cargo corridors.'
+    q: 'Do your orthopedic supports, hospital linen, and disposables require cold-chain shipping?',
+    a: 'No! All our orthopedic soft goods (HSN 9021), hospital uniforms & linen (HSN 6211/6302), surgical disposables, and pocket diagnostics ship safely at ambient temperature via air express, LCL sea freight, or standard containers without expensive cold-chain logistics.'
   },
   {
-    q: 'Can we order under our own brand name (Private Label / OEM Manufacturing)?',
-    a: 'Yes. We provide complete turnkey third-party manufacturing with customized artwork, multilingual patient information leaflets, Alu-Alu / blister / HDPE packaging, and GS1 2D serialization barcoding.'
+    q: 'Can we order under our own brand name (OEM / Private Label)?',
+    a: 'Yes. We offer OEM branding and private-label packaging with your company logo, custom retail boxes, woven uniform labels, multilingual user manuals, and GS1 barcode stickers.'
   },
   {
     q: 'How quickly will we receive a commercial quotation after submitting an RFQ?',
-    a: 'Our export desk reviews all specifications and responds within 24–48 business hours with proforma pricing (FOB/CIF/CIP/DAP), lead times, and regulatory dossier readiness.'
+    a: 'Our export desk reviews your product list and responds within 24–48 business hours with proforma pricing (EXW/FOB/CIF/CIP), carton dimensions, and dispatch lead times.'
   }
 ];
 

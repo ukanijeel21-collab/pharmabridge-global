@@ -7,64 +7,40 @@ import {
   ChevronDown,
   ArrowRight,
   ArrowUpRight,
-  FlaskConical,
-  Bandage,
-  Stethoscope,
+  Accessibility,
   Syringe,
-  Scissors,
-  Pill,
-  Factory
+  Shirt,
+  Activity
 } from 'lucide-react';
 
 const PRODUCT_DROPDOWN_ITEMS = [
   {
-    id: 'apis',
-    title: 'API Solutions',
-    desc: 'USDMF & CEP certified active pharmaceutical ingredients and intermediates.',
-    count: '6 Active APIs',
-    icon: FlaskConical
+    id: 'orthopedic',
+    title: 'Orthopedic Soft Goods & Supports',
+    desc: 'Lightweight, flat-pack, zero-expiry braces, knee caps, LS belts & splints (HSN: 9021).',
+    count: '9 Products • HSN 9021',
+    icon: Accessibility
   },
   {
-    id: 'wound_care',
-    title: 'Wound-Care Products',
-    desc: 'Sterile surgical gauze swabs, hydrocolloid dressings, and medical tapes.',
-    count: '3 Product Lines',
-    icon: Bandage
-  },
-  {
-    id: 'disposables',
-    title: 'Hospital Disposable Products',
-    desc: 'Chemo-rated nitrile gloves, surgical latex gloves, N95 masks & SMS gowns.',
-    count: '4 Product Lines',
-    icon: Stethoscope
-  },
-  {
-    id: 'syringes',
-    title: 'Syringes & Injection Consumables',
-    desc: '3-part Luer Lock syringes, zero-dead-space insulin syringes & IV sets.',
-    count: '4 Product Lines',
+    id: 'consumables',
+    title: 'Surgical Consumables & Disposables',
+    desc: 'High-volume syringes, IV cannulas, gloves, masks, gauze, catheters & blades (HSN: 9018/3005/4015).',
+    count: '10 Products • Repeat Orders',
     icon: Syringe
   },
   {
-    id: 'devices',
-    title: 'Surgical Instruments & Medical Devices',
-    desc: 'Safety IV cannulas, CVC triple-lumen kits, endotracheal tubes & urine bags.',
-    count: '4 Device Lines',
-    icon: Scissors
+    id: 'uniforms',
+    title: 'Hospital Uniforms & Flat-Pack Linen',
+    desc: 'Foldable OT scrub suits, doctor lab coats, nursing tunics, patient gowns & drapes (HSN: 6211/6302).',
+    count: '5 Products • Easy Shipping',
+    icon: Shirt
   },
   {
-    id: 'formulations',
-    title: 'Finished Formulations',
-    desc: 'WHO-GMP sterile injectables, cephalosporins, carbapenems & tablets.',
-    count: '5 Formulations',
-    icon: Pill
-  },
-  {
-    id: 'contract_mfg',
-    title: 'Contract & Private Label Mfg',
-    desc: 'Turnkey OEM manufacturing, localized artwork, and Zone IVb dossiers.',
-    count: '2 OEM Services',
-    icon: Factory
+    id: 'diagnostics',
+    title: 'Pocket Diagnostics & Rapid Test Kits',
+    desc: 'Compact pulse oximeters, BP monitors, IR thermometers, rapid kits & vacutainers (HSN: 9018/3822).',
+    count: '5 Products • High Value',
+    icon: Activity
   }
 ];
 

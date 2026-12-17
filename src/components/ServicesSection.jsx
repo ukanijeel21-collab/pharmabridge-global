@@ -1,109 +1,108 @@
 import React from 'react';
 import Reveal from './Reveal';
 import {
-  Pill,
+  Activity,
   Syringe,
-  FlaskConical,
-  Factory,
+  Shirt,
+  HeartPulse,
   Boxes,
   Search,
   CheckCircle2,
   ArrowRight,
-  ShieldCheck,
-  FileCheck
+  ShieldCheck
 } from 'lucide-react';
 
 export default function ServicesSection({ onOpenRfqModal }) {
   const services = [
     {
-      id: 'pharma-export',
-      icon: Pill,
-      image: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=600&q=80',
-      title: 'Pharmaceutical Export',
-      subtitle: 'Finished Dosage Forms & Sterile Hospital Therapeutics',
-      description: 'Comprehensive supply of finished generic and branded formulations produced in WHO-GMP certified facilities. We handle everything from regulatory dossiers to temperature-controlled air/sea dispatch.',
+      id: 'orthopedic-export',
+      icon: Activity,
+      image: '/images/orthopedic-supports.jpg',
+      title: 'Orthopedic Soft Goods & Supports',
+      subtitle: 'Lightweight, Flat-Pack Rehabilitation & Bracing (HSN 9021)',
+      description: 'High-margin, zero-expiry orthopedic supports and splints engineered with breathable neoprene and elastic compression fabrics for pharmacies, physio clinics, and medical distributors.',
       features: [
-        'Solid Orals (Tablets, Capsules, Pellets)',
-        'Sterile Lyophilized Vials & Liquid Injectables',
-        'Hospital Critical Care, Antibiotics & Oncology',
-        'Full CTD / ACTD Modules 1 to 5 dossiers'
+        'Elastic Knee Caps, Hinged Braces & LS Belts',
+        'Soft Cervical Collars, Clavicle Braces & Arm Slings',
+        'Wrist Splints, Thumb Spica & Ankle Binders',
+        'Flat-pack retail & hospital boxes with zero expiry risk'
       ],
-      badge: 'WHO-GMP Formulations'
+      badge: 'HSN 9021 • Zero Expiry'
     },
     {
       id: 'medical-disposables',
       icon: Syringe,
-      image: 'https://images.unsplash.com/photo-1584744982491-665216d95f8b?auto=format&fit=crop&w=600&q=80',
-      title: 'Medical Disposable Supply',
-      subtitle: 'Hospital Consumables, PPE & Surgical Essentials',
-      description: 'High-volume production and export of certified clinical consumables for hospital groups, humanitarian NGOs, and national medical procurement agencies.',
+      image: '/images/portfolio-showcase.jpg',
+      title: 'Compact Surgical Consumables',
+      subtitle: 'High-Volume Repeat Disposables (HSN 9018 / 3005 / 4015)',
+      description: 'Compact, high-turnover sterile and non-sterile clinical consumables for hospitals, surgical centers, and regional medical wholesalers.',
       features: [
-        'Nitrile & Latex Gloves (EN 455, ASTM D6319, Chemo-rated)',
-        'Safety IV Cannulas, Infusion Sets & 3-Part Syringes',
-        'Surgical Drapes, Packs, Gauze & Wound Care',
-        'CE MDR 2017/745 Class I & IIa Certified'
+        'Nitrile & Latex Gloves (EN 455, ASTM D6319)',
+        'Disposable Syringes (2–10ml), IV Cannulas & Infusion Sets',
+        '3-Ply & N95 Masks, Gauze Swabs, Crepe Bandages & Paper Tape',
+        'Foley Catheters, Urine Bags & Surgical Blades'
       ],
       badge: 'CE Marked / ISO 13485'
     },
     {
-      id: 'api-supply',
-      icon: FlaskConical,
-      image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80',
-      title: 'API & Intermediate Supply',
-      subtitle: 'High-Purity Active Substances & Fine Chemicals',
-      description: 'Direct procurement of Active Pharmaceutical Ingredients and advanced intermediates from leading audited synthesis plants with complete analytical validation.',
+      id: 'hospital-linen',
+      icon: Shirt,
+      image: '/images/hospital-uniforms.jpg',
+      title: 'Hospital Uniforms & Flat-Pack Linen',
+      subtitle: 'Foldable Clinical Apparel & OT Textiles (HSN 6211 / 6302)',
+      description: 'Easy-to-ship, foldable cotton and poly-cotton medical uniforms and reusable OT drapes with zero complex drug registration barriers.',
       features: [
-        'Oncology APIs (Cisplatin, Carboplatin, Paclitaxel)',
-        'Cardiovascular, Antidiabetic & Antibacterial actives',
-        'USDMF, CEP and Written Confirmation (WC)',
-        'Nitrosamine risk assessment & low-impurity profile'
+        'Hospital OT Scrub Suits & Nursing Tunics',
+        'Doctor Lab Coats / Aprons (Half & Full Sleeve)',
+        'Tie-Back Patient Gowns in breathable hospital fabrics',
+        'Reusable OT Green/Blue Surgical Drapes & Towels'
       ],
-      badge: 'CEP / DMF Grades'
+      badge: 'HSN 6211 / 6302'
     },
     {
-      id: 'contract-mfg',
-      icon: Factory,
-      image: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=600&q=80',
-      title: 'Contract Manufacturing',
-      subtitle: 'Turnkey Formulations via Audited cGMP Facilities',
-      description: 'State-of-the-art toll manufacturing solutions tailored to institutional buyers, offering optimized batch economics, scalable capacities, and stringent in-process controls.',
+      id: 'pocket-diagnostics',
+      icon: HeartPulse,
+      image: '/images/pocket-diagnostics.jpg',
+      title: 'Pocket Diagnostics & Rapid Kits',
+      subtitle: 'High Value-Per-Carton Devices & IVD Kits (HSN 9018 / 3822)',
+      description: 'Compact diagnostic monitors, rapid lateral flow test kits, and vacutainer blood collection tubes calibrated for clinics, labs, and retail pharmacies.',
       features: [
-        'Dedicated sterile and non-sterile production blocks',
-        'Automated high-speed blister packing & carton packaging',
-        'Full analytical method validation & stability testing',
-        'Zone IVb (40°C / 75% RH) accelerated stability'
+        'Fingertip Pulse Oximeters & Upper-Arm Digital BP Monitors',
+        'Digital & Non-Contact IR Forehead Thermometers',
+        'Rapid Test Kits (UPT Pregnancy, Malaria, Dengue, Typhoid)',
+        'Vacuum Blood Collection Tubes (EDTA, SST, Plain, Citrate)'
       ],
-      badge: 'Scalable Batch Capacities'
+      badge: 'Compact High-Value'
     },
     {
       id: 'private-label',
       icon: Boxes,
-      image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80',
-      title: 'Third-Party & Private Label Manufacturing',
-      subtitle: 'Custom Packaging, Localized Branding & Market Access',
-      description: 'Launch your own pharmaceutical brand in your home market. We provide complete turnkey private label solutions including packaging artwork design, leaflet translation, and barcoding.',
+      image: '/images/portfolio-showcase.jpg',
+      title: 'OEM & Private Label Packaging',
+      subtitle: 'Custom Branding, Buyer Artwork & Retail Barcoding',
+      description: 'Launch your own medical supplies and orthopedic brand in your home market. We provide turnkey OEM manufacturing with customized box artwork, woven labels, and multilingual inserts.',
       features: [
-        'Buyer-specified branding, color themes & multilingual leaflets',
-        'Alu-Alu, Blister, HDPE bottle, and ampoule packaging',
-        'Batch serialization, GS1 DataMatrix & 2D verification',
-        'Free Sale Certificates (FSC) & legalizations'
+        'Buyer-specified branding, color themes & logo printing',
+        'Retail blister, polybag, and master export carton packing',
+        'GS1 barcode / EAN labeling & custom HS code marking',
+        'Free Sale Certificates (FSC) & CE / ISO documentation'
       ],
-      badge: 'Turnkey Brand Launch'
+      badge: 'Turnkey OEM Branding'
     },
     {
       id: 'custom-sourcing',
       icon: Search,
-      image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80',
-      title: 'Custom Product Sourcing',
-      subtitle: 'Global Tender Procurement & Rare Molecule Sourcing',
-      description: 'Specialized procurement desk for hard-to-find orphan drugs, hospital tender requirements, custom diagnostic reagents, and specialized institutional medical hardware.',
+      image: '/images/logistics-export.jpg',
+      title: 'Mixed-SKU Consolidated Sourcing',
+      subtitle: 'Air Courier, LCL & Full-Container Export Dispatch',
+      description: 'Combine orthopedic braces, surgical disposables, hospital linen, and pocket diagnostics in a single consolidated shipment to optimize freight and customs clearance.',
       features: [
-        'Rapid response within 24 to 48 hours for tender RFPs',
-        'Direct supplier verification and pre-audit inspection',
-        'Multimodal consolidated shipping to cut landed cost',
-        'Dedicated international trade manager & tender support'
+        'Rapid proforma quotation within 24 to 48 business hours',
+        'Direct factory inspection and pre-dispatch quality checks',
+        'Air express, LCL air/sea, and 20ft/40ft FCL consolidation',
+        'Dedicated international export desk & tender support'
       ],
-      badge: '24-48h Tender Response'
+      badge: '24-48h Quote Desk'
     }
   ];
 
@@ -120,7 +119,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
             Our Services for Hospitals, Clinics & Global Importers
           </h2>
           <p className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-            From single container loads to multi-year national ministry healthcare tenders, PharmaBridge provides accredited pharmaceutical sourcing with guaranteed compliance, strict cold-chain integrity, and direct desk contact.
+            From trial courier cartons to full-container institutional orders, PharmaBridge provides ISO 13485 & CE-certified orthopedic supports, surgical disposables, hospital linen, and pocket diagnostics with direct export desk support.
           </p>
         </div>
 
@@ -176,7 +175,7 @@ export default function ServicesSection({ onOpenRfqModal }) {
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </button>
                     <span className="text-[11px] font-medium text-slate-400">
-                      Dossier Ready
+                      Export Ready
                     </span>
                   </div>
                 </div>

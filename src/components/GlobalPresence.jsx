@@ -15,28 +15,28 @@ export default function GlobalPresence() {
       name: 'Europe & United Kingdom',
       hubs: 'Rotterdam, Hamburg, Felixstowe, Frankfurt Cargo City',
       status: 'Active CE MDR & GDP Supply',
-      focus: 'Medical Disposables, Oncology APIs, EU Written Confirmation batches',
+      focus: 'Surgical Disposables, Nitrile Gloves, Orthopedic Braces (CE MDR)',
       countries: 'Germany, Netherlands, France, Italy, UK, Poland'
     },
     {
       name: 'Middle East & GCC',
       hubs: 'Jebel Ali (Dubai), Jeddah, Dammam, Doha',
       status: 'Fast-Track Sea / Air Corridors',
-      focus: 'Hospital IV Cannulas, Antibiotics, Finished Formulations',
+      focus: 'Hospital IV Cannulas, Syringes, OT Scrub Suits & Lab Coats',
       countries: 'UAE, Saudi Arabia, Oman, Qatar, Kuwait, Jordan'
     },
     {
       name: 'Latin America (LATAM)',
       hubs: 'Santos, Callao, Manzanillo, Colon Free Trade Zone',
-      status: 'Cold-Chain Container Routes',
-      focus: 'Oncology therapeutics, Essential Medicines, Private Label Disposables',
+      status: 'Consolidated Sea & Air Routes',
+      focus: 'Orthopedic Supports, Surgical Blades, Private Label Disposables',
       countries: 'Brazil, Mexico, Colombia, Peru, Chile, Panama'
     },
     {
       name: 'Africa (Sub-Saharan & North)',
       hubs: 'Durban, Mombasa, Lagos, Alexandria, Casablanca',
       status: 'Institutional & Ministry Supply',
-      focus: 'WHO-Prequalified essential generics, Antimalarials, Gloves & Syringes',
+      focus: 'Rapid Diagnostic Kits (Malaria/Dengue/UPT), Gloves, Syringes & Linen',
       countries: 'South Africa, Kenya, Nigeria, Egypt, Ghana, Tanzania'
     },
     {

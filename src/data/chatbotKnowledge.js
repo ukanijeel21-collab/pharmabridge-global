@@ -1,17 +1,17 @@
 /**
  * PharmaBridge Global — Aria Export Specialist Knowledge Base
- * Trained for English, Hindi & Hinglish B2B buyer questions.
+ * Updated for Orthopedic Soft Goods, Surgical Consumables, Hospital Uniforms & Pocket Diagnostics.
  */
 
 export const BOT_NAME = 'Aria';
 
 export const QUICK_PROMPTS = [
-  { label: '💊 Which Medicines?', query: 'Which medicines and products do you sell?' },
+  { label: '🩺 Which Products?', query: 'Which products do you sell?' },
   { label: '🌐 About Website', query: 'What is your website for?' },
   { label: '💳 Payment Terms', query: 'What are your payment terms?' },
   { label: '🧪 Sample Policy', query: 'Do you provide product samples?' },
   { label: '📦 MOQ & Mixing', query: 'What is the minimum order quantity (MOQ)?' },
-  { label: '🛡️ Certifications', query: 'What certifications and dossiers do you provide?' }
+  { label: '🛡️ Certifications', query: 'What certifications do you provide?' }
 ];
 
 export const KNOWLEDGE_TOPICS = [
@@ -23,7 +23,7 @@ export const KNOWLEDGE_TOPICS = [
     title: 'Hi! I’m Aria 👋',
     reply:
       'Hi there! I’m Aria, your PharmaBridge Global Export Specialist 😊 How can I help you today?\n\n' +
-      'You can ask me what we export, search any medicine or API (like Ceftriaxone, Cisplatin, or Nitrile Gloves), or check our MOQ, payment terms, samples, and shipping!'
+      'You can ask me about our Orthopedic Braces, Surgical Consumables, Hospital Uniforms, or Pocket Diagnostics (like Pulse Oximeters, BP Monitors, Syringes, or Knee Caps), plus MOQs, payment terms, and shipping!'
   },
   {
     id: 'about_website',
@@ -43,40 +43,38 @@ export const KNOWLEDGE_TOPICS = [
     keywords: ['website', 'purpose', 'company', 'about', 'pharmabridge', 'business', 'exporter'],
     title: 'Welcome to PharmaBridge Global 🌐',
     reply:
-      'Great question! 😊 PharmaBridge Global is an international B2B pharmaceutical & hospital supply export portal based in India.\n\n' +
-      '🏥 Who We Serve: Hospitals, clinics, pharmaceutical importers, distributors, and Ministries of Health across 45+ countries.\n' +
-      '💊 What We Supply: WHO-GMP finished formulations, USDMF/CEP active pharmaceutical ingredients (APIs), CE-marked medical disposables, surgical devices, and private-label contract manufacturing.\n\n' +
-      'You can browse our catalog, download our official PDF brochure, or send a formal quotation request straight to our export desk! ✨'
+      'Great question! 😊 PharmaBridge Global is an international B2B medical supplies & healthcare equipment export portal based in India.\n\n' +
+      '🏥 Who We Serve: Hospitals, clinics, surgical distributors, medical importers, and pharmacies across 45+ countries.\n' +
+      '📦 What We Supply: Orthopedic Soft Goods (HSN 9021), Compact Surgical Consumables (HSN 9018/3005/4015), Hospital Uniforms & Linen (HSN 6211/6302), and Pocket Diagnostics & Rapid Test Kits (HSN 9018/3822).\n\n' +
+      'You can browse our catalog, download our PDF brochure, or send a quotation request straight to our export desk! ✨'
   },
   {
-    id: 'all_medicines',
+    id: 'all_products',
     priority: 10,
     phrases: [
       'which medicine',
       'what medicine',
-      'which medicines',
-      'what medicines',
+      'which product',
+      'what product',
       'what products',
       'which products',
       'what do you sell',
       'product list',
-      'medicine list',
-      'dawai',
-      'dawaiya',
-      'dawa',
+      'kya bechte ho',
+      'kon kon sa',
       'catalog',
       'brochure'
     ],
-    keywords: ['medicine', 'medicines', 'drugs', 'tablets', 'injections', 'products', 'portfolio', 'list', 'sell', 'supply'],
-    title: 'Our Certified Medicines & Medical Supplies 💊',
+    keywords: ['products', 'product', 'items', 'supplies', 'portfolio', 'list', 'sell', 'supply', 'orthopedic', 'surgical', 'uniforms', 'diagnostics'],
+    title: 'Our 4 Certified Medical Supply Divisions 🩺',
     reply:
-      'We supply a wide range of WHO-GMP & CE certified healthcare products across 7 main divisions 😊 Here is a quick overview:\n\n' +
-      '1️⃣ Finished Formulations: Ceftriaxone 1g/2g, Meropenem 500mg/1g, Azithromycin 250/500mg, Pantoprazole 40mg, Amoxicillin + Clavulanate 625mg/1g.\n' +
-      '2️⃣ API Solutions: Cisplatin, Carboplatin, Metformin HCl, Amoxicillin Trihydrate, Atorvastatin, Paracetamol DC 90%.\n' +
-      '3️⃣ Hospital Disposables & Syringes: Nitrile & Latex Gloves, 3-Part Syringes, Insulin Syringes, Safety IV Cannulas, Infusion Sets, N95 Masks & Gowns.\n' +
-      '4️⃣ Wound-Care & Surgical Devices: Sterile Gauze Swabs, Hydrocolloid Dressings, CVC Triple-Lumen Kits, Endotracheal Tubes.\n\n' +
-      'Here are a few popular items — or just type any medicine name to check its specs! 👇',
-    featuredIds: ['form-ceftriaxone', 'api-cisplatin', 'disp-nitrile-gloves']
+      'We specialize in compact, high-demand B2B medical exports across 4 core categories 😊\n\n' +
+      '1️⃣ Orthopedic Soft Goods (HSN 9021): Elastic Knee Caps, Hinged Knee Braces, LS Belts, Abdominal Belts, Cervical Collars, Posture Correctors, Arm Slings, Wrist/Thumb Splints, Ankle Binders.\n' +
+      '2️⃣ Surgical Consumables (HSN 9018/3005/4015): Syringes, IV Cannulas, Infusion & Scalp Vein Sets, Gloves, Masks, Gauze Swabs, Crepe Bandages, Paper Tape, Foley Catheters & Surgical Blades.\n' +
+      '3️⃣ Hospital Uniforms & Linen (HSN 6211/6302): OT Scrub Suits, Doctor Lab Coats, Nursing Uniforms, Patient Gowns, OT Surgical Drapes.\n' +
+      '4️⃣ Pocket Diagnostics & Kits (HSN 9018/3822): Pulse Oximeters, Digital/IR Thermometers, BP Monitors, Rapid Test Kits, Vacutainer Tubes.\n\n' +
+      'Here are a few popular items — or just type any product name to check its specs! 👇',
+    featuredIds: ['ortho-ls-belt', 'cons-syringes', 'diag-pulse-oximeter']
   },
   {
     id: 'pricing_quote',
@@ -85,7 +83,7 @@ export const KNOWLEDGE_TOPICS = [
     keywords: ['price', 'cost', 'rate', 'quote', 'quotation', 'rfq', 'pricing', 'budget'],
     title: 'How Commercial Pricing & Quotations Work 💰',
     reply:
-      'Happy to help with pricing! 😊 Since we supply bulk B2B export orders, exact pricing depends on your order volume, packaging type, Incoterm (FOB/CIF/CIP/DAP), and destination port.\n\n' +
+      'Happy to help with pricing! 😊 Since we supply bulk B2B export orders, exact pricing depends on your order volume, packaging, Incoterm (FOB/CIF/CIP/DAP), and destination.\n\n' +
       'Simply add the products you need to your RFQ Basket (or click Request Quotation below) — our export desk sends an official Proforma Quotation PDF within 24 hours! 📄✨'
   },
   {
@@ -96,11 +94,10 @@ export const KNOWLEDGE_TOPICS = [
     title: 'Flexible B2B Payment Terms 💳',
     reply:
       'Of course! We keep our payment process transparent and comfortable for our international partners 🤝 Here are our standard terms:\n\n' +
-      '🏦 Telegraphic Transfer (T/T): 30% advance when confirming your Proforma Invoice, and the remaining 70% against the scanned Bill of Lading (B/L) or Airway Bill.\n' +
-      '📜 Letter of Credit (L/C): Confirmed Irrevocable L/C at sight from a prime international bank for institutional & tender orders.\n' +
-      '🏭 OEM / Private Label: 40% advance upon artwork sign-off, and 60% before dispatch.\n' +
-      '💱 Currencies Accepted: USD, EUR, GBP, and AED.\n\n' +
-      'Have a preferred payment structure in mind? Let us know and our commercial team will gladly discuss it with you! 😊'
+      '🏦 Telegraphic Transfer (T/T): 30% advance upon Proforma Invoice confirmation, and 70% balance against scanned Bill of Lading (B/L) / Airway Bill copy.\n' +
+      '📜 Letter of Credit (L/C): Confirmed Irrevocable L/C at sight from a prime international bank for institutional/tender orders.\n' +
+      '🏭 Private Label / Custom Branding: 40% advance upon packaging/embroidery sign-off, and 60% prior to dispatch.\n' +
+      '💱 Currencies Accepted: USD, EUR, GBP, and AED.'
   },
   {
     id: 'samples',
@@ -109,57 +106,45 @@ export const KNOWLEDGE_TOPICS = [
     keywords: ['sample', 'samples', 'trial', 'testing', 'test', 'evaluation'],
     title: 'Product Samples & Quality Evaluation 🧪',
     reply:
-      'Yes, definitely! We completely understand how important it is to verify quality before placing a bulk order 😊\n\n' +
-      '📦 Evaluation Samples: Available for qualified hospitals, importers, and distributors.\n' +
-      '📄 Full Paperwork Included: Every sample comes with its Batch Certificate of Analysis (COA) and MSDS.\n' +
-      '💡 100% Adjustable Cost: Standard sample & courier charges apply upfront, and we happily credit 100% of that amount into your first commercial order!'
+      'Yes, definitely! We completely understand how important it is to inspect product quality before placing a bulk order 😊\n\n' +
+      '📦 Evaluation Samples: Available across orthopedic supports, surgical consumables, uniforms, and diagnostic devices.\n' +
+      '💡 100% Adjustable Cost: Standard sample & air-courier charges apply upfront, and we credit 100% of that amount into your first commercial order!'
   },
   {
     id: 'certifications',
     priority: 8,
-    phrases: ['quality certificate', 'who gmp', 'ectd dossier'],
-    keywords: ['certificate', 'certifications', 'who', 'gmp', 'iso', 'mdr', 'fda', 'coa', 'dossier', 'ectd', 'ctd', 'copp', 'fsc', 'quality'],
-    title: 'Quality Certifications & Dossiers 🛡️',
+    phrases: ['quality certificate', 'ce marked', 'iso 13485'],
+    keywords: ['certificate', 'certifications', 'iso', 'mdr', 'fda', 'ce', 'quality', 'hsn', 'sterile'],
+    title: 'Quality Certifications & Export Standards 🛡️',
     reply:
-      'Quality and regulatory compliance are at the heart of everything we export 🌟 Here’s what backs every shipment:\n\n' +
-      '✅ Certified Facilities: WHO-GMP, ISO 13485:2016 QMS, EU MDR 2017/745 (Class I, IIa & III), and USDMF / CEP.\n' +
-      '📑 Ready Export Documents: Batch COA, Free Sale Certificate (FSC), COPP, Certificate of Origin, and Zone IVb Stability Data.\n' +
-      '📂 Dossier Support: Complete CTD / ACTD / eCTD Modules 1–5 so your local Ministry of Health registration goes smoothly! 😊'
+      'Every product line meets strict international quality benchmarks 🌟\n\n' +
+      '✅ Medical Devices & Consumables: ISO 13485:2016, CE MDR / CE IVD, EN 455, ISO 7886-1, and EO/Gamma Sterility Certificates.\n' +
+      '✅ Orthopedic & Apparel: Zero-expiry flat-pack orthopedic goods (HSN 9021) and autoclave-safe hospital linen (HSN 6211/6302) with zero complex pharma registration barriers!'
   },
   {
     id: 'moq',
     priority: 8,
     phrases: ['minimum order', 'mixed container', 'minimum quantity'],
-    keywords: ['moq', 'minimum', 'quantity', 'container', 'fcl', 'lcl', 'mix', 'mixed'],
-    title: 'Flexible MOQs & Mixed Containers 📦',
+    keywords: ['moq', 'minimum', 'quantity', 'container', 'fcl', 'lcl', 'mix', 'mixed', 'carton'],
+    title: 'Flexible MOQs & Mixed Cartons 📦',
     reply:
-      'We try to stay as flexible as possible so both growing distributors and large hospital chains can work with us comfortably! 😊\n\n' +
-      '🧪 APIs: Starting from 500 g – 1 kg (for oncology APIs) up to 500–5,000 kg for bulk actives.\n' +
-      '💉 Finished Formulations: 10,000–25,000 vials (injectables) or 50,000–200,000 tablets.\n' +
-      '🧤 Medical Disposables: 15,000–100,000 pcs or 20ft/40ft container loads.\n' +
-      '🚢 Mixed Consignments: Yes! You can easily mix multiple products into a single LCL or FCL shipment to save on freight.'
+      'We keep our MOQs flexible so you can test and scale fast 😊\n\n' +
+      '🦴 Orthopedic Soft Goods: 300–500 pcs per item (flat-pack).\n' +
+      '🩹 Surgical Consumables: 10,000–50,000 pcs (compact master cartons).\n' +
+      '👕 Hospital Uniforms: 250–500 pcs/sets.\n' +
+      '🩺 Pocket Diagnostics: 100–300 units (devices) or 5,000 rapid tests.\n' +
+      '🚢 Mixed Shipments: Yes! You can combine multiple categories into a single air or sea consignment.'
   },
   {
     id: 'shipping',
     priority: 8,
-    phrases: ['delivery time', 'lead time', 'cold chain', 'how long'],
-    keywords: ['ship', 'shipping', 'delivery', 'lead', 'days', 'incoterm', 'fob', 'cif', 'dap', 'ddp', 'cold', 'air', 'sea', 'freight'],
-    title: 'Global Shipping & Cold-Chain Care ✈️🚢',
+    phrases: ['delivery time', 'lead time', 'how long'],
+    keywords: ['ship', 'shipping', 'delivery', 'lead', 'days', 'incoterm', 'fob', 'cif', 'dap', 'ddp', 'air', 'sea', 'freight', 'courier'],
+    title: 'Global Shipping & Fast Dispatch ✈️🚢',
     reply:
-      'We take full care of your cargo from our warehouse right to your port! 🌍\n\n' +
-      '📋 Incoterms® 2020: EXW, FOB, CIF, CIP, DAP, and DDP — whichever suits your import setup best.\n' +
-      '⏱️ Dispatch Time: Around 15–25 business days for ready stock, and 45–75 days for custom private-label orders.\n' +
-      '❄️ Cold-Chain (2°C – 8°C): Temperature-sensitive products travel in validated thermal shippers with calibrated USB dataloggers via priority air freight.'
-  },
-  {
-    id: 'private_label',
-    priority: 8,
-    phrases: ['private label', 'contract manufacturing', 'own brand'],
-    keywords: ['oem', 'custom', 'brand', 'branding', 'packaging', 'contract', 'manufacturing'],
-    title: 'Your Brand, Our Manufacturing (OEM) 🏭✨',
-    reply:
-      'Building your own pharma or medical brand? We’d love to partner with you on that! 🤝\n\n' +
-      'We handle end-to-end Private Label & Contract Manufacturing — from custom packaging design and multilingual patient leaflets to Alu-Alu/blister/vial packing and GS1 2D serialization barcoding.'
+      'Because our products are compact and flat-pack, shipping is fast and cost-effective 🌍\n\n' +
+      '📋 Incoterms® 2020: EXW, FOB, CIF, CIP, DAP, and DDP.\n' +
+      '⏱️ Dispatch Time: 7–15 business days for standard stock; 25–40 days for custom private-label branding.'
   },
   {
     id: 'contact',
@@ -171,7 +156,7 @@ export const KNOWLEDGE_TOPICS = [
       'Our export team is always happy to talk with you personally 😊\n\n' +
       '💬 WhatsApp / Call: +91 9213620741\n' +
       '📧 Official Email: ukanijeel21@gmail.com\n\n' +
-      'Feel free to tap the WhatsApp button below for a quick chat, or click Request Quotation to send us your formal PDF inquiry!'
+      'Tap WhatsApp below for a quick chat, or click Request Quotation to send your formal PDF inquiry!'
   },
   {
     id: 'thanks',
@@ -180,7 +165,7 @@ export const KNOWLEDGE_TOPICS = [
     title: 'Always Happy to Help! 😊',
     reply:
       'You’re most welcome! 🤝 It’s always a pleasure assisting you.\n\n' +
-      'If you’d like a formal price quotation PDF or want to speak directly with our export manager on WhatsApp (+91 9213620741), just tap one of the buttons below anytime!'
+      'Whenever you’re ready for a price quotation PDF or want to chat on WhatsApp (+91 9213620741), just tap one of the buttons below!'
   }
 ];
 
@@ -198,11 +183,9 @@ export function findChatbotReply(userInput, productsList) {
   const raw = String(userInput || '').trim().toLowerCase();
   if (!raw) return null;
 
-  // Clean punctuation for accurate matching
   const cleaned = raw.replace(/[^a-z0-9\s/-]/g, ' ').replace(/\s+/g, ' ').trim();
   const tokens = cleaned.split(' ').filter((w) => w.length >= 2 && !STOP_WORDS.has(w));
 
-  // 1. Check high-priority phrase / topic matches first (like "what is your website for?", "which medicine?")
   let bestTopic = null;
   let bestScore = 0;
 
@@ -226,30 +209,30 @@ export function findChatbotReply(userInput, productsList) {
     }
   }
 
-  // 2. Search specific products by name, CAS#, or therapeutic area
-  const meaningfulTokens = tokens.filter((w) => w.length >= 3 && !['medicine', 'medicines', 'product', 'products', 'supply', 'supplies'].includes(w));
-  const matchedProducts = meaningfulTokens.length > 0
-    ? productsList.filter((p) => {
-        const name = p.name.toLowerCase();
-        const cas = (p.casNumber || '').toLowerCase();
-        const area = (p.therapeuticArea || '').toLowerCase();
-        return meaningfulTokens.some((w) => name.includes(w) || (cas && cas.includes(w)) || area.includes(w));
-      })
-    : [];
+  const meaningfulTokens = tokens.filter(
+    (w) => w.length >= 3 && !['medicine', 'medicines', 'product', 'products', 'supply', 'supplies'].includes(w)
+  );
+  const matchedProducts =
+    meaningfulTokens.length > 0
+      ? productsList.filter((p) => {
+          const name = p.name.toLowerCase();
+          const sub = (p.subtitle || '').toLowerCase();
+          const hsn = (p.hsnCode || '').toLowerCase();
+          return meaningfulTokens.some((w) => name.includes(w) || sub.includes(w) || (hsn && hsn.includes(w)));
+        })
+      : [];
 
-  // If user specifically asked for a product/molecule (and not about payment/website/samples)
   if (matchedProducts.length > 0 && bestScore < 10) {
     const top = matchedProducts.slice(0, 3);
     return {
-      title: `Great news! We have ${matchedProducts.length} matching item${matchedProducts.length > 1 ? 's' : ''} 💊`,
+      title: `Great news! We have ${matchedProducts.length} matching item${matchedProducts.length > 1 ? 's' : ''} 🩺`,
       reply:
-        'Here are the verified details from our export catalog 😊 You can add any of these straight into your quotation basket with one tap:',
+        'Here are the verified specifications from our export catalog 😊 You can add any of these straight into your quotation basket with one tap:',
       products: top,
       showActions: true
     };
   }
 
-  // 3. Return best matched Knowledge Topic
   if (bestTopic && bestScore > 0) {
     const featuredProducts = bestTopic.featuredIds
       ? productsList.filter((p) => bestTopic.featuredIds.includes(p.id))
@@ -262,12 +245,11 @@ export function findChatbotReply(userInput, productsList) {
     };
   }
 
-  // 4. Warm Human Fallback (Never hallucinates)
   return {
     title: 'I’d Love to Help You With That! 🤝',
     reply:
-      'I’m Aria from PharmaBridge Global 😊 I can tell you about what our website offers, our medicines & APIs, MOQs, payment terms, samples, certifications, and shipping.\n\n' +
-      'For any special requirement, our senior export team is also ready to assist you right on WhatsApp (+91 9213620741) or via Quotation Request below!',
+      'I’m Aria from PharmaBridge Global 😊 I can help with Orthopedic Supports, Surgical Consumables, Hospital Uniforms, Pocket Diagnostics, MOQs, payment terms, samples, and shipping.\n\n' +
+      'For any special requirement, our export team is also ready right on WhatsApp (+91 9213620741) or via Quotation Request below!',
     products: [],
     showActions: true
   };

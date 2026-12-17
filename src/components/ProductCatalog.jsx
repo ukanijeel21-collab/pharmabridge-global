@@ -100,8 +100,7 @@ export default function ProductCatalog({
         !searchQuery ||
         p.name.toLowerCase().includes(q) ||
         p.subtitle?.toLowerCase().includes(q) ||
-        p.therapeuticArea?.toLowerCase().includes(q) ||
-        p.casNumber?.toLowerCase().includes(q) ||
+        p.hsnCode?.toLowerCase().includes(q) ||
         p.tags?.some((t) => t.toLowerCase().includes(q));
 
       return matchesCategory && matchesLetter && matchesSearch;
@@ -180,15 +179,12 @@ export default function ProductCatalog({
 
   const getCategoryLabel = (cat) => {
     const map = {
-      apis: 'API Products',
-      wound_care: 'Wound-Care Products',
-      disposables: 'Hospital Disposables',
-      syringes: 'Syringes & Consumables',
-      devices: 'Surgical & Medical Devices',
-      formulations: 'Finished Formulations',
-      contract_mfg: 'Contract Manufacturing'
+      orthopedic: 'Orthopedic Soft Goods (HSN 9021)',
+      consumables: 'Surgical Consumables & Disposables',
+      uniforms: 'Hospital Uniforms & Linen',
+      diagnostics: 'Pocket Diagnostics & Rapid Kits'
     };
-    return map[cat] || 'Pharmaceutical Products';
+    return map[cat] || 'Medical & Hospital Supplies';
   };
 
   return (
@@ -200,7 +196,7 @@ export default function ProductCatalog({
             <div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
                 {selectedCategory === 'all'
-                  ? 'Pharmaceutical APIs & Medical Products'
+                  ? 'Medical Devices, Disposables & Hospital Supplies'
                   : activeCategoryObj.name}
               </h2>
               <nav aria-label="breadcrumb" className="mt-2 flex items-center gap-1.5 text-xs text-slate-500">
@@ -252,7 +248,7 @@ export default function ProductCatalog({
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search by a product, CAS#, or therapeutic category"
+                placeholder="Search by product name, HSN code (e.g. 9021, 9018), or category"
                 className="w-full pl-5 pr-12 py-3.5 bg-white border-2 border-[#00a8cc]/60 focus:border-[#00a8cc] rounded-full text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-4 focus:ring-[#00a8cc]/10 transition-all"
               />
               {searchQuery ? (
@@ -605,9 +601,9 @@ export default function ProductCatalog({
                           <p className="text-[11px] text-slate-500 mt-1">
                             {getCategoryLabel(product.category)}
                           </p>
-                          {(product.casNumber || product.moq) && (
+                          {(product.hsnCode || product.moq) && (
                             <p className="text-[10.5px] font-mono text-slate-400 mt-2 truncate">
-                              {product.casNumber ? `CAS: ${product.casNumber}` : `MOQ: ${product.moq}`}
+                              {product.hsnCode ? `HSN: ${product.hsnCode}` : ''} {product.moq ? `• MOQ: ${product.moq}` : ''}
                             </p>
                           )}
                         </div>
