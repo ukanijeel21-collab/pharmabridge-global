@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { incoterms } from '../data/incoterms';
+import { RFQ_INCOTERMS, RFQ_PRODUCT_CATEGORIES } from '../data/rfqOptions';
 import {
   FileText,
   Trash2,
@@ -50,8 +50,9 @@ export default function RFQBuilderModal({
     workEmail: '',
     dialCode: '+91',
     phone: '',
-    country: 'India',
+    country: '',
     companyName: '',
+    productCategory: RFQ_PRODUCT_CATEGORIES[0],
     incoterm: 'FOB',
     estimatedQuantity: '',
     notes: '',
@@ -100,9 +101,10 @@ export default function RFQBuilderModal({
       `Full Name: ${sanitize(formData.fullName)}\n` +
       `Work Email: ${sanitize(formData.workEmail)}\n` +
       `Phone Number: ${formData.dialCode} ${sanitize(formData.phone)}\n` +
-      `Country: ${sanitize(formData.country)}\n` +
+      `Destination Country & Port: ${sanitize(formData.country)}\n` +
       `Company Name: ${sanitize(formData.companyName)}\n` +
-      `Preferred Incoterm: ${formData.incoterm}\n\n` +
+      `Product Category: ${formData.productCategory}\n` +
+      `Shipping Terms (Incoterm): ${formData.incoterm}\n\n` +
       `SELECTED ITEMS (${rfqItems.length}):\n` +
       `${itemsList}\n\n` +
       `REQUIREMENT DETAILS:\n` +
@@ -155,7 +157,7 @@ export default function RFQBuilderModal({
 
     const selectedProductsSummary = rfqItems.length > 0
       ? rfqItems.map((item) => `${item.name} (${sanitize(itemQuantities[item.id] || item.moq || 'Standard MOQ')})`).join('; ')
-      : 'General Quotation Request';
+      : `${formData.productCategory} Inquiry`;
 
     // Save to Excel + Automatically email PDF to ukanijeel21@gmail.com
     const { submitInquiry } = await import('../utils/inquirySubmit');
@@ -372,20 +374,17 @@ export default function RFQBuilderModal({
 
                 <div>
                   <label className="block text-xs font-bold text-slate-700 mb-1">
-                    Country *
+                    Destination Country &amp; Port *
                   </label>
-                  <select
+                  <input
+                    type="text"
                     required
+                    maxLength={150}
                     value={formData.country}
                     onChange={(e) => setFormData({ ...formData, country: e.target.value })}
+                    placeholder="e.g., UAE – Jebel Ali, Kenya – Mombasa, UK – London"
                     className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:ring-2 focus:ring-[#00a8cc]/20 focus:border-[#00a8cc] focus:outline-none"
-                  >
-                    {COUNTRIES.map((c) => (
-                      <option key={c} value={c}>
-                        {c}
-                      </option>
-                    ))}
-                  </select>
+                  />
                 </div>
 
                 <div>
@@ -405,16 +404,33 @@ export default function RFQBuilderModal({
 
                 <div>
                   <label className="block text-xs font-bold text-slate-700 mb-1">
-                    Preferred Incoterm
+                    Product Category
+                  </label>
+                  <select
+                    value={formData.productCategory}
+                    onChange={(e) => setFormData({ ...formData, productCategory: e.target.value })}
+                    className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:ring-2 focus:ring-[#00a8cc]/20 focus:border-[#00a8cc] focus:outline-none"
+                  >
+                    {RFQ_PRODUCT_CATEGORIES.map((cat) => (
+                      <option key={cat} value={cat}>
+                        {cat}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-slate-700 mb-1">
+                    Shipping Terms (Incoterms)
                   </label>
                   <select
                     value={formData.incoterm}
                     onChange={(e) => setFormData({ ...formData, incoterm: e.target.value })}
                     className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:ring-2 focus:ring-[#00a8cc]/20 focus:border-[#00a8cc] focus:outline-none"
                   >
-                    {incoterms.map((term) => (
-                      <option key={term.code} value={term.code}>
-                        {term.code} — {term.name}
+                    {RFQ_INCOTERMS.map((term) => (
+                      <option key={term.value} value={term.value}>
+                        {term.label}
                       </option>
                     ))}
                   </select>
@@ -523,7 +539,7 @@ export default function RFQBuilderModal({
                     className="order-1 sm:order-2 flex items-center justify-center gap-2 bg-[#00a8cc] hover:bg-[#0092b3] disabled:opacity-60 text-white px-7 py-2.5 rounded-full text-xs font-bold shadow-md shadow-[#00a8cc]/25 transition-all hover:scale-[1.02] active:scale-[0.98]"
                   >
                     <Mail className="w-3.5 h-3.5" />
-                    <span>{isSubmitting ? 'Sending PDF...' : 'Submit Quotation Request'}</span>
+                    <span>{isSubmitting ? 'Sending PDF...' : 'Request Bulk FOB Quote'}</span>
                   </button>
                 </div>
               </div>

@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
+import { RFQ_INCOTERMS, RFQ_PRODUCT_CATEGORIES } from '../data/rfqOptions';
 import { products, categories } from '../data/products';
 import Reveal from './Reveal';
 import {
@@ -71,8 +72,10 @@ export default function ProductCatalog({
     workEmail: '',
     dialCode: '+91',
     phone: '',
-    country: 'India',
+    country: '',
     companyName: '',
+    productCategory: RFQ_PRODUCT_CATEGORIES[0],
+    incoterm: 'FOB',
     estimatedQuantity: '',
     notes: '',
     developmentTimeline: '',
@@ -125,7 +128,7 @@ export default function ProductCatalog({
     const { generateRFQPdf } = await import('../utils/pdfGenerator');
     const pdfObj = generateRFQPdf({
       referenceId: ref,
-      formData: { ...formData, incoterm: 'FOB' },
+      formData,
       rfqItems,
       itemQuantities: {}
     });
@@ -135,7 +138,7 @@ export default function ProductCatalog({
     const selectedProductsSummary =
       rfqItems.length > 0
         ? rfqItems.map((item) => `${item.name} (${item.moq || 'Standard MOQ'})`).join('; ')
-        : `${activeCategoryObj.name} Inquiry`;
+        : `${formData.productCategory} Inquiry`;
 
     const { submitInquiry } = await import('../utils/inquirySubmit');
     const result = await submitInquiry({
@@ -146,7 +149,7 @@ export default function ProductCatalog({
       phone: `${formData.dialCode} ${sanitize(formData.phone)}`,
       country: sanitize(formData.country),
       companyName: sanitize(formData.companyName),
-      incoterm: 'FOB',
+      incoterm: formData.incoterm,
       selectedProducts: selectedProductsSummary,
       estimatedQuantity: sanitize(formData.estimatedQuantity),
       subject: `RFQ - ${sanitize(formData.companyName)}`,
@@ -422,21 +425,19 @@ export default function ProductCatalog({
 
                       <div>
                         <label className="block text-[11px] font-bold text-slate-700 mb-1">
-                          Country
+                          Destination Country &amp; Port
                         </label>
                         <div className="relative">
                           <Globe2 className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-                          <select
+                          <input
+                            type="text"
+                            required
+                            maxLength={150}
                             value={formData.country}
                             onChange={(e) => setFormData({ ...formData, country: e.target.value })}
+                            placeholder="e.g., UAE – Jebel Ali, Kenya – Mombasa, UK – London"
                             className="w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:border-[#00a8cc] focus:outline-none"
-                          >
-                            {COUNTRIES.map((c) => (
-                              <option key={c} value={c}>
-                                {c}
-                              </option>
-                            ))}
-                          </select>
+                          />
                         </div>
                       </div>
 
@@ -456,6 +457,40 @@ export default function ProductCatalog({
                             className="w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:border-[#00a8cc] focus:outline-none"
                           />
                         </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-[11px] font-bold text-slate-700 mb-1">
+                          Product Category
+                        </label>
+                        <select
+                          value={formData.productCategory}
+                          onChange={(e) => setFormData({ ...formData, productCategory: e.target.value })}
+                          className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:border-[#00a8cc] focus:outline-none"
+                        >
+                          {RFQ_PRODUCT_CATEGORIES.map((cat) => (
+                            <option key={cat} value={cat}>
+                              {cat}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+
+                      <div>
+                        <label className="block text-[11px] font-bold text-slate-700 mb-1">
+                          Shipping Terms (Incoterms)
+                        </label>
+                        <select
+                          value={formData.incoterm}
+                          onChange={(e) => setFormData({ ...formData, incoterm: e.target.value })}
+                          className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:border-[#00a8cc] focus:outline-none"
+                        >
+                          {RFQ_INCOTERMS.map((term) => (
+                            <option key={term.value} value={term.value}>
+                              {term.label}
+                            </option>
+                          ))}
+                        </select>
                       </div>
 
                       {/* Accordion 1: Requirement Details */}
@@ -521,7 +556,7 @@ export default function ProductCatalog({
                         disabled={isSubmitting}
                         className="w-full py-3 bg-[#00a8cc] hover:bg-[#0092b3] disabled:opacity-60 text-white rounded-full text-xs font-bold shadow-md shadow-[#00a8cc]/20 transition-all"
                       >
-                        {isSubmitting ? 'Sending Official PDF...' : 'Submit'}
+                        {isSubmitting ? 'Sending Official PDF...' : 'Request Bulk FOB Quote'}
                       </button>
                     </form>
                   </div>
