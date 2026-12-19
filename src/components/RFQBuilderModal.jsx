@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { RFQ_INCOTERMS, RFQ_PRODUCT_CATEGORIES } from '../data/rfqOptions';
+import DestinationPortInput from './DestinationPortInput';
 import {
   FileText,
   Trash2,
@@ -372,20 +373,11 @@ export default function RFQBuilderModal({
                   </div>
                 </div>
 
-                <div>
-                  <label className="block text-xs font-bold text-slate-700 mb-1">
-                    Destination Country &amp; Port *
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    maxLength={150}
-                    value={formData.country}
-                    onChange={(e) => setFormData({ ...formData, country: e.target.value })}
-                    placeholder="e.g., UAE – Jebel Ali, Kenya – Mombasa, UK – London"
-                    className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:ring-2 focus:ring-[#00a8cc]/20 focus:border-[#00a8cc] focus:outline-none"
-                  />
-                </div>
+                <DestinationPortInput
+                  variant="modal"
+                  value={formData.country}
+                  onChange={(val) => setFormData({ ...formData, country: val })}
+                />
 
                 <div>
                   <label className="block text-xs font-bold text-slate-700 mb-1">
