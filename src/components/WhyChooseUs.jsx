@@ -20,7 +20,7 @@ const TABS = [
     heading: 'Orthopedic, Surgical, Apparel & Diagnostic Supplies',
     subtitle: 'Access 4 high-demand, space-saving medical export categories through one trusted partner.',
     points: [
-      'Orthopedic Soft Goods & Supports (HSN 9021 â€” Zero Expiry)',
+      'Orthopedic Soft Goods & Supports (HSN 9021 Ã¢â‚¬â€ Zero Expiry)',
       'Compact Surgical Consumables & Disposables (HSN 9018 / 3005 / 4015)',
       'Hospital OT Scrubs, Lab Coats & Flat-Pack Linen (HSN 6211 / 6302)',
       'Pocket Diagnostics & Rapid Test Kits (HSN 9018 / 3822)'
@@ -30,7 +30,7 @@ const TABS = [
     id: 'partners',
     label: 'Qualified Partners',
     icon: Award,
-    image: './images/portfolio-showcase.jpg',
+    image: './images/surgical-consumables.jpg',
     heading: 'Rigorous Quality & Compliance Standards',
     subtitle: 'We work strictly with ISO 13485 & CE-certified manufacturers to safeguard your supply chain.',
     points: [
@@ -44,7 +44,7 @@ const TABS = [
     id: 'supply',
     label: 'Global B2B Supply',
     icon: Globe2,
-    image: './images/logistics-export.jpg',
+    image: './images/sea-freight-export.jpg',
     heading: 'Trusted Partner for International Importers',
     subtitle: 'Built for compact air-courier, LCL, and full-container export efficiency.',
     points: [
@@ -62,7 +62,7 @@ const TABS = [
     heading: 'Tailored Sourcing for Specific Market Needs',
     subtitle: "Can't find the exact size, gauge, or kit? We source it for you.",
     points: [
-      'Custom needle gauges (16Gâ€“26G), glove grades & brace sizing',
+      'Custom needle gauges (16GÃ¢â‚¬â€œ26G), glove grades & brace sizing',
       'Direct coordination with licensed Indian medical manufacturers',
       'Flexible Minimum Order Quantities (MOQs) for mixed cartons',
       'Rapid feasibility analysis and competitive quotation turnarounds'
@@ -86,7 +86,7 @@ const TABS = [
     id: 'logistics',
     label: 'Export Coordination',
     icon: Ship,
-    image: './images/logistics-export.jpg',
+    image: './images/sea-freight-export.jpg',
     heading: 'Hassle-Free Global Logistics & Documentation',
     subtitle: 'We streamline complex export procedures from our desk to your port.',
     points: [

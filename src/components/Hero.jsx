@@ -17,31 +17,31 @@ export default function Hero({ onOpenRfqModal }) {
   const slides = [
     {
       image: './images/orthopedic-supports.jpg',
-      badge: 'Orthopedic Soft Goods & Supports • HSN 9021',
+      badge: 'Orthopedic Soft Goods & Supports â€¢ HSN 9021',
       headline: 'Zero-Expiry Flat-Pack Orthopedic Braces, Belts & Splints',
       subtext: 'High-margin elastic knee caps, hinged knee braces, LS belts, cervical collars, posture correctors, and wrist/ankle supports ready for rapid global sea export.'
     },
     {
-      image: './images/portfolio-showcase.jpg',
+      image: './images/surgical-consumables.jpg',
       badge: 'Compact Surgical Consumables & Disposables',
       headline: 'EO-Sterile Syringes, IV Cannulas, Gloves, Masks & Gauze',
       subtext: 'ISO 13485 & CE MDR certified hospital consumables packed in space-saving master cartons for steady monthly institutional repeat orders.'
     },
     {
       image: './images/hospital-uniforms.jpg',
-      badge: 'Hospital Uniforms & Flat-Pack Linen • HSN 6211 / 6302',
+      badge: 'Hospital Uniforms & Flat-Pack Linen â€¢ HSN 6211 / 6302',
       headline: 'OT Scrub Suits, Doctor Lab Coats, Patient Gowns & Drapes',
       subtext: 'Foldable cotton and poly-cotton hospital apparel with zero complex drug registration barriers, packed flat for economical sea container shipping.'
     },
     {
       image: './images/pocket-diagnostics.jpg',
-      badge: 'Pocket Diagnostics & Rapid Test Kits • HSN 9018 / 3822',
+      badge: 'Pocket Diagnostics & Rapid Test Kits â€¢ HSN 9018 / 3822',
       headline: 'Pulse Oximeters, Digital BP Monitors, Thermometers & Rapid Kits',
       subtext: 'High value-per-carton pocket diagnostic devices, vacutainer tubes, and rapid lateral flow test kits (UPT, Malaria, Dengue, Typhoid).'
     },
     {
-      image: './images/logistics-export.jpg',
-      badge: 'Bulk Sea Freight Export • 20ft & 40ft FCL / LCL',
+      image: './images/sea-freight-export.jpg',
+      badge: 'Bulk Sea Freight Export â€¢ 20ft & 40ft FCL / LCL',
       headline: 'Consolidated Ocean Container Logistics from Indian Seaports',
       subtext: 'Direct container loading from Nhava Sheva (JNPT) & Mundra to 248+ global seaports and inland dry ports with complete export documentation.'
     }
@@ -192,7 +192,7 @@ export default function Hero({ onOpenRfqModal }) {
                 <Accessibility className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#00a8cc]">
-                HSN: 9021 â€¢ Zero Expiry
+                HSN: 9021 Ã¢â‚¬Â¢ Zero Expiry
               </span>
               <h3 className="text-base font-bold text-slate-900 mt-1">Orthopedic Soft Goods</h3>
               <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
