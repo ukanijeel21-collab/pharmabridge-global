@@ -110,10 +110,6 @@ export default function IncotermsExplorer({ onOpenRfqModal }) {
               <span>
                 Sea Freight Transit: <strong className="text-slate-900">{selectedIncoterm.transitSea}</strong>
               </span>
-              <span>•</span>
-              <span>
-                Air Freight Transit: <strong className="text-slate-900">{selectedIncoterm.transitAir}</strong>
-              </span>
             </div>
 
             <button

@@ -94,12 +94,12 @@ export default function ServicesSection({ onOpenRfqModal }) {
       icon: Search,
       image: './images/logistics-export.jpg',
       title: 'Mixed-SKU Consolidated Sourcing',
-      subtitle: 'Air Courier, LCL & Full-Container Export Dispatch',
+      subtitle: 'LCL & Full-Container Sea Freight Export Dispatch',
       description: 'Combine orthopedic braces, surgical disposables, hospital linen, and pocket diagnostics in a single consolidated shipment to optimize freight and customs clearance.',
       features: [
         'Rapid proforma quotation within 24 to 48 business hours',
         'Direct factory inspection and pre-dispatch quality checks',
-        'Air express, LCL air/sea, and 20ft/40ft FCL consolidation',
+        'LCL consolidated sea cargo and 20ft/40ft FCL container loading',
         'Dedicated international export desk & tender support'
       ],
       badge: '24-48h Quote Desk'

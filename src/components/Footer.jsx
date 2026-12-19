@@ -91,12 +91,12 @@ export default function Footer({ onOpenRfqModal }) {
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
                 <a href="#incoterms" className="hover:text-white transition-colors">
-                  Incoterms® 2020 Rules (FOB, CIF, DAP)
+                  Incoterms® 2020 Rules (FOB, CIF)
                 </a>
               </li>
               <li>
                 <a href="#incoterms" className="hover:text-white transition-colors">
-                  Ambient Air &amp; Sea Freight Consolidation
+                  LCL &amp; FCL Sea Freight Consolidation
                 </a>
               </li>
               <li>

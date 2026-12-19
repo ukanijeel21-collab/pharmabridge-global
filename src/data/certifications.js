@@ -43,7 +43,7 @@ export const certifications = [
     id: 'qc-release',
     title: 'Pre-Shipment Independent QC & Batch Testing',
     badge: '100% Pre-Dispatch Quality Release',
-    description: 'Every consignment undergoes dimensional checks, endotoxin testing, visual particulate audits, sterility assurance sampling, and CoA parameter verification prior to container sealing and air/sea dispatch.',
+    description: 'Every consignment undergoes dimensional checks, endotoxin testing, visual particulate audits, sterility assurance sampling, and CoA parameter verification prior to container sealing and ocean freight dispatch.',
     authority: 'NABL Accredited Analytical Laboratories',
     scope: 'Sterility, Assay, Dissolution, Bioburden & Impurity Profiling'
   }

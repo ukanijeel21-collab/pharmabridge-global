@@ -21,7 +21,7 @@ export default function GlobalPresence() {
     {
       name: 'Middle East & GCC',
       hubs: 'Jebel Ali (Dubai), Jeddah, Dammam, Doha',
-      status: 'Fast-Track Sea / Air Corridors',
+      status: 'Fast-Track Direct Sea Corridors',
       focus: 'Hospital IV Cannulas, Syringes, OT Scrub Suits & Lab Coats',
       countries: 'UAE, Saudi Arabia, Oman, Qatar, Kuwait, Jordan'
     },
@@ -80,9 +80,9 @@ export default function GlobalPresence() {
             <span className="font-medium text-slate-600">Nhava Sheva (JNPT) • Mundra Port • Chennai Port</span>
           </div>
           <div className="flex items-center gap-2 font-bold text-slate-800">
-            <PlaneTakeoff className="w-4 h-4 text-teal-600" />
-            <span>Air Cargo Terminals:</span>
-            <span className="font-medium text-slate-600">Mumbai (BOM) • Delhi (DEL) • Hyderabad (HYD)</span>
+            <Anchor className="w-4 h-4 text-teal-600" />
+            <span>Container Modes:</span>
+            <span className="font-medium text-slate-600">20ft &amp; 40ft FCL • LCL Consolidated Sea Freight</span>
           </div>
         </div>
 

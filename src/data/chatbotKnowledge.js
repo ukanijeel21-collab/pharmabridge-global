@@ -83,7 +83,7 @@ export const KNOWLEDGE_TOPICS = [
     keywords: ['price', 'cost', 'rate', 'quote', 'quotation', 'rfq', 'pricing', 'budget'],
     title: 'How Commercial Pricing & Quotations Work 💰',
     reply:
-      'Happy to help with pricing! 😊 Since we supply bulk B2B export orders, exact pricing depends on your order volume, packaging, Incoterm (FOB/CIF/CIP/DAP), and destination.\n\n' +
+      'Happy to help with pricing! 😊 Since we supply bulk B2B export orders, exact pricing depends on your order volume, packaging, Incoterm (FOB / CIF), and destination seaport.\n\n' +
       'Simply add the products you need to your RFQ Basket (or click Request Quotation below) — our export desk sends an official Proforma Quotation PDF within 24 hours! 📄✨'
   },
   {
@@ -143,7 +143,7 @@ export const KNOWLEDGE_TOPICS = [
     title: 'Global Shipping & Fast Dispatch ✈️🚢',
     reply:
       'Because our products are compact and flat-pack, shipping is fast and cost-effective 🌍\n\n' +
-      '📋 Incoterms® 2020: EXW, FOB, CIF, CIP, DAP, and DDP.\n' +
+      '📋 Incoterms® 2020: FOB (Indian Port) and CIF (Destination Seaport) for LCL & 20ft/40ft FCL sea freight.\n' +
       '⏱️ Dispatch Time: 7–15 business days for standard stock; 25–40 days for custom private-label branding.'
   },
   {

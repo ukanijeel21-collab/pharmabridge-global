@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { Globe2, Anchor, Plane, Warehouse, PlusCircle } from 'lucide-react';
+import { Globe2, Anchor, Warehouse, PlusCircle } from 'lucide-react';
 
 let cachedPorts = null;
 let portsFetchPromise = null;
@@ -15,7 +15,10 @@ function loadPorts() {
         return res.json();
       })
       .then((data) => {
-        cachedPorts = Array.isArray(data) ? data : [];
+        const list = Array.isArray(data) ? data : [];
+        cachedPorts = list.filter(
+          (item) => item.type === 'Seaport' || item.type === 'Dry Port'
+        );
         return cachedPorts;
       })
       .catch(() => {
@@ -30,6 +33,13 @@ function normalize(str) {
   return String(str || '')
     .toLowerCase()
     .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function normalizeCode(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[\s-]+/g, '')
     .trim();
 }
 
@@ -68,31 +78,33 @@ function editDistance(a, b, maxDist = 2) {
   return prev[lenB];
 }
 
-function scorePortMatch(entry, q) {
+function scorePortMatch(entry, q, qCode) {
   const port = normalize(entry.port);
-  const code = normalize(entry.code);
+  const code = normalizeCode(entry.code);
   const country = normalize(entry.country);
   const full = normalize(formatPortLabel(entry));
 
-  // 1. Exact matches
-  if (code && code === q) return 100;
+  // 1. Exact code / port / country
+  if (code && qCode && code === qCode) return 100;
   if (port === q || country === q || full === q) return 95;
 
-  // 2. Starts-with matches
-  if (code && code.startsWith(q)) return 88;
+  // 2. Code starts-with (space & hyphen ignored)
+  if (code && qCode && code.startsWith(qCode)) return 88;
+
+  // 3. Name / country starts-with
   if (port.startsWith(q)) return 85;
   if (country.startsWith(q)) return 80;
 
   const targetWords = `${port} ${country}`.split(/[\s\-/(),]+/).filter(Boolean);
   if (targetWords.some((w) => w.startsWith(q))) return 75;
 
-  // 3. Substring matches
+  // 4. Substring matches
   if (port.includes(q)) return 65;
-  if (code && code.includes(q)) return 62;
+  if (code && qCode && code.includes(qCode)) return 62;
   if (country.includes(q)) return 58;
   if (full.includes(q)) return 55;
 
-  // 4. Multi-word & fuzzy/typo-tolerant matching
+  // 5. Multi-word & fuzzy/typo-tolerant matching
   const qWords = q.split(/\s+/).filter(Boolean);
   if (qWords.length > 0 && q.length >= 3) {
     let allWordsMatched = true;
@@ -100,7 +112,6 @@ function scorePortMatch(entry, q) {
 
     for (const qw of qWords) {
       if (qw.length < 2) continue;
-      // Direct substring or fuzzy word match
       const maxAllowed = qw.length >= 6 ? 2 : 1;
       let bestWordDist = maxAllowed + 1;
 
@@ -124,7 +135,6 @@ function scorePortMatch(entry, q) {
       return 45 - totalDist * 5;
     }
 
-    // Whole-phrase fuzzy check against port name (e.g., "jabel ali" vs "jebel ali port")
     const portDist = editDistance(q, port, 2);
     if (portDist <= 2) {
       return 40 - portDist * 5;
@@ -136,14 +146,10 @@ function scorePortMatch(entry, q) {
 
 const TYPE_STYLES = {
   Seaport: 'bg-sky-50 text-sky-700 border-sky-200',
-  'Air Cargo': 'bg-indigo-50 text-indigo-700 border-indigo-200',
   'Dry Port': 'bg-amber-50 text-amber-700 border-amber-200'
 };
 
 function PortTypeIcon({ type }) {
-  if (type === 'Air Cargo') {
-    return <Plane className="w-3.5 h-3.5 text-[#00a8cc] mt-0.5 flex-shrink-0" />;
-  }
   if (type === 'Dry Port') {
     return <Warehouse className="w-3.5 h-3.5 text-amber-600 mt-0.5 flex-shrink-0" />;
   }
@@ -186,21 +192,26 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
 
   const rawTrimmed = (value || '').trim();
   const normalizedQuery = normalize(value);
+  const normalizedQueryCode = normalizeCode(value);
+
+  const exactCodeEntry = useMemo(() => {
+    if (!normalizedQueryCode || normalizedQueryCode.length < 4) return null;
+    return ports.find((p) => p.code && normalizeCode(p.code) === normalizedQueryCode) || null;
+  }, [ports, normalizedQueryCode]);
 
   const matches = useMemo(() => {
     if (!normalizedQuery) return [];
     const scored = [];
     for (const item of ports) {
-      const score = scorePortMatch(item, normalizedQuery);
+      const score = scorePortMatch(item, normalizedQuery, normalizedQueryCode);
       if (score > 0) {
         scored.push({ item, score });
       }
     }
     scored.sort((a, b) => b.score - a.score || a.item.port.localeCompare(b.item.port));
     return scored.slice(0, 10).map((s) => s.item);
-  }, [ports, normalizedQuery]);
+  }, [ports, normalizedQuery, normalizedQueryCode]);
 
-  // Reset active highlight when matches change
   useEffect(() => {
     setActiveIndex(matches.length > 0 ? 0 : -1);
   }, [matches]);
@@ -218,11 +229,16 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
     setActiveIndex(-1);
   };
 
+  const handleBlur = () => {
+    if (exactCodeEntry && normalize(value) !== normalize(formatPortLabel(exactCodeEntry))) {
+      handleSelect(formatPortLabel(exactCodeEntry));
+    }
+  };
+
   const hasExactMatch = matches.some(
     (m) => normalize(formatPortLabel(m)) === normalizedQuery
   );
 
-  // Total selectable rows (matches + optional custom fallback row at bottom)
   const showCustomFallback = normalizedQuery.length > 0 && !hasExactMatch;
   const totalOptions = matches.length + (showCustomFallback ? 1 : 0);
 
@@ -231,6 +247,13 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
       setIsOpen(true);
       return;
     }
+
+    if (e.key === 'Enter' && exactCodeEntry) {
+      e.preventDefault();
+      handleSelect(formatPortLabel(exactCodeEntry));
+      return;
+    }
+
     if (!isOpen) return;
 
     if (e.key === 'ArrowDown') {
@@ -260,7 +283,7 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
           isSidebar ? 'text-[11px]' : 'text-xs'
         }`}
       >
-        Destination Port &amp; Country{isSidebar ? '' : ' *'}
+        Destination Seaport &amp; Country{isSidebar ? '' : ' *'}
       </label>
 
       <div className="relative">
@@ -279,8 +302,9 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
               setIsOpen(true);
             }
           }}
+          onBlur={handleBlur}
           onKeyDown={handleKeyDown}
-          placeholder="Search port name, code, or country (e.g., Jebel Ali, Mombasa, AEJEA)..."
+          placeholder="Search port name or UN/LOCODE (e.g., Jebel Ali, AEJEA, Mombasa, KEMBA)..."
           className={
             isSidebar
               ? 'w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:border-[#00a8cc] focus:outline-none'
@@ -294,12 +318,12 @@ export default function DestinationPortInput({ value, onChange, variant = 'modal
           <ul className="py-1 divide-y divide-slate-100">
             {matches.map((item, idx) => {
               const label = formatPortLabel(item);
-              const portType = item.type || 'Seaport';
-              const badgeClass = TYPE_STYLES[portType] || TYPE_STYLES.Seaport;
+              const portType = item.type === 'Dry Port' ? 'Dry Port' : 'Seaport';
+              const badgeClass = TYPE_STYLES[portType];
               const isActive = idx === activeIndex;
 
               return (
-                <li key={`${item.code}-${item.port}-${item.type}`}>
+                <li key={`${item.code}-${item.port}-${portType}`}>
                   <button
                     type="button"
                     onMouseDown={(e) => {

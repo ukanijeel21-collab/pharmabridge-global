@@ -4,7 +4,7 @@ import { HelpCircle, ChevronDown, ChevronUp, ArrowRight } from 'lucide-react';
 const FAQS = [
   {
     q: 'What are your standard Minimum Order Quantities (MOQs) and can we mix products in one shipment?',
-    a: 'MOQs are flexible by product line (e.g., 100–300 pcs per size for orthopedic supports and hospital uniforms, 25,000–50,000 pcs for syringes or gloves, and 50–100 units for pulse oximeters or BP monitors). Yes, you can consolidate multiple SKUs across all 4 categories into a single air cargo, LCL, or 20ft/40ft FCL shipment.'
+    a: 'MOQs are flexible by product line (e.g., 100–300 pcs per size for orthopedic supports and hospital uniforms, 25,000–50,000 pcs for syringes or gloves, and 50–100 units for pulse oximeters or BP monitors). Yes, you can consolidate multiple SKUs across all 4 categories into a single LCL or 20ft/40ft FCL sea container shipment.'
   },
   {
     q: 'What quality and export documents do you provide with each order?',
@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'Do your orthopedic supports, hospital linen, and disposables require cold-chain shipping?',
-    a: 'No! All our orthopedic soft goods (HSN 9021), hospital uniforms & linen (HSN 6211/6302), surgical disposables, and pocket diagnostics ship safely at ambient temperature via air express, LCL sea freight, or standard containers without expensive cold-chain logistics.'
+    a: 'No! All our orthopedic soft goods (HSN 9021), hospital uniforms & linen (HSN 6211/6302), surgical disposables, and pocket diagnostics ship safely at ambient temperature via LCL sea freight or 20ft/40ft FCL containers without expensive cold-chain logistics.'
   },
   {
     q: 'Can we order under our own brand name (OEM / Private Label)?',
@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: 'How quickly will we receive a commercial quotation after submitting an RFQ?',
-    a: 'Our export desk reviews your product list and responds within 24–48 business hours with proforma pricing (EXW/FOB/CIF/CIP), carton dimensions, and dispatch lead times.'
+    a: 'Our export desk reviews your product list and responds within 24–48 business hours with proforma pricing (FOB / CIF), carton dimensions, and sea container dispatch lead times.'
   }
 ];
 
