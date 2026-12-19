@@ -17,9 +17,9 @@ export default function Hero({ onOpenRfqModal }) {
   const slides = [
     {
       image: './images/orthopedic-supports.jpg',
-      badge: 'Orthopedic Soft Goods & Supports â€¢ HSN 9021',
+      badge: 'Orthopedic Soft Goods & Supports • HSN 9021',
       headline: 'Zero-Expiry Flat-Pack Orthopedic Braces, Belts & Splints',
-      subtext: 'High-margin elastic knee caps, hinged knee braces, LS belts, cervical collars, posture correctors, and wrist/ankle supports ready for rapid global export.'
+      subtext: 'High-margin elastic knee caps, hinged knee braces, LS belts, cervical collars, posture correctors, and wrist/ankle supports ready for rapid global sea export.'
     },
     {
       image: './images/portfolio-showcase.jpg',
@@ -29,9 +29,21 @@ export default function Hero({ onOpenRfqModal }) {
     },
     {
       image: './images/hospital-uniforms.jpg',
-      badge: 'Hospital Uniforms & Pocket Diagnostics',
-      headline: 'OT Scrub Suits, Lab Coats, Pulse Oximeters & Rapid Test Kits',
-      subtext: 'Foldable cotton/poly-cotton hospital apparel (zero medical registration barriers) alongside high-value pocket diagnostic monitors and rapid test kits.'
+      badge: 'Hospital Uniforms & Flat-Pack Linen • HSN 6211 / 6302',
+      headline: 'OT Scrub Suits, Doctor Lab Coats, Patient Gowns & Drapes',
+      subtext: 'Foldable cotton and poly-cotton hospital apparel with zero complex drug registration barriers, packed flat for economical sea container shipping.'
+    },
+    {
+      image: './images/pocket-diagnostics.jpg',
+      badge: 'Pocket Diagnostics & Rapid Test Kits • HSN 9018 / 3822',
+      headline: 'Pulse Oximeters, Digital BP Monitors, Thermometers & Rapid Kits',
+      subtext: 'High value-per-carton pocket diagnostic devices, vacutainer tubes, and rapid lateral flow test kits (UPT, Malaria, Dengue, Typhoid).'
+    },
+    {
+      image: './images/logistics-export.jpg',
+      badge: 'Bulk Sea Freight Export • 20ft & 40ft FCL / LCL',
+      headline: 'Consolidated Ocean Container Logistics from Indian Seaports',
+      subtext: 'Direct container loading from Nhava Sheva (JNPT) & Mundra to 248+ global seaports and inland dry ports with complete export documentation.'
     }
   ];
 
