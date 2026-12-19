@@ -1,342 +1,1490 @@
 [
-  {"port": "Jebel Ali Port", "code": "AEJEA", "country": "UAE", "type": "Seaport"},
-  {"port": "Khalifa Port (Abu Dhabi)", "code": "AEKHL", "country": "UAE", "type": "Seaport"},
-  {"port": "Port Rashid (Dubai)", "code": "AEDXB", "country": "UAE", "type": "Seaport"},
-  {"port": "Port Khalid (Sharjah)", "code": "AESHJ", "country": "UAE", "type": "Seaport"},
-  {"port": "Port of Fujairah", "code": "AEFJR", "country": "UAE", "type": "Seaport"},
-  {"port": "Khor Fakkan Container Terminal", "code": "AEKLF", "country": "UAE", "type": "Seaport"},
-  {"port": "Dubai International Cargo Airport", "code": "AEDXB", "country": "UAE", "type": "Air Cargo"},
-  {"port": "Al Maktoum International Cargo Airport (DWC)", "code": "AEDWC", "country": "UAE", "type": "Air Cargo"},
-  {"port": "Abu Dhabi International Cargo Airport", "code": "AEAUH", "country": "UAE", "type": "Air Cargo"},
-  {"port": "Sharjah International Cargo Airport", "code": "AESHJ", "country": "UAE", "type": "Air Cargo"},
-  {"port": "Jeddah Islamic Port", "code": "SAJED", "country": "Saudi Arabia", "type": "Seaport"},
-  {"port": "King Abdulaziz Port (Dammam)", "code": "SADMM", "country": "Saudi Arabia", "type": "Seaport"},
-  {"port": "King Abdullah Port", "code": "SAKAP", "country": "Saudi Arabia", "type": "Seaport"},
-  {"port": "Jubail Commercial Port", "code": "SAJUB", "country": "Saudi Arabia", "type": "Seaport"},
-  {"port": "Yanbu Commercial Port", "code": "SAYNB", "country": "Saudi Arabia", "type": "Seaport"},
-  {"port": "Riyadh Dry Port", "code": "SARUH", "country": "Saudi Arabia", "type": "Dry Port"},
-  {"port": "Riyadh King Khalid Cargo Airport", "code": "SARUH", "country": "Saudi Arabia", "type": "Air Cargo"},
-  {"port": "Jeddah King Abdulaziz Cargo Airport", "code": "SAJED", "country": "Saudi Arabia", "type": "Air Cargo"},
-  {"port": "Dammam King Fahd Cargo Airport", "code": "SADMM", "country": "Saudi Arabia", "type": "Air Cargo"},
-  {"port": "Port of Salalah", "code": "OMSLL", "country": "Oman", "type": "Seaport"},
-  {"port": "Port of Sohar", "code": "OMSOH", "country": "Oman", "type": "Seaport"},
-  {"port": "Port of Duqm", "code": "OMDQM", "country": "Oman", "type": "Seaport"},
-  {"port": "Muscat International Cargo Airport", "code": "OMMCT", "country": "Oman", "type": "Air Cargo"},
-  {"port": "Hamad Port", "code": "QAHMD", "country": "Qatar", "type": "Seaport"},
-  {"port": "Doha Hamad International Cargo Airport", "code": "QADOH", "country": "Qatar", "type": "Air Cargo"},
-  {"port": "Shuwaikh Port", "code": "KWSWK", "country": "Kuwait", "type": "Seaport"},
-  {"port": "Shuaiba Port", "code": "KWSAA", "country": "Kuwait", "type": "Seaport"},
-  {"port": "Kuwait International Cargo Airport", "code": "KWKWI", "country": "Kuwait", "type": "Air Cargo"},
-  {"port": "Khalifa Bin Salman Port", "code": "BHKBS", "country": "Bahrain", "type": "Seaport"},
-  {"port": "Bahrain International Cargo Airport", "code": "BHBAH", "country": "Bahrain", "type": "Air Cargo"},
-  {"port": "Port of Aqaba", "code": "JOAQJ", "country": "Jordan", "type": "Seaport"},
-  {"port": "Amman Queen Alia Cargo Airport", "code": "JOAMM", "country": "Jordan", "type": "Air Cargo"},
-  {"port": "Umm Qasr Port", "code": "IQUQR", "country": "Iraq", "type": "Seaport"},
-  {"port": "Khor Al Zubair Port", "code": "IQKAZ", "country": "Iraq", "type": "Seaport"},
-  {"port": "Baghdad International Cargo Airport", "code": "IQBGW", "country": "Iraq", "type": "Air Cargo"},
-  {"port": "Port of Aden", "code": "YEADE", "country": "Yemen", "type": "Seaport"},
-  {"port": "Port of Hodeidah", "code": "YEHOD", "country": "Yemen", "type": "Seaport"},
-  {"port": "Port of Beirut", "code": "LBLBP", "country": "Lebanon", "type": "Seaport"},
-  {"port": "Port of Tripoli", "code": "LBKYE", "country": "Lebanon", "type": "Seaport"},
-  {"port": "Port of Haifa", "code": "ILHFA", "country": "Israel", "type": "Seaport"},
-  {"port": "Port of Ashdod", "code": "ILASH", "country": "Israel", "type": "Seaport"},
-  {"port": "Tel Aviv Ben Gurion Cargo Airport", "code": "ILTLV", "country": "Israel", "type": "Air Cargo"},
-
-  {"port": "Mombasa Port", "code": "KEMBA", "country": "Kenya", "type": "Seaport"},
-  {"port": "Lamu Port", "code": "KELAU", "country": "Kenya", "type": "Seaport"},
-  {"port": "Nairobi Inland Container Depot (Embakasi ICD)", "code": "KENBO", "country": "Kenya", "type": "Dry Port"},
-  {"port": "Naivasha Inland Container Depot", "code": "", "country": "Kenya", "type": "Dry Port"},
-  {"port": "Jomo Kenyatta International Cargo Airport", "code": "KENBO", "country": "Kenya", "type": "Air Cargo"},
-  {"port": "Dar es Salaam Port", "code": "TZDAR", "country": "Tanzania", "type": "Seaport"},
-  {"port": "Tanga Port", "code": "TZTGT", "country": "Tanzania", "type": "Seaport"},
-  {"port": "Mtwara Port", "code": "TZMYW", "country": "Tanzania", "type": "Seaport"},
-  {"port": "Isaka Dry Port", "code": "", "country": "Tanzania", "type": "Dry Port"},
-  {"port": "Julius Nyerere Cargo Airport (Dar es Salaam)", "code": "TZDAR", "country": "Tanzania", "type": "Air Cargo"},
-  {"port": "Kampala Inland Container Depot (ICD)", "code": "UGKLA", "country": "Uganda", "type": "Dry Port"},
-  {"port": "Entebbe International Cargo Airport", "code": "UGEBB", "country": "Uganda", "type": "Air Cargo"},
-  {"port": "Kigali Dry Port (Masaka ICD)", "code": "RWKGL", "country": "Rwanda", "type": "Dry Port"},
-  {"port": "Kigali International Cargo Airport", "code": "RWKGL", "country": "Rwanda", "type": "Air Cargo"},
-  {"port": "Port of Djibouti", "code": "DJJIB", "country": "Djibouti", "type": "Seaport"},
-  {"port": "Doraleh Multipurpose Port", "code": "DJJIB", "country": "Djibouti", "type": "Seaport"},
-  {"port": "Modjo Dry Port", "code": "", "country": "Ethiopia", "type": "Dry Port"},
-  {"port": "Kality Dry Port (Addis Ababa)", "code": "ETADD", "country": "Ethiopia", "type": "Dry Port"},
-  {"port": "Addis Ababa Bole Cargo Airport", "code": "ETADD", "country": "Ethiopia", "type": "Air Cargo"},
-  {"port": "Lusaka Dry Port", "code": "ZMLUN", "country": "Zambia", "type": "Dry Port"},
-  {"port": "Ndola Dry Port", "code": "ZMNLA", "country": "Zambia", "type": "Dry Port"},
-  {"port": "Lusaka Kenneth Kaunda Cargo Airport", "code": "ZMLUN", "country": "Zambia", "type": "Air Cargo"},
-  {"port": "Harare Inland Container Depot (Lochinvar)", "code": "ZWHRE", "country": "Zimbabwe", "type": "Dry Port"},
-  {"port": "Harare Robert Gabriel Mugabe Cargo Airport", "code": "ZWHRE", "country": "Zimbabwe", "type": "Air Cargo"},
-  {"port": "Port of Durban", "code": "ZADUR", "country": "South Africa", "type": "Seaport"},
-  {"port": "Port of Cape Town", "code": "ZACPT", "country": "South Africa", "type": "Seaport"},
-  {"port": "Port of Ngqura (Coega)", "code": "ZAZBA", "country": "South Africa", "type": "Seaport"},
-  {"port": "Port Elizabeth", "code": "ZAPLZ", "country": "South Africa", "type": "Seaport"},
-  {"port": "City Deep Container Terminal (Johannesburg ICD)", "code": "ZAJNB", "country": "South Africa", "type": "Dry Port"},
-  {"port": "OR Tambo International Cargo Airport (Johannesburg)", "code": "ZAJNB", "country": "South Africa", "type": "Air Cargo"},
-  {"port": "Cape Town International Cargo Airport", "code": "ZACPT", "country": "South Africa", "type": "Air Cargo"},
-  {"port": "Apapa Port (Lagos)", "code": "NGLOS", "country": "Nigeria", "type": "Seaport"},
-  {"port": "Tin Can Island Port (Lagos)", "code": "NGTIN", "country": "Nigeria", "type": "Seaport"},
-  {"port": "Lekki Deep Sea Port", "code": "", "country": "Nigeria", "type": "Seaport"},
-  {"port": "Onne Port (Port Harcourt)", "code": "NGONN", "country": "Nigeria", "type": "Seaport"},
-  {"port": "Kano Inland Dry Port", "code": "NGKAN", "country": "Nigeria", "type": "Dry Port"},
-  {"port": "Murtala Muhammed Cargo Airport (Lagos)", "code": "NGLOS", "country": "Nigeria", "type": "Air Cargo"},
-  {"port": "Nnamdi Azikiwe Cargo Airport (Abuja)", "code": "NGABV", "country": "Nigeria", "type": "Air Cargo"},
-  {"port": "Port of Tema", "code": "GHTEM", "country": "Ghana", "type": "Seaport"},
-  {"port": "Port of Takoradi", "code": "GHTKD", "country": "Ghana", "type": "Seaport"},
-  {"port": "Boankra Inland Port (Kumasi)", "code": "GHKMS", "country": "Ghana", "type": "Dry Port"},
-  {"port": "Kotoka International Cargo Airport (Accra)", "code": "GHACC", "country": "Ghana", "type": "Air Cargo"},
-  {"port": "Port of Alexandria", "code": "EGALY", "country": "Egypt", "type": "Seaport"},
-  {"port": "Port of El Dekheila", "code": "EGEDK", "country": "Egypt", "type": "Seaport"},
-  {"port": "Port Said East", "code": "EGPSD", "country": "Egypt", "type": "Seaport"},
-  {"port": "Sokhna Port", "code": "EGSOK", "country": "Egypt", "type": "Seaport"},
-  {"port": "Damietta Port", "code": "EGDAM", "country": "Egypt", "type": "Seaport"},
-  {"port": "6th of October Dry Port", "code": "", "country": "Egypt", "type": "Dry Port"},
-  {"port": "Cairo International Cargo Airport", "code": "EGCAI", "country": "Egypt", "type": "Air Cargo"},
-  {"port": "Tanger Med Port", "code": "MAPTM", "country": "Morocco", "type": "Seaport"},
-  {"port": "Port of Casablanca", "code": "MACAS", "country": "Morocco", "type": "Seaport"},
-  {"port": "Port of Agadir", "code": "MAAGA", "country": "Morocco", "type": "Seaport"},
-  {"port": "Casablanca Mohammed V Cargo Airport", "code": "MACAS", "country": "Morocco", "type": "Air Cargo"},
-  {"port": "Port of Algiers", "code": "DZALG", "country": "Algeria", "type": "Seaport"},
-  {"port": "Port of Oran", "code": "DZORN", "country": "Algeria", "type": "Seaport"},
-  {"port": "Port of Bejaia", "code": "DZBJA", "country": "Algeria", "type": "Seaport"},
-  {"port": "Port of Rades (Tunis)", "code": "TNRDS", "country": "Tunisia", "type": "Seaport"},
-  {"port": "Port of Sfax", "code": "TNSFA", "country": "Tunisia", "type": "Seaport"},
-  {"port": "Port of Dakar", "code": "SNDKR", "country": "Senegal", "type": "Seaport"},
-  {"port": "Port of Abidjan", "code": "CIABJ", "country": "Ivory Coast", "type": "Seaport"},
-  {"port": "Port of San Pedro", "code": "CISPY", "country": "Ivory Coast", "type": "Seaport"},
-  {"port": "Port of Douala", "code": "CMDLA", "country": "Cameroon", "type": "Seaport"},
-  {"port": "Kribi Deep Sea Port", "code": "CMKBI", "country": "Cameroon", "type": "Seaport"},
-  {"port": "Port of Luanda", "code": "AOLAD", "country": "Angola", "type": "Seaport"},
-  {"port": "Port of Lobito", "code": "AOLOB", "country": "Angola", "type": "Seaport"},
-  {"port": "Port of Maputo", "code": "MZMPM", "country": "Mozambique", "type": "Seaport"},
-  {"port": "Port of Beira", "code": "MZBEW", "country": "Mozambique", "type": "Seaport"},
-  {"port": "Port of Nacala", "code": "MZMNC", "country": "Mozambique", "type": "Seaport"},
-  {"port": "Port of Walvis Bay", "code": "NAWVB", "country": "Namibia", "type": "Seaport"},
-  {"port": "Port Louis", "code": "MUPLU", "country": "Mauritius", "type": "Seaport"},
-  {"port": "Port of Toamasina", "code": "MGTMM", "country": "Madagascar", "type": "Seaport"},
-  {"port": "Port of Tripoli", "code": "LYTIP", "country": "Libya", "type": "Seaport"},
-  {"port": "Port of Misurata", "code": "LYMRA", "country": "Libya", "type": "Seaport"},
-  {"port": "Port of Benghazi", "code": "LYBEN", "country": "Libya", "type": "Seaport"},
-  {"port": "Port Sudan", "code": "SDPZU", "country": "Sudan", "type": "Seaport"},
-  {"port": "Port of Mogadishu", "code": "SOMGQ", "country": "Somalia", "type": "Seaport"},
-  {"port": "Port of Berbera", "code": "SOBBO", "country": "Somalia", "type": "Seaport"},
-  {"port": "Port of Lome", "code": "TGLFW", "country": "Togo", "type": "Seaport"},
-  {"port": "Port of Cotonou", "code": "BJCOO", "country": "Benin", "type": "Seaport"},
-
-  {"port": "Port of Felixstowe", "code": "GBFXT", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "London Gateway Port", "code": "GBLGP", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "Port of Southampton", "code": "GBSOU", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "Port of Liverpool", "code": "GBLIV", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "Port of Immingham", "code": "GBIMM", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "Port of Tilbury", "code": "GBTIL", "country": "United Kingdom", "type": "Seaport"},
-  {"port": "London Heathrow Cargo Airport", "code": "GBLHR", "country": "United Kingdom", "type": "Air Cargo"},
-  {"port": "East Midlands Cargo Airport", "code": "GBEMA", "country": "United Kingdom", "type": "Air Cargo"},
-  {"port": "Manchester Cargo Airport", "code": "GBMAN", "country": "United Kingdom", "type": "Air Cargo"},
-  {"port": "Port of Rotterdam", "code": "NLRTM", "country": "Netherlands", "type": "Seaport"},
-  {"port": "Port of Amsterdam", "code": "NLAMS", "country": "Netherlands", "type": "Seaport"},
-  {"port": "Venlo Rail & Barge Dry Port", "code": "NLVEN", "country": "Netherlands", "type": "Dry Port"},
-  {"port": "Amsterdam Schiphol Cargo Airport", "code": "NLAMS", "country": "Netherlands", "type": "Air Cargo"},
-  {"port": "Maastricht Aachen Cargo Airport", "code": "NLMST", "country": "Netherlands", "type": "Air Cargo"},
-  {"port": "Port of Hamburg", "code": "DEHAM", "country": "Germany", "type": "Seaport"},
-  {"port": "Port of Bremerhaven", "code": "DEBRV", "country": "Germany", "type": "Seaport"},
-  {"port": "JadeWeserPort (Wilhelmshaven)", "code": "DEWVN", "country": "Germany", "type": "Seaport"},
-  {"port": "Duisburg Inland Port (Duisport)", "code": "DEDUI", "country": "Germany", "type": "Dry Port"},
-  {"port": "Frankfurt Cargo City Airport", "code": "DEFRA", "country": "Germany", "type": "Air Cargo"},
-  {"port": "Leipzig/Halle Cargo Airport", "code": "DELEJ", "country": "Germany", "type": "Air Cargo"},
-  {"port": "Cologne Bonn Cargo Airport", "code": "DECGN", "country": "Germany", "type": "Air Cargo"},
-  {"port": "Munich Cargo Airport", "code": "DEMUC", "country": "Germany", "type": "Air Cargo"},
-  {"port": "Port of Antwerp-Bruges", "code": "BEANR", "country": "Belgium", "type": "Seaport"},
-  {"port": "Port of Zeebrugge", "code": "BEZEE", "country": "Belgium", "type": "Seaport"},
-  {"port": "Brussels Cargo Airport (BRUcargo)", "code": "BEBRU", "country": "Belgium", "type": "Air Cargo"},
-  {"port": "Liege Cargo Airport", "code": "BELGG", "country": "Belgium", "type": "Air Cargo"},
-  {"port": "Port of Le Havre", "code": "FRLEH", "country": "France", "type": "Seaport"},
-  {"port": "Port of Marseille Fos", "code": "FRMRS", "country": "France", "type": "Seaport"},
-  {"port": "Port of Dunkirk", "code": "FRDKK", "country": "France", "type": "Seaport"},
-  {"port": "Paris Charles de Gaulle Cargo Airport", "code": "FRCDG", "country": "France", "type": "Air Cargo"},
-  {"port": "Port of Algeciras", "code": "ESALG", "country": "Spain", "type": "Seaport"},
-  {"port": "Port of Valencia", "code": "ESVLC", "country": "Spain", "type": "Seaport"},
-  {"port": "Port of Barcelona", "code": "ESBCN", "country": "Spain", "type": "Seaport"},
-  {"port": "Port of Bilbao", "code": "ESBIO", "country": "Spain", "type": "Seaport"},
-  {"port": "Madrid Barajas Cargo Airport", "code": "ESMAD", "country": "Spain", "type": "Air Cargo"},
-  {"port": "Zaragoza Cargo Airport", "code": "ESZAZ", "country": "Spain", "type": "Air Cargo"},
-  {"port": "Port of Genoa", "code": "ITGOA", "country": "Italy", "type": "Seaport"},
-  {"port": "Port of Trieste", "code": "ITTRS", "country": "Italy", "type": "Seaport"},
-  {"port": "Port of La Spezia", "code": "ITSPE", "country": "Italy", "type": "Seaport"},
-  {"port": "Port of Gioia Tauro", "code": "ITGIT", "country": "Italy", "type": "Seaport"},
-  {"port": "Port of Livorno", "code": "ITLIV", "country": "Italy", "type": "Seaport"},
-  {"port": "Milan Malpensa Cargo Airport", "code": "ITMXP", "country": "Italy", "type": "Air Cargo"},
-  {"port": "Port of Gdansk", "code": "PLGDN", "country": "Poland", "type": "Seaport"},
-  {"port": "Port of Gdynia", "code": "PLGDY", "country": "Poland", "type": "Seaport"},
-  {"port": "Warsaw Chopin Cargo Airport", "code": "PLWAW", "country": "Poland", "type": "Air Cargo"},
-  {"port": "Port of Sines", "code": "PTSIE", "country": "Portugal", "type": "Seaport"},
-  {"port": "Port of Leixoes (Porto)", "code": "PTLEI", "country": "Portugal", "type": "Seaport"},
-  {"port": "Port of Lisbon", "code": "PTLIS", "country": "Portugal", "type": "Seaport"},
-  {"port": "Port of Piraeus", "code": "GRPIR", "country": "Greece", "type": "Seaport"},
-  {"port": "Port of Thessaloniki", "code": "GRSKG", "country": "Greece", "type": "Seaport"},
-  {"port": "Ambarli Port (Istanbul)", "code": "TRAMB", "country": "Turkey", "type": "Seaport"},
-  {"port": "Port of Mersin", "code": "TRMER", "country": "Turkey", "type": "Seaport"},
-  {"port": "Port of Izmir (Aliaga)", "code": "TRIZM", "country": "Turkey", "type": "Seaport"},
-  {"port": "Istanbul International Cargo Airport", "code": "TRIST", "country": "Turkey", "type": "Air Cargo"},
-  {"port": "Port of Constanta", "code": "ROCND", "country": "Romania", "type": "Seaport"},
-  {"port": "Port of Gothenburg", "code": "SEGOT", "country": "Sweden", "type": "Seaport"},
-  {"port": "Port of Stockholm", "code": "SESTO", "country": "Sweden", "type": "Seaport"},
-  {"port": "Port of Oslo", "code": "NOOSL", "country": "Norway", "type": "Seaport"},
-  {"port": "Port of Bergen", "code": "NOBGO", "country": "Norway", "type": "Seaport"},
-  {"port": "Port of Aarhus", "code": "DKAAR", "country": "Denmark", "type": "Seaport"},
-  {"port": "Copenhagen Cargo Airport", "code": "DKCPH", "country": "Denmark", "type": "Air Cargo"},
-  {"port": "Port of Helsinki (Vuosaari)", "code": "FIHEL", "country": "Finland", "type": "Seaport"},
-  {"port": "Port of Kotka", "code": "FIKTK", "country": "Finland", "type": "Seaport"},
-  {"port": "Port of Dublin", "code": "IEDUB", "country": "Ireland", "type": "Seaport"},
-  {"port": "Port of Cork", "code": "IEORK", "country": "Ireland", "type": "Seaport"},
-  {"port": "Dublin Cargo Airport", "code": "IEDUB", "country": "Ireland", "type": "Air Cargo"},
-  {"port": "Port of Rijeka", "code": "HRRJK", "country": "Croatia", "type": "Seaport"},
-  {"port": "Port of Koper", "code": "SIKOP", "country": "Slovenia", "type": "Seaport"},
-  {"port": "Malta Freeport (Marsaxlokk)", "code": "MTMAR", "country": "Malta", "type": "Seaport"},
-  {"port": "Port of Limassol", "code": "CYLMS", "country": "Cyprus", "type": "Seaport"},
-  {"port": "Port of Varna", "code": "BGVAR", "country": "Bulgaria", "type": "Seaport"},
-  {"port": "Port of Burgas", "code": "BGBOJ", "country": "Bulgaria", "type": "Seaport"},
-  {"port": "Port of Klaipeda", "code": "LTKLJ", "country": "Lithuania", "type": "Seaport"},
-  {"port": "Freeport of Riga", "code": "LVRIX", "country": "Latvia", "type": "Seaport"},
-  {"port": "Port of Tallinn (Muuga)", "code": "EETLL", "country": "Estonia", "type": "Seaport"},
-  {"port": "Luxembourg Findel Cargo Airport", "code": "LULUX", "country": "Luxembourg", "type": "Air Cargo"},
-  {"port": "Zurich Cargo Airport", "code": "CHZRH", "country": "Switzerland", "type": "Air Cargo"},
-
-  {"port": "Port of Singapore", "code": "SGSIN", "country": "Singapore", "type": "Seaport"},
-  {"port": "Singapore Changi Cargo Airport", "code": "SGSIN", "country": "Singapore", "type": "Air Cargo"},
-  {"port": "Port Klang", "code": "MYPKG", "country": "Malaysia", "type": "Seaport"},
-  {"port": "Port of Tanjung Pelepas", "code": "MYTPP", "country": "Malaysia", "type": "Seaport"},
-  {"port": "Penang Port", "code": "MYPEN", "country": "Malaysia", "type": "Seaport"},
-  {"port": "Kuala Lumpur International Cargo Airport", "code": "MYKUL", "country": "Malaysia", "type": "Air Cargo"},
-  {"port": "Tanjung Priok Port (Jakarta)", "code": "IDJKT", "country": "Indonesia", "type": "Seaport"},
-  {"port": "Tanjung Perak Port (Surabaya)", "code": "IDSUB", "country": "Indonesia", "type": "Seaport"},
-  {"port": "Belawan Port (Medan)", "code": "IDBLW", "country": "Indonesia", "type": "Seaport"},
-  {"port": "Jakarta Soekarno-Hatta Cargo Airport", "code": "IDJKT", "country": "Indonesia", "type": "Air Cargo"},
-  {"port": "Laem Chabang Port", "code": "THLCH", "country": "Thailand", "type": "Seaport"},
-  {"port": "Bangkok Port (Klong Toey)", "code": "THBKK", "country": "Thailand", "type": "Seaport"},
-  {"port": "Bangkok Suvarnabhumi Cargo Airport", "code": "THBKK", "country": "Thailand", "type": "Air Cargo"},
-  {"port": "Cat Lai Port (Ho Chi Minh City)", "code": "VNSGN", "country": "Vietnam", "type": "Seaport"},
-  {"port": "Cai Mep Deep-Water Port", "code": "VNCMT", "country": "Vietnam", "type": "Seaport"},
-  {"port": "Port of Hai Phong", "code": "VNHPH", "country": "Vietnam", "type": "Seaport"},
-  {"port": "Hanoi Noi Bai Cargo Airport", "code": "VNHAN", "country": "Vietnam", "type": "Air Cargo"},
-  {"port": "Port of Manila (South & MICT)", "code": "PHMNL", "country": "Philippines", "type": "Seaport"},
-  {"port": "Cebu International Port", "code": "PHCEB", "country": "Philippines", "type": "Seaport"},
-  {"port": "Subic Bay Freeport", "code": "PHSFS", "country": "Philippines", "type": "Seaport"},
-  {"port": "Manila Ninoy Aquino Cargo Airport", "code": "PHMNL", "country": "Philippines", "type": "Air Cargo"},
-  {"port": "Port of Shanghai", "code": "CNSHA", "country": "China", "type": "Seaport"},
-  {"port": "Port of Ningbo-Zhoushan", "code": "CNNGB", "country": "China", "type": "Seaport"},
-  {"port": "Port of Shenzhen (Yantian/Shekou)", "code": "CNSZX", "country": "China", "type": "Seaport"},
-  {"port": "Port of Guangzhou (Nansha)", "code": "CNCAN", "country": "China", "type": "Seaport"},
-  {"port": "Port of Qingdao", "code": "CNTAO", "country": "China", "type": "Seaport"},
-  {"port": "Port of Tianjin", "code": "CNTSN", "country": "China", "type": "Seaport"},
-  {"port": "Port of Xiamen", "code": "CNXMN", "country": "China", "type": "Seaport"},
-  {"port": "Port of Dalian", "code": "CNDLC", "country": "China", "type": "Seaport"},
-  {"port": "Shanghai Pudong Cargo Airport", "code": "CNPVG", "country": "China", "type": "Air Cargo"},
-  {"port": "Guangzhou Baiyun Cargo Airport", "code": "CNCAN", "country": "China", "type": "Air Cargo"},
-  {"port": "Shenzhen Bao'an Cargo Airport", "code": "CNSZX", "country": "China", "type": "Air Cargo"},
-  {"port": "Port of Hong Kong", "code": "HKHKG", "country": "Hong Kong", "type": "Seaport"},
-  {"port": "Hong Kong International Cargo Airport", "code": "HKHKG", "country": "Hong Kong", "type": "Air Cargo"},
-  {"port": "Port of Kaohsiung", "code": "TWKHH", "country": "Taiwan", "type": "Seaport"},
-  {"port": "Port of Keelung", "code": "TWKEL", "country": "Taiwan", "type": "Seaport"},
-  {"port": "Taiwan Taoyuan Cargo Airport", "code": "TWTPE", "country": "Taiwan", "type": "Air Cargo"},
-  {"port": "Port of Busan", "code": "KRPUS", "country": "South Korea", "type": "Seaport"},
-  {"port": "Port of Incheon", "code": "KRINC", "country": "South Korea", "type": "Seaport"},
-  {"port": "Incheon International Cargo Airport", "code": "KRICN", "country": "South Korea", "type": "Air Cargo"},
-  {"port": "Port of Tokyo", "code": "JPTYO", "country": "Japan", "type": "Seaport"},
-  {"port": "Port of Yokohama", "code": "JPYOK", "country": "Japan", "type": "Seaport"},
-  {"port": "Port of Nagoya", "code": "JPNGO", "country": "Japan", "type": "Seaport"},
-  {"port": "Port of Kobe", "code": "JPUKB", "country": "Japan", "type": "Seaport"},
-  {"port": "Port of Osaka", "code": "JPOSA", "country": "Japan", "type": "Seaport"},
-  {"port": "Tokyo Narita Cargo Airport", "code": "JPNRT", "country": "Japan", "type": "Air Cargo"},
-  {"port": "Osaka Kansai Cargo Airport", "code": "JPKIX", "country": "Japan", "type": "Air Cargo"},
-  {"port": "Port of Chattogram (Chittagong)", "code": "BDCGP", "country": "Bangladesh", "type": "Seaport"},
-  {"port": "Mongla Port", "code": "BDMGL", "country": "Bangladesh", "type": "Seaport"},
-  {"port": "Pangaon Inland Container Terminal (Dhaka)", "code": "BDDAC", "country": "Bangladesh", "type": "Dry Port"},
-  {"port": "Dhaka Hazrat Shahjalal Cargo Airport", "code": "BDDAC", "country": "Bangladesh", "type": "Air Cargo"},
-  {"port": "Port of Colombo", "code": "LKCMB", "country": "Sri Lanka", "type": "Seaport"},
-  {"port": "Colombo Bandaranaike Cargo Airport", "code": "LKCMB", "country": "Sri Lanka", "type": "Air Cargo"},
-  {"port": "Birgunj Inland Clearance Depot (ICD)", "code": "NPBIR", "country": "Nepal", "type": "Dry Port"},
-  {"port": "Kathmandu Tribhuvan Cargo Airport", "code": "NPKTM", "country": "Nepal", "type": "Air Cargo"},
-  {"port": "Port of Karachi", "code": "PKKHI", "country": "Pakistan", "type": "Seaport"},
-  {"port": "Port Qasim", "code": "PKBQM", "country": "Pakistan", "type": "Seaport"},
-  {"port": "Lahore Dry Port (Mughalpura)", "code": "PKLHE", "country": "Pakistan", "type": "Dry Port"},
-  {"port": "Port of Yangon (Thilawa)", "code": "MMRGN", "country": "Myanmar", "type": "Seaport"},
-  {"port": "Sihanoukville Autonomous Port", "code": "KHKOS", "country": "Cambodia", "type": "Seaport"},
-  {"port": "Phnom Penh Autonomous Port", "code": "KHPNH", "country": "Cambodia", "type": "Dry Port"},
-  {"port": "Almaty International Cargo Airport", "code": "KZALA", "country": "Kazakhstan", "type": "Air Cargo"},
-  {"port": "Tashkent International Cargo Airport", "code": "UZTAS", "country": "Uzbekistan", "type": "Air Cargo"},
-  {"port": "Port of Melbourne", "code": "AUMEL", "country": "Australia", "type": "Seaport"},
-  {"port": "Port Botany (Sydney)", "code": "AUSYD", "country": "Australia", "type": "Seaport"},
-  {"port": "Port of Brisbane", "code": "AUBNE", "country": "Australia", "type": "Seaport"},
-  {"port": "Fremantle Port (Perth)", "code": "AUFRE", "country": "Australia", "type": "Seaport"},
-  {"port": "Port Adelaide", "code": "AUADL", "country": "Australia", "type": "Seaport"},
-  {"port": "Sydney Kingsford Smith Cargo Airport", "code": "AUSYD", "country": "Australia", "type": "Air Cargo"},
-  {"port": "Melbourne Tullamarine Cargo Airport", "code": "AUMEL", "country": "Australia", "type": "Air Cargo"},
-  {"port": "Ports of Auckland", "code": "NZAKL", "country": "New Zealand", "type": "Seaport"},
-  {"port": "Port of Tauranga", "code": "NZTRG", "country": "New Zealand", "type": "Seaport"},
-  {"port": "Lyttelton Port (Christchurch)", "code": "NZLYT", "country": "New Zealand", "type": "Seaport"},
-  {"port": "Auckland International Cargo Airport", "code": "NZAKL", "country": "New Zealand", "type": "Air Cargo"},
-  {"port": "Port of Suva", "code": "FJSUV", "country": "Fiji", "type": "Seaport"},
-  {"port": "Port Moresby", "code": "PGPOM", "country": "Papua New Guinea", "type": "Seaport"},
-  {"port": "Port of Lae", "code": "PGLAE", "country": "Papua New Guinea", "type": "Seaport"},
-
-  {"port": "Port of Los Angeles", "code": "USLAX", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Long Beach", "code": "USLGB", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Oakland", "code": "USOAK", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Seattle-Tacoma (NWSA)", "code": "USSEA", "country": "USA", "type": "Seaport"},
-  {"port": "Port of New York and New Jersey", "code": "USNYC", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Savannah", "code": "USSAV", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Virginia (Norfolk)", "code": "USORF", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Charleston", "code": "USCHS", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Baltimore", "code": "USBAL", "country": "USA", "type": "Seaport"},
-  {"port": "PortMiami", "code": "USMIA", "country": "USA", "type": "Seaport"},
-  {"port": "Port Everglades", "code": "USPEF", "country": "USA", "type": "Seaport"},
-  {"port": "Port of Houston", "code": "USHOU", "country": "USA", "type": "Seaport"},
-  {"port": "Port of New Orleans", "code": "USMSY", "country": "USA", "type": "Seaport"},
-  {"port": "Memphis SuperHub Cargo Airport", "code": "USMEM", "country": "USA", "type": "Air Cargo"},
-  {"port": "Ted Stevens Anchorage Cargo Airport", "code": "USANC", "country": "USA", "type": "Air Cargo"},
-  {"port": "Louisville Worldport Cargo Airport", "code": "USSDF", "country": "USA", "type": "Air Cargo"},
-  {"port": "Chicago O'Hare Cargo Airport", "code": "USORD", "country": "USA", "type": "Air Cargo"},
-  {"port": "Los Angeles International Cargo Airport", "code": "USLAX", "country": "USA", "type": "Air Cargo"},
-  {"port": "New York JFK Cargo Airport", "code": "USJFK", "country": "USA", "type": "Air Cargo"},
-  {"port": "Miami International Cargo Airport", "code": "USMIA", "country": "USA", "type": "Air Cargo"},
-  {"port": "Port of Vancouver", "code": "CAVAN", "country": "Canada", "type": "Seaport"},
-  {"port": "Port of Prince Rupert", "code": "CAPRR", "country": "Canada", "type": "Seaport"},
-  {"port": "Port of Montreal", "code": "CAMTR", "country": "Canada", "type": "Seaport"},
-  {"port": "Port of Halifax", "code": "CAHAL", "country": "Canada", "type": "Seaport"},
-  {"port": "Toronto Pearson Cargo Airport", "code": "CAYYZ", "country": "Canada", "type": "Air Cargo"},
-  {"port": "Vancouver International Cargo Airport", "code": "CAYVR", "country": "Canada", "type": "Air Cargo"},
-  {"port": "Port of Manzanillo", "code": "MXZLO", "country": "Mexico", "type": "Seaport"},
-  {"port": "Port of Lazaro Cardenas", "code": "MXLZC", "country": "Mexico", "type": "Seaport"},
-  {"port": "Port of Veracruz", "code": "MXVER", "country": "Mexico", "type": "Seaport"},
-  {"port": "Port of Altamira", "code": "MXATM", "country": "Mexico", "type": "Seaport"},
-  {"port": "Mexico City Felipe Angeles Cargo Airport", "code": "MXNLU", "country": "Mexico", "type": "Air Cargo"},
-  {"port": "Port of Santos", "code": "BRSSZ", "country": "Brazil", "type": "Seaport"},
-  {"port": "Port of Paranagua", "code": "BRPNG", "country": "Brazil", "type": "Seaport"},
-  {"port": "Port of Itaguai", "code": "BRIGI", "country": "Brazil", "type": "Seaport"},
-  {"port": "Port of Navegantes", "code": "BRNVT", "country": "Brazil", "type": "Seaport"},
-  {"port": "Port of Suape", "code": "BRSUA", "country": "Brazil", "type": "Seaport"},
-  {"port": "Sao Paulo Viracopos Cargo Airport", "code": "BRVCP", "country": "Brazil", "type": "Air Cargo"},
-  {"port": "Sao Paulo Guarulhos Cargo Airport", "code": "BRGRU", "country": "Brazil", "type": "Air Cargo"},
-  {"port": "Port of Buenos Aires", "code": "ARBUE", "country": "Argentina", "type": "Seaport"},
-  {"port": "Buenos Aires Ezeiza Cargo Airport", "code": "AREZE", "country": "Argentina", "type": "Air Cargo"},
-  {"port": "Port of San Antonio", "code": "CLSAI", "country": "Chile", "type": "Seaport"},
-  {"port": "Port of Valparaiso", "code": "CLVAP", "country": "Chile", "type": "Seaport"},
-  {"port": "Santiago Arturo Merino Benitez Cargo Airport", "code": "CLSCL", "country": "Chile", "type": "Air Cargo"},
-  {"port": "Port of Cartagena", "code": "COCTG", "country": "Colombia", "type": "Seaport"},
-  {"port": "Port of Buenaventura", "code": "COBUN", "country": "Colombia", "type": "Seaport"},
-  {"port": "Bogota El Dorado Cargo Airport", "code": "COBOG", "country": "Colombia", "type": "Air Cargo"},
-  {"port": "Port of Callao", "code": "PECLL", "country": "Peru", "type": "Seaport"},
-  {"port": "Chancay Deepwater Port", "code": "PECHY", "country": "Peru", "type": "Seaport"},
-  {"port": "Lima Jorge Chavez Cargo Airport", "code": "PELIM", "country": "Peru", "type": "Air Cargo"},
-  {"port": "Port of Guayaquil", "code": "ECGYE", "country": "Ecuador", "type": "Seaport"},
-  {"port": "Port of Balboa", "code": "PABLB", "country": "Panama", "type": "Seaport"},
-  {"port": "Manzanillo International Terminal (Colon)", "code": "PAONX", "country": "Panama", "type": "Seaport"},
-  {"port": "Panama Tocumen Cargo Airport", "code": "PAPTY", "country": "Panama", "type": "Air Cargo"},
-  {"port": "Puerto Limon (Moin)", "code": "CRLIO", "country": "Costa Rica", "type": "Seaport"},
-  {"port": "Puerto Quetzal", "code": "GTPRQ", "country": "Guatemala", "type": "Seaport"},
-  {"port": "Santo Tomas de Castilla", "code": "GTSTC", "country": "Guatemala", "type": "Seaport"},
-  {"port": "Port of Montevideo", "code": "UYMVD", "country": "Uruguay", "type": "Seaport"},
-  {"port": "Caucedo Port (Santo Domingo)", "code": "DOCAU", "country": "Dominican Republic", "type": "Seaport"},
-  {"port": "Port of Kingston", "code": "JMKIN", "country": "Jamaica", "type": "Seaport"},
-  {"port": "Port of Spain", "code": "TTPOS", "country": "Trinidad & Tobago", "type": "Seaport"},
-  {"port": "Point Lisas Port", "code": "TTPTS", "country": "Trinidad & Tobago", "type": "Seaport"}
+    {
+        "port":  "Jebel Ali Port",
+        "code":  "AEJEA",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Khalifa Port (Abu Dhabi)",
+        "code":  "AEKHL",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Rashid (Dubai)",
+        "code":  "AEDXB",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Khalid (Sharjah)",
+        "code":  "AESHJ",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Fujairah",
+        "code":  "AEFJR",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Khor Fakkan Container Terminal",
+        "code":  "AEKLF",
+        "country":  "UAE",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Jeddah Islamic Port",
+        "code":  "SAJED",
+        "country":  "Saudi Arabia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "King Abdulaziz Port (Dammam)",
+        "code":  "SADMM",
+        "country":  "Saudi Arabia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "King Abdullah Port",
+        "code":  "SAKAP",
+        "country":  "Saudi Arabia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Jubail Commercial Port",
+        "code":  "SAJUB",
+        "country":  "Saudi Arabia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Yanbu Commercial Port",
+        "code":  "SAYNB",
+        "country":  "Saudi Arabia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Riyadh Dry Port",
+        "code":  "SARUH",
+        "country":  "Saudi Arabia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Salalah",
+        "code":  "OMSLL",
+        "country":  "Oman",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Sohar",
+        "code":  "OMSOH",
+        "country":  "Oman",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Duqm",
+        "code":  "OMDQM",
+        "country":  "Oman",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Hamad Port",
+        "code":  "QAHMD",
+        "country":  "Qatar",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Shuwaikh Port",
+        "code":  "KWSWK",
+        "country":  "Kuwait",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Shuaiba Port",
+        "code":  "KWSAA",
+        "country":  "Kuwait",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Khalifa Bin Salman Port",
+        "code":  "BHKBS",
+        "country":  "Bahrain",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Aqaba",
+        "code":  "JOAQJ",
+        "country":  "Jordan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Umm Qasr Port",
+        "code":  "IQUQR",
+        "country":  "Iraq",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Khor Al Zubair Port",
+        "code":  "IQKAZ",
+        "country":  "Iraq",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Aden",
+        "code":  "YEADE",
+        "country":  "Yemen",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Hodeidah",
+        "code":  "YEHOD",
+        "country":  "Yemen",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Beirut",
+        "code":  "LBLBP",
+        "country":  "Lebanon",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tripoli",
+        "code":  "LBKYE",
+        "country":  "Lebanon",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Haifa",
+        "code":  "ILHFA",
+        "country":  "Israel",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Ashdod",
+        "code":  "ILASH",
+        "country":  "Israel",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Mombasa Port",
+        "code":  "KEMBA",
+        "country":  "Kenya",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Lamu Port",
+        "code":  "KELAU",
+        "country":  "Kenya",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Nairobi Inland Container Depot (Embakasi ICD)",
+        "code":  "KENBO",
+        "country":  "Kenya",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Naivasha Inland Container Depot",
+        "code":  "",
+        "country":  "Kenya",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Dar es Salaam Port",
+        "code":  "TZDAR",
+        "country":  "Tanzania",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Tanga Port",
+        "code":  "TZTGT",
+        "country":  "Tanzania",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Mtwara Port",
+        "code":  "TZMYW",
+        "country":  "Tanzania",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Isaka Dry Port",
+        "code":  "",
+        "country":  "Tanzania",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Kampala Inland Container Depot (ICD)",
+        "code":  "UGKLA",
+        "country":  "Uganda",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Kigali Dry Port (Masaka ICD)",
+        "code":  "RWKGL",
+        "country":  "Rwanda",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Djibouti",
+        "code":  "DJJIB",
+        "country":  "Djibouti",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Doraleh Multipurpose Port",
+        "code":  "DJJIB",
+        "country":  "Djibouti",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Modjo Dry Port",
+        "code":  "",
+        "country":  "Ethiopia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Kality Dry Port (Addis Ababa)",
+        "code":  "ETADD",
+        "country":  "Ethiopia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Lusaka Dry Port",
+        "code":  "ZMLUN",
+        "country":  "Zambia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Ndola Dry Port",
+        "code":  "ZMNLA",
+        "country":  "Zambia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Harare Inland Container Depot (Lochinvar)",
+        "code":  "ZWHRE",
+        "country":  "Zimbabwe",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Durban",
+        "code":  "ZADUR",
+        "country":  "South Africa",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Cape Town",
+        "code":  "ZACPT",
+        "country":  "South Africa",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Ngqura (Coega)",
+        "code":  "ZAZBA",
+        "country":  "South Africa",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Elizabeth",
+        "code":  "ZAPLZ",
+        "country":  "South Africa",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "City Deep Container Terminal (Johannesburg ICD)",
+        "code":  "ZAJNB",
+        "country":  "South Africa",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Apapa Port (Lagos)",
+        "code":  "NGLOS",
+        "country":  "Nigeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Tin Can Island Port (Lagos)",
+        "code":  "NGTIN",
+        "country":  "Nigeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Lekki Deep Sea Port",
+        "code":  "",
+        "country":  "Nigeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Onne Port (Port Harcourt)",
+        "code":  "NGONN",
+        "country":  "Nigeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Kano Inland Dry Port",
+        "code":  "NGKAN",
+        "country":  "Nigeria",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Tema",
+        "code":  "GHTEM",
+        "country":  "Ghana",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Takoradi",
+        "code":  "GHTKD",
+        "country":  "Ghana",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Boankra Inland Port (Kumasi)",
+        "code":  "GHKMS",
+        "country":  "Ghana",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Alexandria",
+        "code":  "EGALY",
+        "country":  "Egypt",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of El Dekheila",
+        "code":  "EGEDK",
+        "country":  "Egypt",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Said East",
+        "code":  "EGPSD",
+        "country":  "Egypt",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Sokhna Port",
+        "code":  "EGSOK",
+        "country":  "Egypt",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Damietta Port",
+        "code":  "EGDAM",
+        "country":  "Egypt",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "6th of October Dry Port",
+        "code":  "",
+        "country":  "Egypt",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Tanger Med Port",
+        "code":  "MAPTM",
+        "country":  "Morocco",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Casablanca",
+        "code":  "MACAS",
+        "country":  "Morocco",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Agadir",
+        "code":  "MAAGA",
+        "country":  "Morocco",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Algiers",
+        "code":  "DZALG",
+        "country":  "Algeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Oran",
+        "code":  "DZORN",
+        "country":  "Algeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Bejaia",
+        "code":  "DZBJA",
+        "country":  "Algeria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Rades (Tunis)",
+        "code":  "TNRDS",
+        "country":  "Tunisia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Sfax",
+        "code":  "TNSFA",
+        "country":  "Tunisia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Dakar",
+        "code":  "SNDKR",
+        "country":  "Senegal",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Abidjan",
+        "code":  "CIABJ",
+        "country":  "Ivory Coast",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of San Pedro",
+        "code":  "CISPY",
+        "country":  "Ivory Coast",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Douala",
+        "code":  "CMDLA",
+        "country":  "Cameroon",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Kribi Deep Sea Port",
+        "code":  "CMKBI",
+        "country":  "Cameroon",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Luanda",
+        "code":  "AOLAD",
+        "country":  "Angola",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Lobito",
+        "code":  "AOLOB",
+        "country":  "Angola",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Maputo",
+        "code":  "MZMPM",
+        "country":  "Mozambique",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Beira",
+        "code":  "MZBEW",
+        "country":  "Mozambique",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Nacala",
+        "code":  "MZMNC",
+        "country":  "Mozambique",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Walvis Bay",
+        "code":  "NAWVB",
+        "country":  "Namibia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Louis",
+        "code":  "MUPLU",
+        "country":  "Mauritius",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Toamasina",
+        "code":  "MGTMM",
+        "country":  "Madagascar",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tripoli",
+        "code":  "LYTIP",
+        "country":  "Libya",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Misurata",
+        "code":  "LYMRA",
+        "country":  "Libya",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Benghazi",
+        "code":  "LYBEN",
+        "country":  "Libya",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Sudan",
+        "code":  "SDPZU",
+        "country":  "Sudan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Mogadishu",
+        "code":  "SOMGQ",
+        "country":  "Somalia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Berbera",
+        "code":  "SOBBO",
+        "country":  "Somalia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Lome",
+        "code":  "TGLFW",
+        "country":  "Togo",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Cotonou",
+        "code":  "BJCOO",
+        "country":  "Benin",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Felixstowe",
+        "code":  "GBFXT",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "London Gateway Port",
+        "code":  "GBLGP",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Southampton",
+        "code":  "GBSOU",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Liverpool",
+        "code":  "GBLIV",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Immingham",
+        "code":  "GBIMM",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tilbury",
+        "code":  "GBTIL",
+        "country":  "United Kingdom",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Rotterdam",
+        "code":  "NLRTM",
+        "country":  "Netherlands",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Amsterdam",
+        "code":  "NLAMS",
+        "country":  "Netherlands",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Venlo Rail \u0026 Barge Dry Port",
+        "code":  "NLVEN",
+        "country":  "Netherlands",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Hamburg",
+        "code":  "DEHAM",
+        "country":  "Germany",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Bremerhaven",
+        "code":  "DEBRV",
+        "country":  "Germany",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "JadeWeserPort (Wilhelmshaven)",
+        "code":  "DEWVN",
+        "country":  "Germany",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Duisburg Inland Port (Duisport)",
+        "code":  "DEDUI",
+        "country":  "Germany",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Antwerp-Bruges",
+        "code":  "BEANR",
+        "country":  "Belgium",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Zeebrugge",
+        "code":  "BEZEE",
+        "country":  "Belgium",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Le Havre",
+        "code":  "FRLEH",
+        "country":  "France",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Marseille Fos",
+        "code":  "FRMRS",
+        "country":  "France",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Dunkirk",
+        "code":  "FRDKK",
+        "country":  "France",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Algeciras",
+        "code":  "ESALG",
+        "country":  "Spain",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Valencia",
+        "code":  "ESVLC",
+        "country":  "Spain",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Barcelona",
+        "code":  "ESBCN",
+        "country":  "Spain",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Bilbao",
+        "code":  "ESBIO",
+        "country":  "Spain",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Genoa",
+        "code":  "ITGOA",
+        "country":  "Italy",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Trieste",
+        "code":  "ITTRS",
+        "country":  "Italy",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of La Spezia",
+        "code":  "ITSPE",
+        "country":  "Italy",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Gioia Tauro",
+        "code":  "ITGIT",
+        "country":  "Italy",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Livorno",
+        "code":  "ITLIV",
+        "country":  "Italy",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Gdansk",
+        "code":  "PLGDN",
+        "country":  "Poland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Gdynia",
+        "code":  "PLGDY",
+        "country":  "Poland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Sines",
+        "code":  "PTSIE",
+        "country":  "Portugal",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Leixoes (Porto)",
+        "code":  "PTLEI",
+        "country":  "Portugal",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Lisbon",
+        "code":  "PTLIS",
+        "country":  "Portugal",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Piraeus",
+        "code":  "GRPIR",
+        "country":  "Greece",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Thessaloniki",
+        "code":  "GRSKG",
+        "country":  "Greece",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Ambarli Port (Istanbul)",
+        "code":  "TRAMB",
+        "country":  "Turkey",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Mersin",
+        "code":  "TRMER",
+        "country":  "Turkey",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Izmir (Aliaga)",
+        "code":  "TRIZM",
+        "country":  "Turkey",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Constanta",
+        "code":  "ROCND",
+        "country":  "Romania",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Gothenburg",
+        "code":  "SEGOT",
+        "country":  "Sweden",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Stockholm",
+        "code":  "SESTO",
+        "country":  "Sweden",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Oslo",
+        "code":  "NOOSL",
+        "country":  "Norway",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Bergen",
+        "code":  "NOBGO",
+        "country":  "Norway",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Aarhus",
+        "code":  "DKAAR",
+        "country":  "Denmark",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Helsinki (Vuosaari)",
+        "code":  "FIHEL",
+        "country":  "Finland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Kotka",
+        "code":  "FIKTK",
+        "country":  "Finland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Dublin",
+        "code":  "IEDUB",
+        "country":  "Ireland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Cork",
+        "code":  "IEORK",
+        "country":  "Ireland",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Rijeka",
+        "code":  "HRRJK",
+        "country":  "Croatia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Koper",
+        "code":  "SIKOP",
+        "country":  "Slovenia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Malta Freeport (Marsaxlokk)",
+        "code":  "MTMAR",
+        "country":  "Malta",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Limassol",
+        "code":  "CYLMS",
+        "country":  "Cyprus",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Varna",
+        "code":  "BGVAR",
+        "country":  "Bulgaria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Burgas",
+        "code":  "BGBOJ",
+        "country":  "Bulgaria",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Klaipeda",
+        "code":  "LTKLJ",
+        "country":  "Lithuania",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Freeport of Riga",
+        "code":  "LVRIX",
+        "country":  "Latvia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tallinn (Muuga)",
+        "code":  "EETLL",
+        "country":  "Estonia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Singapore",
+        "code":  "SGSIN",
+        "country":  "Singapore",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Klang",
+        "code":  "MYPKG",
+        "country":  "Malaysia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tanjung Pelepas",
+        "code":  "MYTPP",
+        "country":  "Malaysia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Penang Port",
+        "code":  "MYPEN",
+        "country":  "Malaysia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Tanjung Priok Port (Jakarta)",
+        "code":  "IDJKT",
+        "country":  "Indonesia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Tanjung Perak Port (Surabaya)",
+        "code":  "IDSUB",
+        "country":  "Indonesia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Belawan Port (Medan)",
+        "code":  "IDBLW",
+        "country":  "Indonesia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Laem Chabang Port",
+        "code":  "THLCH",
+        "country":  "Thailand",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Bangkok Port (Klong Toey)",
+        "code":  "THBKK",
+        "country":  "Thailand",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Cat Lai Port (Ho Chi Minh City)",
+        "code":  "VNSGN",
+        "country":  "Vietnam",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Cai Mep Deep-Water Port",
+        "code":  "VNCMT",
+        "country":  "Vietnam",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Hai Phong",
+        "code":  "VNHPH",
+        "country":  "Vietnam",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Manila (South \u0026 MICT)",
+        "code":  "PHMNL",
+        "country":  "Philippines",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Cebu International Port",
+        "code":  "PHCEB",
+        "country":  "Philippines",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Subic Bay Freeport",
+        "code":  "PHSFS",
+        "country":  "Philippines",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Shanghai",
+        "code":  "CNSHA",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Ningbo-Zhoushan",
+        "code":  "CNNGB",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Shenzhen (Yantian/Shekou)",
+        "code":  "CNSZX",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Guangzhou (Nansha)",
+        "code":  "CNCAN",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Qingdao",
+        "code":  "CNTAO",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tianjin",
+        "code":  "CNTSN",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Xiamen",
+        "code":  "CNXMN",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Dalian",
+        "code":  "CNDLC",
+        "country":  "China",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Hong Kong",
+        "code":  "HKHKG",
+        "country":  "Hong Kong",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Kaohsiung",
+        "code":  "TWKHH",
+        "country":  "Taiwan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Keelung",
+        "code":  "TWKEL",
+        "country":  "Taiwan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Busan",
+        "code":  "KRPUS",
+        "country":  "South Korea",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Incheon",
+        "code":  "KRINC",
+        "country":  "South Korea",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tokyo",
+        "code":  "JPTYO",
+        "country":  "Japan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Yokohama",
+        "code":  "JPYOK",
+        "country":  "Japan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Nagoya",
+        "code":  "JPNGO",
+        "country":  "Japan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Kobe",
+        "code":  "JPUKB",
+        "country":  "Japan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Osaka",
+        "code":  "JPOSA",
+        "country":  "Japan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Chattogram (Chittagong)",
+        "code":  "BDCGP",
+        "country":  "Bangladesh",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Mongla Port",
+        "code":  "BDMGL",
+        "country":  "Bangladesh",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Pangaon Inland Container Terminal (Dhaka)",
+        "code":  "BDDAC",
+        "country":  "Bangladesh",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Colombo",
+        "code":  "LKCMB",
+        "country":  "Sri Lanka",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Birgunj Inland Clearance Depot (ICD)",
+        "code":  "NPBIR",
+        "country":  "Nepal",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Karachi",
+        "code":  "PKKHI",
+        "country":  "Pakistan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Qasim",
+        "code":  "PKBQM",
+        "country":  "Pakistan",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Lahore Dry Port (Mughalpura)",
+        "code":  "PKLHE",
+        "country":  "Pakistan",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Yangon (Thilawa)",
+        "code":  "MMRGN",
+        "country":  "Myanmar",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Sihanoukville Autonomous Port",
+        "code":  "KHKOS",
+        "country":  "Cambodia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Phnom Penh Autonomous Port",
+        "code":  "KHPNH",
+        "country":  "Cambodia",
+        "type":  "Dry Port"
+    },
+    {
+        "port":  "Port of Melbourne",
+        "code":  "AUMEL",
+        "country":  "Australia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Botany (Sydney)",
+        "code":  "AUSYD",
+        "country":  "Australia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Brisbane",
+        "code":  "AUBNE",
+        "country":  "Australia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Fremantle Port (Perth)",
+        "code":  "AUFRE",
+        "country":  "Australia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Adelaide",
+        "code":  "AUADL",
+        "country":  "Australia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Ports of Auckland",
+        "code":  "NZAKL",
+        "country":  "New Zealand",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Tauranga",
+        "code":  "NZTRG",
+        "country":  "New Zealand",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Lyttelton Port (Christchurch)",
+        "code":  "NZLYT",
+        "country":  "New Zealand",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Suva",
+        "code":  "FJSUV",
+        "country":  "Fiji",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Moresby",
+        "code":  "PGPOM",
+        "country":  "Papua New Guinea",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Lae",
+        "code":  "PGLAE",
+        "country":  "Papua New Guinea",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Los Angeles",
+        "code":  "USLAX",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Long Beach",
+        "code":  "USLGB",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Oakland",
+        "code":  "USOAK",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Seattle-Tacoma (NWSA)",
+        "code":  "USSEA",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of New York and New Jersey",
+        "code":  "USNYC",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Savannah",
+        "code":  "USSAV",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Virginia (Norfolk)",
+        "code":  "USORF",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Charleston",
+        "code":  "USCHS",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Baltimore",
+        "code":  "USBAL",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "PortMiami",
+        "code":  "USMIA",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port Everglades",
+        "code":  "USPEF",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Houston",
+        "code":  "USHOU",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of New Orleans",
+        "code":  "USMSY",
+        "country":  "USA",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Vancouver",
+        "code":  "CAVAN",
+        "country":  "Canada",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Prince Rupert",
+        "code":  "CAPRR",
+        "country":  "Canada",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Montreal",
+        "code":  "CAMTR",
+        "country":  "Canada",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Halifax",
+        "code":  "CAHAL",
+        "country":  "Canada",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Manzanillo",
+        "code":  "MXZLO",
+        "country":  "Mexico",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Lazaro Cardenas",
+        "code":  "MXLZC",
+        "country":  "Mexico",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Veracruz",
+        "code":  "MXVER",
+        "country":  "Mexico",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Altamira",
+        "code":  "MXATM",
+        "country":  "Mexico",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Santos",
+        "code":  "BRSSZ",
+        "country":  "Brazil",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Paranagua",
+        "code":  "BRPNG",
+        "country":  "Brazil",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Itaguai",
+        "code":  "BRIGI",
+        "country":  "Brazil",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Navegantes",
+        "code":  "BRNVT",
+        "country":  "Brazil",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Suape",
+        "code":  "BRSUA",
+        "country":  "Brazil",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Buenos Aires",
+        "code":  "ARBUE",
+        "country":  "Argentina",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of San Antonio",
+        "code":  "CLSAI",
+        "country":  "Chile",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Valparaiso",
+        "code":  "CLVAP",
+        "country":  "Chile",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Cartagena",
+        "code":  "COCTG",
+        "country":  "Colombia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Buenaventura",
+        "code":  "COBUN",
+        "country":  "Colombia",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Callao",
+        "code":  "PECLL",
+        "country":  "Peru",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Chancay Deepwater Port",
+        "code":  "PECHY",
+        "country":  "Peru",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Guayaquil",
+        "code":  "ECGYE",
+        "country":  "Ecuador",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Balboa",
+        "code":  "PABLB",
+        "country":  "Panama",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Manzanillo International Terminal (Colon)",
+        "code":  "PAONX",
+        "country":  "Panama",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Puerto Limon (Moin)",
+        "code":  "CRLIO",
+        "country":  "Costa Rica",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Puerto Quetzal",
+        "code":  "GTPRQ",
+        "country":  "Guatemala",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Santo Tomas de Castilla",
+        "code":  "GTSTC",
+        "country":  "Guatemala",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Montevideo",
+        "code":  "UYMVD",
+        "country":  "Uruguay",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Caucedo Port (Santo Domingo)",
+        "code":  "DOCAU",
+        "country":  "Dominican Republic",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Kingston",
+        "code":  "JMKIN",
+        "country":  "Jamaica",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Port of Spain",
+        "code":  "TTPOS",
+        "country":  "Trinidad \u0026 Tobago",
+        "type":  "Seaport"
+    },
+    {
+        "port":  "Point Lisas Port",
+        "code":  "TTPTS",
+        "country":  "Trinidad \u0026 Tobago",
+        "type":  "Seaport"
+    }
 ]
