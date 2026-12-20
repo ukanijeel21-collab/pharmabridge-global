@@ -598,11 +598,11 @@ export default function RFQBuilderModal({
             <div className="mt-6 flex items-center justify-center gap-3">
               <button
                 type="button"
-                onClick={handleExportJson}
+                onClick={handleDownloadPdfCopy}
                 className="flex items-center gap-1.5 px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:bg-slate-50"
               >
                 <Download className="w-3.5 h-3.5" />
-                <span>Save Copy (JSON)</span>
+                <span>Save Copy (PDF)</span>
               </button>
 
               <button
