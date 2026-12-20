@@ -23,14 +23,14 @@ export default function Footer({ onOpenRfqModal }) {
             <Logo size="large" variant="light" showTagline={true} />
 
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm mt-3">
-              PharmaBridge Global is an accredited international pharmaceutical exporter and contract manufacturing partner. We supply institutional healthcare networks, ministries of health, and overseas distributors with certified WHO-GMP formulations, high-purity APIs, and CE-marked medical disposables.
+              PharmaBridge Global is an accredited international medical supplies and surgical export partner. We supply hospitals, clinics, and overseas distributors with ISO-certified orthopedic supports, surgical consumables, hospital linen, and pocket diagnostics via bulk LCL &amp; FCL sea freight.
             </p>
 
             {/* Export Accreditations */}
             <div className="pt-2 flex flex-wrap gap-2 text-xs">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-emerald-400 font-semibold text-[11px]">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                WHO-GMP Certified Consignments
+                ISO 13485 &amp; CE Certified Supply
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-sky-400 font-semibold text-[11px]">
                 <Globe2 className="w-3 h-3 text-sky-400" />
@@ -40,7 +40,7 @@ export default function Footer({ onOpenRfqModal }) {
 
             {/* Export Registrations */}
             <div className="text-[11px] text-slate-500 pt-1">
-              <strong className="text-slate-400">Accreditations & Regulatory:</strong> DGFT (IEC Validated) • CBIC Customs Registered • PHARMEXCIL Registered Exporter
+              <strong className="text-slate-400">Accreditations &amp; Export Desk:</strong> DGFT (IEC Validated) • CBIC Customs &amp; GST Registered • Pre-Shipment Inspection Ready
             </div>
           </div>
 
@@ -178,7 +178,7 @@ export default function Footer({ onOpenRfqModal }) {
         {/* Legal Regulatory Disclaimer */}
         <div className="py-6 border-b border-slate-800 text-[11px] text-slate-500 leading-relaxed">
           <p>
-            <strong className="text-slate-400">Regulatory &amp; Trade Disclaimer:</strong> Product availability is subject to change based on target destination country registrations, regulatory clearances, and patent landscape. Listing of any molecule or medical consumable on this portal does not constitute an offer for sale in jurisdictions where such distribution would infringe third-party patents or statutory local restrictions. Buyers are responsible for verifying in-country marketing authorization and import permits. All quotations and commercial exchanges are executed under strict trade compliance and institutional confidentiality.
+            <strong className="text-slate-400">Regulatory &amp; Trade Disclaimer:</strong> Product availability is subject to change based on target destination country registrations, customs clearances, and local import regulations. Listing of any medical supply, surgical disposable, or diagnostic device on this portal does not constitute an offer for sale in jurisdictions where such distribution would infringe statutory local restrictions. Buyers are responsible for verifying in-country import permits. All quotations and commercial exchanges are executed under strict trade compliance and institutional confidentiality.
           </p>
         </div>
 
@@ -188,7 +188,7 @@ export default function Footer({ onOpenRfqModal }) {
             © {new Date().getFullYear()} PharmaBridge Global Ltd. All rights reserved.
           </div>
           <div className="flex items-center gap-4 text-xs">
-            <span className="text-slate-400">Institutional B2B Pharmaceutical Export Portal</span>
+            <span className="text-slate-400">Institutional B2B Medical &amp; Surgical Export Portal</span>
             <span>•</span>
             <span className="text-emerald-400 font-semibold flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5" />

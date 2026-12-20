@@ -752,6 +752,16 @@ export default function ProductCatalog({
                 ))}
             </div>
 
+            {/* Sea Freight Carton & Container Readiness */}
+            <div className="mt-4 bg-sky-50/70 border border-sky-200/80 rounded-xl p-3.5 text-xs text-slate-700 space-y-1">
+              <div className="font-bold text-sky-900">
+                Sea Freight Carton &amp; Container Readiness
+              </div>
+              <p className="text-[11px] text-slate-600 leading-relaxed">
+                Eligible for mixed-SKU consolidation in LCL &amp; 20ft/40ft FCL containers. Master export carton dimensions, units/carton, gross weight, and CBM are included in your formal proforma quote.
+              </p>
+            </div>
+
             <div className="mt-6 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
               <button
                 type="button"

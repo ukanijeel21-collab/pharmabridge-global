@@ -23,6 +23,10 @@ const FAQS = [
     a: 'Yes. We offer OEM branding and private-label packaging with your company logo, custom retail boxes, woven uniform labels, multilingual user manuals, and GS1 barcode stickers.'
   },
   {
+    q: 'Can we order a paid sample / trial carton or arrange pre-shipment inspection before booking a full container?',
+    a: 'Yes! First-time buyers can order a consolidated trial/sample carton or arrange live video inspection and third-party pre-shipment inspection (SGS / Bureau Veritas / Intertek) at our warehouse prior to 20ft/40ft FCL or LCL container sealing.'
+  },
+  {
     q: 'How quickly will we receive a commercial quotation after submitting an RFQ?',
     a: 'Our export desk reviews your product list and responds within 24–48 business hours with proforma pricing (FOB / CIF), carton dimensions, and sea container dispatch lead times.'
   }
