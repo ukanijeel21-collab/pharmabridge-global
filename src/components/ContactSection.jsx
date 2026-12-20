@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import {
   Mail,
   CheckCircle2,
@@ -35,6 +35,8 @@ export default function ContactSection({ onOpenRfqModal }) {
   const [emailSent, setEmailSent] = useState(false);
   const [referenceId, setReferenceId] = useState('');
   const [generatedPdf, setGeneratedPdf] = useState(null);
+  const [validationError, setValidationError] = useState('');
+  const lastSubmittedAtRef = useRef(0);
 
   const sanitize = (str) => String(str || '').replace(/[<>]/g, '').trim();
 
@@ -71,6 +73,26 @@ export default function ContactSection({ onOpenRfqModal }) {
     e.preventDefault();
     if (formData.websiteHoneypot) return;
 
+    const { validateInquiryInputs, submitInquiry, SUBMISSION_COOLDOWN_MS } = await import('../utils/inquirySubmit');
+    if (Date.now() - lastSubmittedAtRef.current < SUBMISSION_COOLDOWN_MS) {
+      setValidationError('Please wait a few seconds before sending another enquiry.');
+      return;
+    }
+
+    const fullName = `${sanitize(formData.firstName)} ${sanitize(formData.lastName)}`.trim();
+    const err = validateInquiryInputs({
+      fullName,
+      email: formData.email,
+      phone: formData.phone,
+      companyName: formData.companyName,
+      notes: formData.message
+    });
+    if (err) {
+      setValidationError(err);
+      return;
+    }
+
+    setValidationError('');
     setIsSubmitting(true);
     const ref = 'PBG-ENQ-' + Date.now().toString(36).toUpperCase();
     setReferenceId(ref);
@@ -80,7 +102,6 @@ export default function ContactSection({ onOpenRfqModal }) {
     const pdfBase64 = pdfObj.doc.output('datauristring').split(',')[1] || '';
     setGeneratedPdf(pdfObj);
 
-    const { submitInquiry } = await import('../utils/inquirySubmit');
     const result = await submitInquiry({
       inquiryType: 'General Enquiry',
       referenceId: ref,
@@ -102,6 +123,7 @@ export default function ContactSection({ onOpenRfqModal }) {
     });
     const apiEmailSent = Boolean(result && result.emailSent);
 
+    lastSubmittedAtRef.current = Date.now();
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);
     setSubmitted(true);
@@ -140,9 +162,15 @@ export default function ContactSection({ onOpenRfqModal }) {
                 autoComplete="off"
                 value={formData.websiteHoneypot}
                 onChange={(e) => setFormData({ ...formData, websiteHoneypot: e.target.value })}
-                className="hidden"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0, pointerEvents: 'none' }}
                 aria-hidden="true"
               />
+
+              {validationError && (
+                <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold">
+                  {validationError}
+                </div>
+              )}
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>

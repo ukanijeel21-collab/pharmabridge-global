@@ -69,7 +69,9 @@ export default function RFQBuilderModal({
   const [emailSent, setEmailSent] = useState(false);
   const [referenceId, setReferenceId] = useState('');
   const [generatedPdf, setGeneratedPdf] = useState(null);
+  const [validationError, setValidationError] = useState('');
   const modalBodyRef = useRef(null);
+  const lastSubmittedAtRef = useRef(0);
 
   React.useEffect(() => {
     if (!isOpen) return;
@@ -137,11 +139,30 @@ export default function RFQBuilderModal({
   const handleSubmit = async (e) => {
     if (e && e.preventDefault) e.preventDefault();
 
-    // Anti-spam honeypot check
+    // Anti-spam honeypot check (silently block bots)
     if (formData.websiteHoneypot) {
       return;
     }
 
+    const { validateInquiryInputs, submitInquiry, SUBMISSION_COOLDOWN_MS } = await import('../utils/inquirySubmit');
+    if (Date.now() - lastSubmittedAtRef.current < SUBMISSION_COOLDOWN_MS) {
+      setValidationError('Please wait a few seconds before submitting another request.');
+      return;
+    }
+
+    const err = validateInquiryInputs({
+      fullName: formData.fullName,
+      email: formData.workEmail,
+      phone: formData.phone,
+      companyName: formData.companyName,
+      notes: formData.notes
+    });
+    if (err) {
+      setValidationError(err);
+      return;
+    }
+
+    setValidationError('');
     setIsSubmitting(true);
     const ref = 'PBG-' + Date.now().toString(36).toUpperCase();
     setReferenceId(ref);
@@ -162,7 +183,6 @@ export default function RFQBuilderModal({
       : `${formData.productCategory} Inquiry`;
 
     // Save to Excel + Automatically email PDF to ukanijeel21@gmail.com
-    const { submitInquiry } = await import('../utils/inquirySubmit');
     const result = await submitInquiry({
       inquiryType: 'Request for Quotation',
       referenceId: ref,
@@ -184,6 +204,7 @@ export default function RFQBuilderModal({
     });
     const apiEmailSent = Boolean(result && result.emailSent);
 
+    lastSubmittedAtRef.current = Date.now();
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);
     setSubmitted(true);
@@ -317,9 +338,15 @@ export default function RFQBuilderModal({
                 autoComplete="off"
                 value={formData.websiteHoneypot}
                 onChange={(e) => setFormData({ ...formData, websiteHoneypot: e.target.value })}
-                className="hidden"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0, pointerEvents: 'none' }}
                 aria-hidden="true"
               />
+
+              {validationError && (
+                <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold">
+                  {validationError}
+                </div>
+              )}
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>

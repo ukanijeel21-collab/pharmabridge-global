@@ -68,6 +68,8 @@ export default function ProductCatalog({
   const [submitted, setSubmitted] = useState(false);
   const [emailSent, setEmailSent] = useState(false);
   const [generatedPdf, setGeneratedPdf] = useState(null);
+  const [validationError, setValidationError] = useState('');
+  const lastSubmittedAtRef = React.useRef(0);
   const [formData, setFormData] = useState({
     fullName: '',
     workEmail: '',
@@ -123,6 +125,25 @@ export default function ProductCatalog({
     e.preventDefault();
     if (formData.websiteHoneypot) return;
 
+    const { validateInquiryInputs, submitInquiry, SUBMISSION_COOLDOWN_MS } = await import('../utils/inquirySubmit');
+    if (Date.now() - lastSubmittedAtRef.current < SUBMISSION_COOLDOWN_MS) {
+      setValidationError('Please wait a few seconds before submitting again.');
+      return;
+    }
+
+    const err = validateInquiryInputs({
+      fullName: formData.fullName,
+      email: formData.workEmail,
+      phone: formData.phone,
+      companyName: formData.companyName,
+      notes: formData.notes
+    });
+    if (err) {
+      setValidationError(err);
+      return;
+    }
+
+    setValidationError('');
     setIsSubmitting(true);
     const ref = 'PBG-' + Date.now().toString(36).toUpperCase();
 
@@ -141,7 +162,6 @@ export default function ProductCatalog({
         ? rfqItems.map((item) => `${item.name} (${item.moq || 'Standard MOQ'})`).join('; ')
         : `${formData.productCategory} Inquiry`;
 
-    const { submitInquiry } = await import('../utils/inquirySubmit');
     const result = await submitInquiry({
       inquiryType: 'Request for Quotation',
       referenceId: ref,
@@ -163,6 +183,7 @@ export default function ProductCatalog({
     });
     const apiEmailSent = Boolean(result && result.emailSent);
 
+    lastSubmittedAtRef.current = Date.now();
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);
     setSubmitted(true);
@@ -353,9 +374,15 @@ export default function ProductCatalog({
                         autoComplete="off"
                         value={formData.websiteHoneypot}
                         onChange={(e) => setFormData({ ...formData, websiteHoneypot: e.target.value })}
-                        className="hidden"
+                        style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0, pointerEvents: 'none' }}
                         aria-hidden="true"
                       />
+
+                      {validationError && (
+                        <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-[11px] font-semibold">
+                          {validationError}
+                        </div>
+                      )}
 
                       <div>
                         <label className="block text-[11px] font-bold text-slate-700 mb-1">
