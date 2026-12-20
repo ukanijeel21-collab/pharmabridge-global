@@ -19,7 +19,6 @@ export async function submitInquiry(payload) {
       const res = await fetch('/api/inquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        keepalive: true,
         body: JSON.stringify(payload)
       });
       if (res.ok) {
@@ -34,14 +33,16 @@ export async function submitInquiry(payload) {
     }
   }
 
-  // Direct Google Apps Script submission (works on GitHub Pages without a server)
+  // Direct Google Apps Script submission (non-blocking so UI confirms instantly;
+  // omit keepalive so >64KB PDF base64 payloads are never dropped by browser limits)
   try {
-    await fetch(GOOGLE_APPS_SCRIPT_URL, {
+    fetch(GOOGLE_APPS_SCRIPT_URL, {
       method: 'POST',
       mode: 'no-cors',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      keepalive: true,
       body: JSON.stringify(payload)
+    }).catch((err) => {
+      console.log('Google Apps Script dispatch error', err);
     });
     return { emailSent: true, sheetSaved: true };
   } catch (err) {

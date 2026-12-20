@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { RFQ_INCOTERMS, RFQ_PRODUCT_CATEGORIES } from '../data/rfqOptions';
 import DestinationPortInput from './DestinationPortInput';
 import {
@@ -69,6 +69,7 @@ export default function RFQBuilderModal({
   const [emailSent, setEmailSent] = useState(false);
   const [referenceId, setReferenceId] = useState('');
   const [generatedPdf, setGeneratedPdf] = useState(null);
+  const modalBodyRef = useRef(null);
 
   React.useEffect(() => {
     if (!isOpen) return;
@@ -186,6 +187,9 @@ export default function RFQBuilderModal({
     setEmailSent(apiEmailSent);
     setIsSubmitting(false);
     setSubmitted(true);
+    if (modalBodyRef.current) {
+      modalBodyRef.current.scrollTop = 0;
+    }
 
     if (!apiEmailSent) {
       pdfObj.doc.save(pdfObj.filename);
@@ -216,7 +220,10 @@ export default function RFQBuilderModal({
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-start sm:items-center justify-center p-2.5 sm:p-6 overflow-y-auto">
-      <div className="bg-white rounded-2xl sm:rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto p-4 sm:p-8 shadow-2xl border border-slate-200 relative my-2 sm:my-8">
+      <div
+        ref={modalBodyRef}
+        className="bg-white rounded-2xl sm:rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto p-4 sm:p-8 shadow-2xl border border-slate-200 relative my-2 sm:my-8"
+      >
         {/* Close Button */}
         <button
           onClick={onClose}
