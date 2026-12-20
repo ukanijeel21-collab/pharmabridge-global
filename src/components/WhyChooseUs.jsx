@@ -74,7 +74,7 @@ const TABS = [
     icon: Factory,
     image: './images/hospital-uniforms.jpg',
     heading: 'Private-Label & Custom Branding Solutions',
-    subtitle: 'Build your own hospital supply brand with our OEM manufacturing.',
+    subtitle: 'Build your own hospital supply brand via our audited Indian OEM manufacturing partners.',
     points: [
       'Custom hospital logo embroidery on OT scrubs & lab coats',
       'Private-label retail boxes for orthopedic braces & diagnostics',
@@ -113,7 +113,7 @@ export default function WhyChooseUs({ onOpenRfqModal }) {
               Trusted Global Export Partner
             </h2>
             <p className="mt-2.5 text-slate-600 text-sm sm:text-base">
-              Delivering pharmaceutical and medical supplies to healthcare businesses across the world with proven reliability.
+              Supplying orthopedic supports, surgical consumables, hospital linen, and pocket diagnostics from licensed Indian manufacturers.
             </p>
           </div>
 

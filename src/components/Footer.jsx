@@ -40,7 +40,7 @@ export default function Footer({ onOpenRfqModal }) {
 
             {/* Export Registrations */}
             <div className="text-[11px] text-slate-500 pt-1">
-              <strong className="text-slate-400">Accreditations &amp; Export Desk:</strong> DGFT (IEC Validated) • CBIC Customs &amp; GST Registered • Pre-Shipment Inspection Ready
+              <strong className="text-slate-400">Exporter Compliance:</strong> Authorized Indian B2B Merchant Exporter • IEC &amp; GST Registered • CDSCO Form MD-42
             </div>
           </div>
 

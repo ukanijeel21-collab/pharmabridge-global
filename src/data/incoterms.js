@@ -70,6 +70,6 @@ export const documentationPack = [
   { name: 'Certificate of Analysis (COA)', desc: 'Batch-specific quality release report and inspection verification.' },
   { name: 'Certificate of Origin (COO)', desc: 'Chamber of Commerce legalized documentation or Preferential Trade Agreement COO.' },
   { name: 'Bill of Lading (B/L) & Sea Waybill', desc: 'Clean On Board international ocean transport title documentation issued by shipping line.' },
-  { name: 'Free Sale Certificate (FSC / COPP)', desc: 'Issued by National Drug Regulatory Authority (CDSCO) validating free sale and cGMP status.' },
+  { name: 'Free Sale Certificate (FSC) & COA', desc: 'Available from licensed Indian manufacturing partners for import & customs clearance on request.' },
   { name: 'Declaration of Conformity (DoC)', desc: 'Manufacturer CE declaration under EU MDR 2017/745 for all medical devices.' }
 ];

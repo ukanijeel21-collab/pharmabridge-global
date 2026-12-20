@@ -114,7 +114,7 @@ export const KNOWLEDGE_TOPICS = [
     id: 'certifications',
     priority: 8,
     phrases: ['quality certificate', 'ce marked', 'iso 13485'],
-    keywords: ['certificate', 'certifications', 'iso', 'mdr', 'fda', 'ce', 'quality', 'hsn', 'sterile'],
+    keywords: ['certificate', 'certifications', 'iso', 'mdr', 'cdsco', 'ce', 'quality', 'hsn', 'sterile'],
     title: 'Quality Certifications & Export Standards 🛡️',
     reply:
       'Every product line meets strict international quality benchmarks 🌟\n\n' +

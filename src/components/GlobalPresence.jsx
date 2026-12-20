@@ -62,13 +62,13 @@ export default function GlobalPresence() {
         <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-xs font-bold uppercase tracking-wider mb-3">
             <Globe2 className="w-3.5 h-3.5 text-indigo-600" />
-            <span>Worldwide Pharmaceutical Corridors</span>
+            <span>Worldwide Sea Freight Corridors</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Global Presence & Logistics Corridors
           </h2>
           <p className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Consistently delivering pharmaceuticals and medical disposables to over 45 destination countries across 6 continents with temperature-monitored cold chains and accredited trade lines.
+            Consistently supplying orthopedic supports, surgical disposables, hospital linen, and pocket diagnostics via bulk LCL &amp; FCL sea freight from Indian seaports.
           </p>
         </div>
 

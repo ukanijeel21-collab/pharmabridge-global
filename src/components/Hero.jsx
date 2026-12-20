@@ -63,9 +63,9 @@ export default function Hero({ onOpenRfqModal }) {
         <div className="text-center max-w-4xl mx-auto mb-8">
           <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-sky-50 border border-sky-200 shadow-xs text-[11px] sm:text-xs font-bold text-sky-900 mb-4">
             <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0"></span>
-            <span>Accredited Global Pharma Partner</span>
+            <span>Authorized Indian B2B Merchant Exporter</span>
             <span className="text-slate-300 hidden sm:inline">|</span>
-            <span className="text-slate-600 hidden sm:inline">WHO-GMP &amp; EU MDR Certified Consignments</span>
+            <span className="text-slate-600 hidden sm:inline">ISO 13485 &amp; CE Partner Sourced Supply</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">

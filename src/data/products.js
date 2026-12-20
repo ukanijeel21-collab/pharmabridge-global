@@ -161,7 +161,7 @@ export const products = [
     subtitle: '3-Part Luer Lock / Slip Barrel with High-Contrast Graduation (HSN: 9018)',
     image: './images/surgical-consumables.jpg',
     hsnCode: '9018',
-    compliance: 'ISO 7886-1, CE 0123, US FDA 510(k)',
+    compliance: 'ISO 7886-1, CE 0123 (Partner Certified)',
     capacity: '2ml, 3ml, 5ml, 10ml (mounted 21GÃ¢â‚¬â€œ24G needle)',
     sterility: 'EO Sterile, individually blister packed, non-pyrogenic',
     moq: '50,000 Pcs',
@@ -290,7 +290,7 @@ export const products = [
     subtitle: 'Gamma-Sterilized Precision Scalpels #10, #11, #12, #15, #20Ã¢â‚¬â€œ#24 (HSN: 9018)',
     image: './images/surgical-consumables.jpg',
     hsnCode: '9018',
-    compliance: 'ISO 7740, BS 2982, CE Marked, US FDA',
+    compliance: 'ISO 7740, BS 2982, CE Marked',
     sizes: 'No. 10, 11, 12, 15, 20, 21, 22, 23, 24',
     packSize: '100 blades/dispenser box (aluminum foil VCI peel pack)',
     moq: '50,000 Blades (500 Boxes)',
@@ -383,13 +383,13 @@ export const products = [
     subtitle: 'Dual-Color OLED SpO2, Pulse Rate & Perfusion Index Monitor (HSN: 9018)',
     image: './images/pocket-diagnostics.jpg',
     hsnCode: '9018',
-    compliance: 'CE MDR, ISO 13485, US FDA 510(k)',
+    compliance: 'CE MDR, ISO 13485 (Partner Certified)',
     accuracy: 'SpO2: 70%Ã¢â‚¬â€œ100% (Ã‚Â±2%) | Pulse: 30Ã¢â‚¬â€œ250 BPM',
     power: '2 x AAA batteries with auto power-off',
     moq: '200 Units',
     packSize: 'Pocket retail box + lanyard, 100 units/compact carton',
     description: 'Ultra-compact pocket oximeter with 4-direction rotating OLED display for instant blood oxygen saturation and heart rate spot-checks.',
-    tags: ['HSN 9018', 'High Value/Carton', 'CE & FDA']
+    tags: ['HSN 9018', 'High Value/Carton', 'CE Marked']
   },
   {
     id: 'diag-thermometers',

@@ -33,7 +33,7 @@ function drawCorporateHeader(doc, docTitle, referenceId) {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(7.5);
   doc.setTextColor(148, 163, 184); // Slate-400
-  doc.text('PHARMACEUTICALS, APIs & HOSPITAL SUPPLIES EXPORTER', 31, 22.5);
+  doc.text('MEDICAL SUPPLIES, SURGICALS & HOSPITAL EXPORT PARTNER', 31, 22.5);
 
   // Right Side Document Type & Reference
   doc.setFont('helvetica', 'bold');
@@ -170,21 +170,21 @@ export function generateRFQPdf({
     ? rfqItems.map((item, idx) => [
         String(idx + 1),
         `${item.name}\n${item.subtitle || ''}`.trim(),
-        item.grade || item.compliance || item.regulatoryStatus || 'WHO-GMP / CE Standard',
+        item.grade || item.compliance || item.regulatoryStatus || 'ISO 13485 / CE Partner Standard',
         itemQuantities[item.id] || item.moq || 'Standard MOQ'
       ])
     : [
         [
           '1',
-          'General Pharmaceutical / API / Medical Supply Quotation',
-          'WHO-GMP / ISO 13485 / CE MDR',
+          'General Medical & Surgical Supply Quotation',
+          'ISO 13485 / CE / CDSCO MD-5/9 Partner Sourced',
           formData.estimatedQuantity || 'As per requirement'
         ]
       ];
 
   autoTable(doc, {
     startY: termsY + 20,
-    head: [['#', 'Product / API / Medical Supply Specification', 'Regulatory & Grade', 'Requested Qty / MOQ']],
+    head: [['#', 'Product / Medical Supply Specification', 'Standards & Compliance', 'Requested Qty / MOQ']],
     body: tableRows,
     theme: 'grid',
     headStyles: {
@@ -223,7 +223,7 @@ export function generateRFQPdf({
   doc.setFontSize(8.5);
   doc.setTextColor(51, 65, 85);
   const notesLines = doc.splitTextToSize(
-    formData.notes || 'Standard export packaging with Batch COA and eCTD/regulatory dossier.',
+    formData.notes || 'Standard export packaging with Batch COA and partner quality documentation.',
     pageWidth - 36
   );
   doc.text(notesLines.slice(0, 5), 18, afterTableY + 9);
@@ -342,32 +342,29 @@ export function generateCatalogPdf(productsList) {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(10);
   doc.setTextColor(15, 23, 42);
-  doc.text('Certified Pharmaceutical Formulations, APIs & Medical Disposables', 14, 44);
+  doc.text('Orthopedic Supports, Surgical Consumables, Hospital Linen & Diagnostics', 14, 44);
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.5);
   doc.setTextColor(71, 85, 105);
   doc.text(
-    'All consignments are supplied from WHO-GMP, ISO 13485 & EU MDR compliant facilities with Batch COA and eCTD dossier support.',
+    'Sourced exclusively from audited, licensed Indian manufacturing partners with ISO 13485, CE, FSC & COA support.',
     14,
     49.5
   );
 
   const categoryLabels = {
-    apis: 'API Solutions',
-    wound_care: 'Wound-Care',
-    disposables: 'Hospital Disposables',
-    syringes: 'Syringes & Consumables',
-    devices: 'Surgical & Medical Devices',
-    formulations: 'Finished Formulations',
-    contract_mfg: 'Contract Manufacturing'
+    orthopedic: 'Orthopedic Soft Goods (HSN 9021)',
+    consumables: 'Surgical Consumables & Disposables',
+    uniforms: 'Hospital Uniforms & Linen',
+    diagnostics: 'Pocket Diagnostics & Rapid Kits'
   };
 
   const rows = productsList.map((p, idx) => [
     String(idx + 1),
     categoryLabels[p.category] || p.category,
     `${p.name}\n${p.subtitle || ''}`.trim(),
-    p.grade || p.compliance || p.regulatoryStatus || 'WHO-GMP / CE',
+    p.grade || p.compliance || p.regulatoryStatus || 'ISO 13485 / CE Partner Standard',
     p.moq || p.minimumBatch || 'On Request'
   ]);
 

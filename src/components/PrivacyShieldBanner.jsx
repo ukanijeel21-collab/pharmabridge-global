@@ -24,7 +24,7 @@ export default function PrivacyShieldBanner({ onOpenPrivacyModal }) {
             </span>
             <span className="text-slate-600">•</span>
             <span className="text-slate-300">
-              WHO-GMP & EU MDR Certified Global Supply
+              Indian B2B Merchant Exporter • Partner-Certified Supply
             </span>
           </div>
         </div>
