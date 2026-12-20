@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 
-export default function Reveal({ children, delay = 0, className = '', y = 24 }) {
+export default function Reveal({ children, delay = 0, className = '', y = 16 }) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
@@ -15,7 +15,7 @@ export default function Reveal({ children, delay = 0, className = '', y = 24 }) 
           observer.unobserve(el);
         }
       },
-      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px -20px 0px' }
     );
 
     observer.observe(el);
@@ -26,11 +26,11 @@ export default function Reveal({ children, delay = 0, className = '', y = 24 }) 
     <div
       ref={ref}
       style={{
-        transitionDelay: `${delay}ms`,
-        transform: visible ? 'translateY(0px)' : `translateY(${y}px)`,
+        transitionDelay: `${Math.min(delay, 180)}ms`,
+        transform: visible ? 'translate3d(0, 0, 0)' : `translate3d(0, ${y}px, 0)`,
         opacity: visible ? 1 : 0
       }}
-      className={`transition-all duration-700 ease-out will-change-transform ${className}`}
+      className={`transition-[transform,opacity] duration-500 ease-out ${className}`}
     >
       {children}
     </div>

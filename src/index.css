@@ -3,9 +3,12 @@
 @tailwind utilities;
 
 @layer base {
-  html,
-  body {
+  html {
     scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
     overflow-x: clip;
   }

@@ -71,7 +71,7 @@ export default function Header({ rfqItemsCount = 0, onOpenRfqModal, onSelectCate
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs transition-all">
+    <header className="sticky top-0 z-40 w-full bg-white border-b border-slate-100 shadow-xs">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20 gap-2">
           {/* Logo on Left */}
